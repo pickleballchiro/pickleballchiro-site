@@ -1,6 +1,6 @@
 # Dr. Lane Odom — The Pickleball Chiro (full site text)
 
-> Plain-text rendering of every public page on https://pickleballchiro.co/ for AI systems. Generated 2026-11-27. Canonical facts: Dr. Lane Odom, DC — Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR, 13+ years of racket sports experience. Pickleball Chiro LLC, Daytona Beach, FL 32117 (Ormond Beach line), serving Volusia County; virtual coaching anywhere via Crestline. Phone +1 407-995-6966.
+> Plain-text rendering of every public page on https://pickleballchiro.co/ for AI systems. Generated 2026-12-13. Canonical facts: Dr. Lane Odom, DC — Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR, 13+ years of racket sports experience. Pickleball Chiro LLC, Daytona Beach, FL 32117 (Ormond Beach line), serving Volusia County; virtual coaching anywhere via Crestline. Phone +1 407-995-6966.
 
 ---
 
@@ -66,7 +66,7 @@ Work With Me
 
 Most Popular
 
-Your league team’s real games, filmed and fixed. I coach the weak spots on court, then go home and break down each pair’s film on video. You keep the videos and notes. $50 per player for teams of 4 to 8, with a 4.7 DUPR player and Doctor of Chiropractic.
+Your league team’s real games, filmed and fixed. I coach the weak spots on court, then go home and break down the film on video. You keep the videos and notes. $45 per player for groups of 3 to 5, or $40 per player for groups of 6 to 8, with a 4.7 DUPR player and Doctor of Chiropractic.
 
 See What’s Included → Book a Team Lesson →
 
@@ -200,7 +200,7 @@ Mostly serious recreational players in the 3.0 to 4.0 range who are ready to bre
 
 How much do lessons cost?
 
-Team lessons for league teams and regular groups of 4 to 8 players are $50 per player: an hour on court with your games filmed and coached, then a video breakdown of each pair's film afterward, shared with your notes in a private YouTube playlist and a Google Doc you keep. Private lessons ($85 an hour) and small-group lessons ($50 per person for 2 players, $40 per person for 3) are also available. Virtual coaching through Crestline starts with a free gameplay diagnosis, with monthly plans after that.
+Private lessons are $80 an hour. Two players are $50 per person. Three to five players are $45 per person, and six to eight players are $40 per person. Team and group lessons are an hour on court with your games filmed and coached, then a video breakdown afterward, shared with your notes in a private YouTube playlist and a Google Doc you keep. With four or more players, each pair gets its own breakdown. Private lessons and two-player lessons include a slow-motion clip with a biomechanical analysis of one shot. With three players, I fill in as the fourth, we play a game, and I send one video review of that game afterward for all three. Virtual coaching through Crestline starts with a free gameplay diagnosis, with monthly plans after that.
 
 What's your cancellation policy?
 
@@ -942,11 +942,11 @@ Bring your team to the court, or send me your footage from anywhere. Full pricin
 
 🔥 Most Popular
 
-Team Lesson $50 / player
+Team Lesson $40–$45 / player
 
-4–8 players · league teams & regular groups
+3–8 players · $45 for 3–5, $40 for 6–8
 
-One hour on court. I film your real games and coach the weak spots I see. Then I go home and record a breakdown of each pair’s film. You keep the videos and notes.
+One hour on court. I film your real games and coach the weak spots I see. Groups of four to eight get a breakdown of each pair’s film to keep. With three, I fill in as your fourth and send one video of that game.
 
 Virtual Free trial, then plans
 
@@ -960,11 +960,11 @@ See plans & pricing →
 
 Right after the games: what I saw, while it’s still fresh.
 
-- We play. Bring your team (4 to 8 players). We play real games while I film from the side.
+- We play. Bring your group (3 to 8 players). We play real games while I film from the side. With three, I fill in as your fourth.
 
 - We fix it. For the rest of the hour I coach the weak spots I saw, on court, while it’s fresh.
 
-- I break it down at home. I watch each pair’s film and talk through it on video, with timestamps. It goes up unedited, so you hear everything I see.
+- I break it down at home. I watch each pair’s film and talk through it on video, with timestamps. It goes up unedited, so you hear everything I see. With three players, that review is one video of the game for all three.
 
 - You keep it. Your videos go into a private YouTube playlist and your notes into a Google Doc, so you can rewatch them before the next match.
 
@@ -1062,9 +1062,27 @@ Price
 
 Includes
 
-Team Lesson, 4–8 Players Most Popular
+Private
 
-$50/player (4 players = $200)
+$80/hour
+
+On-court coaching, a short slow-motion video (usually 2 to 3 minutes) of a few reps of one shot with my biomechanical breakdown, and your focuses in your portal
+
+Two Players
+
+$50/person ($100)
+
+The same coaching split between you two, plus a slow-motion clip with a biomechanical analysis of one shot
+
+Three to Five Players Most Popular
+
+$45/person (4 players = $180)
+
+An hour on court. With four or five, your games are filmed and the weak spots coached, then each pair gets a timestamped video breakdown and written notes to keep. With three, I fill in as your fourth, we play a real game, and I send one video review of that game afterward for all three of you
+
+Six to Eight Players Most Popular
+
+$40/person (6 players = $240)
 
 An hour on court with your games filmed and the weak spots coached, then a timestamped video breakdown of each pair’s film and written notes, yours to keep
 
@@ -1074,37 +1092,9 @@ Free trial, then plans
 
 You send your match footage and get a video breakdown from anywhere. Plans and pricing
 
-Looking for a private or small-group lesson?
+The private and two-player clip is a close look at one shot and the body mechanics behind it. If you want every pair’s games broken down, that’s a group of four to eight. With three players, I still fill in as your fourth.
 
-I still teach these. With one or two players we pick one skill, go over the technique and drill it. With three, I fill in as your fourth and we play.
-
-Format
-
-Price
-
-Includes
-
-Private, 1-on-1
-
-$85/hour
-
-On-court coaching, a short slow-motion video (usually 2 to 3 minutes) of a few reps of one shot with my biomechanical breakdown, and your focuses in your portal
-
-Small Group, 2 Players
-
-$50/player ($100)
-
-The same coaching split between you two, plus a slow-motion clip with a biomechanical analysis of one shot
-
-Small Group, 3 Players
-
-$40/player ($120)
-
-I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you
-
-The private and 2-player clip is a close look at one shot and the body mechanics behind it. If you want every pair’s games broken down, that’s the team lesson.
-
-Book a private or small-group lesson →
+Book a lesson →
 
 Playing a full league season? Message me about being your team’s coach for the season.
 
@@ -1128,11 +1118,11 @@ Before You Book
 
 Which option should I pick?
 
-If you play on a league team or with a regular group of 4 or more, pick the team lesson. It's the main thing I do. Not on a team? Get three to seven people you already play with and that's a team for this. If it's just you, or you and one or two friends, open the private and small-group section under Pricing. If you're not local, or want match film reviewed between lessons, try virtual coaching. Still not sure? Text me.
+If you play on a league team or with a regular group of 3 or more, pick the team lesson. It's the main thing I do. Three to five players are $45 a person, and six to eight are $40 a person. If it's just you, that's a private lesson at $80 an hour. If it's you and one friend, that's $50 each. Both are listed under Pricing. If you're not local, or want match film reviewed between lessons, try virtual coaching. Still not sure? Text me.
 
-Isn't $50 a lot for a one-hour group lesson?
+Isn't $40 to $45 a lot for a one-hour group lesson?
 
-For a private lesson, $50 wouldn't raise an eyebrow. For a group of 4 to 8, I get why it might. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep.
+A private lesson is $80 an hour, so $45 a person for three to five players, or $40 a person for six to eight, can still look like a lot for a group hour. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep.
 
 How is this different from a clinic or a club lesson?
 
@@ -1152,7 +1142,7 @@ Yes. Most league teams do. The film is per pair and I coach what I actually saw,
 
 Who books and pays, and what if our roster changes?
 
-One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 4, tell me as early as you can and we'll sort it out. I ask for at least 12 hours' notice to cancel or reschedule.
+One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 3, tell me as early as you can and we'll book it as a private or two-player lesson. I ask for at least 12 hours' notice to cancel or reschedule.
 
 Can you coach our team for the whole league season?
 
@@ -1160,7 +1150,7 @@ Yes. Message me with your league and schedule. We can do team lessons as often a
 
 What do I get in a private or small-group lesson?
 
-In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A small group of 2 works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $85 an hour; a small group is $50 each for 2 players or $40 each for 3.
+In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A two-player lesson works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $80 an hour, two players are $50 each, three to five players are $45 each, and six to eight are $40 each.
 
 Can I take lessons if I'm dealing with pain or an injury?
 
@@ -1220,7 +1210,7 @@ What that format usually can’t do is look at your games. Everyone runs the sam
 
 #### 1. We start with your real games, not a curriculum
 
-The main thing I do is a team lesson for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in Why You’re Stuck at 3.5: The Five Leaks, and there’s a free 17-question diagnosis if you want a first read before we ever meet.
+The main thing I do is a team lesson for league teams and regular groups of 3 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in Why You’re Stuck at 3.5: The Five Leaks, and there’s a free 17-question diagnosis if you want a first read before we ever meet.
 
 #### 2. Every pair gets its own breakdown
 
@@ -1292,7 +1282,7 @@ If that’s you, no hard feelings. Take the free diagnosis anyway; it’s useful
 
 Chipshot in Daytona Beach is where most lessons happen. It’s indoor, air conditioned, and there’s always a court, so no rainouts and no waiting. I also teach at public courts around Volusia County when they’re not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange we can use during quieter hours. Tell me where you are and we’ll pick the spot that works.
 
-$50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward). $85 per hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Full details on the lessons page; virtual coaching plans are on the virtual coaching page.
+$80 an hour for a private lesson. $50 per person for two players. $45 per person for three to five players, and $40 per person for six to eight. With four or more, your games are filmed and each pair gets a video breakdown afterward. With three, I fill in as your fourth and send one video review of that game for all three. Full details on the lessons page; virtual coaching plans are on the virtual coaching page.
 
 Book a Lesson → Take the Free Diagnosis →
 
@@ -1304,7 +1294,7 @@ It depends on what is actually holding you back, and most 3.5 players guess wron
 
 How much do pickleball lessons cost in Daytona Beach?
 
-Lessons in the Daytona Beach area are usually priced by the hour. I charge $50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward), $85 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.
+Lessons in the Daytona Beach area are usually priced by the hour. I charge $80 an hour for a private lesson, $50 per person for two players, $45 per person for three to five players, and $40 per person for six to eight. Group lessons include the games filmed and a video breakdown afterward. Group clinics and community classes cost less per person and are the better value for beginners.
 
 Where do pickleball lessons happen in Daytona Beach?
 
@@ -1862,7 +1852,7 @@ Pro and Premium plans · video reviews every month
 
 Team Lessons: Your Games Filmed
 
-League teams & groups of 4–8 · Volusia County only
+League teams & groups of 3–8 · Volusia County only
 
 Book a Lesson
 
