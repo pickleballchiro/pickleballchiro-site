@@ -26,7 +26,7 @@ What that format usually can’t do is look at your games. Everyone runs the sam
 
 #### 1. We start with your real games, not a curriculum
 
-The main thing I do is a [team lesson](https://pickleballchiro.co/lessons/) for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in [Why You’re Stuck at 3.5: The Five Leaks](https://pickleballchiro.co/why-youre-stuck-at-3-5/), and there’s a [free 17-question diagnosis](https://pickleballchiro.co/quiz/) if you want a first read before we ever meet.
+The main thing I do is a [team lesson](https://pickleballchiro.co/lessons/) for league teams and regular groups of 3 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in [Why You’re Stuck at 3.5: The Five Leaks](https://pickleballchiro.co/why-youre-stuck-at-3-5/), and there’s a [free 17-question diagnosis](https://pickleballchiro.co/quiz/) if you want a first read before we ever meet.
 
 #### 2. Every pair gets its own breakdown
 
@@ -98,7 +98,7 @@ If that’s you, no hard feelings. Take the [free diagnosis](https://pickleballc
 
 Chipshot in Daytona Beach is where most lessons happen. It’s indoor, air conditioned, and there’s always a court, so no rainouts and no waiting. I also teach at public courts around Volusia County when they’re not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange we can use during quieter hours. Tell me where you are and we’ll pick the spot that works.
 
-$50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward). $85 per hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Full details on the [lessons page](https://pickleballchiro.co/lessons/); virtual coaching plans are on the [virtual coaching page](https://pickleballchiro.co/virtual-coaching/).
+$80 an hour for a private lesson. $50 per person for two players. $45 per person for three to five players, and $40 per person for six to eight. With four or more, your games are filmed and each pair gets a video breakdown afterward. With three, I fill in as your fourth and send one video review of that game for all three. Full details on the [lessons page](https://pickleballchiro.co/lessons/); virtual coaching plans are on the [virtual coaching page](https://pickleballchiro.co/virtual-coaching/).
 
 [Book a Lesson →](https://pickleballchiro.co/lessons/) [Take the Free Diagnosis →](https://pickleballchiro.co/quiz/)
 
@@ -110,7 +110,7 @@ It depends on what is actually holding you back, and most 3.5 players guess wron
 
 How much do pickleball lessons cost in Daytona Beach?
 
-Lessons in the Daytona Beach area are usually priced by the hour. I charge $50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward), $85 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.
+Lessons in the Daytona Beach area are usually priced by the hour. I charge $80 an hour for a private lesson, $50 per person for two players, $45 per person for three to five players, and $40 per person for six to eight. Group lessons include the games filmed and a video breakdown afterward. Group clinics and community classes cost less per person and are the better value for beginners.
 
 Where do pickleball lessons happen in Daytona Beach?
 

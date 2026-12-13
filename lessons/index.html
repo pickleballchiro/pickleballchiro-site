@@ -5,7 +5,7 @@
   <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Team pickleball lessons in Daytona Beach, FL with Dr. Lane Odom, 4.7 DUPR PCI coach and Doctor of Chiropractic. Your league team&#39;s games filmed and broken down for every pair: $50/player for teams of 4 to 8, plus virtual coaching." />
+  <meta name="description" content="Team pickleball lessons in Daytona Beach, FL with Dr. Lane Odom, 4.7 DUPR PCI coach and Doctor of Chiropractic. Your league team&#39;s games filmed and broken down for every pair: $45/player for 3 to 5, $40/player for 6 to 8, plus virtual coaching." />
   <title>Pickleball Lessons in Daytona Beach, FL &middot; Dr. Lane Odom</title>
   <link rel="canonical" href="https://pickleballchiro.co/lessons/" />
 
@@ -106,13 +106,6 @@
     @media (min-width: 720px) { .stage-grid--four { display: grid; grid-template-columns: repeat(2, 1fr); } .stage-grid--four .stage-card { flex: none; } }
     .time-callout { max-width: 620px; margin-top: 22px; }
     .time-callout p + p { margin-top: 10px; }
-
-    /* ---- hidden private / small-group offer (reuses the .pricing-packages-toggle look) ---- */
-    #private { max-width: 760px; margin: 22px auto 0; text-align: left; scroll-margin-top: 20px; }
-    #private summary { text-transform: none; letter-spacing: 0; font-size: 0.95rem; }
-    .toggle-body { padding: 0 18px 18px; }
-    .toggle-body p { font-size: 0.87rem; color: var(--off-white); line-height: 1.65; margin: 0 0 12px; }
-    .toggle-body .table-wrap { border: 1px solid var(--border-subtle); border-radius: 8px; margin: 0 0 12px; }
 
     /* ---- pricing tables stack into rows on phones (no sideways scroll) ---- */
     @media (max-width: 600px) {
@@ -504,7 +497,7 @@
     "@type": "Service",
     "name": "Pickleball Lessons",
     "serviceType": "Pickleball coaching",
-    "description": "Team pickleball lessons for league teams and regular groups of 4 to 8 players, on court, in person: your real games filmed, coached, and broken down on video for every pair afterward, by a coach who competes at the 5.0 level and is a Doctor of Chiropractic. Private and small-group lessons are also available.",
+    "description": "In-person pickleball lessons in Volusia County: $80 an hour private, $50 per person for two players, $45 per person for three to five, and $40 per person for six to eight. League teams and groups get their real games filmed, coached, and broken down on video, by a coach who competes at the 5.0 level and is a Doctor of Chiropractic.",
     "url": "https://pickleballchiro.co/lessons/",
     "provider": {
       "@id": "https://pickleballchiro.co/#business"
@@ -538,38 +531,32 @@
     "offers": {
       "@type": "AggregateOffer",
       "lowPrice": "40",
-      "highPrice": "85",
+      "highPrice": "80",
       "priceCurrency": "USD",
       "offerCount": "4",
       "url": "https://forms.gle/Dz98yAxHX2rUjHQx7",
       "availability": "https://schema.org/InStock",
-      "description": "Team Hybrid lessons for league teams and regular groups of 4 to 8 players: $50 per player for one hour on court, with your games filmed, coaching on the weak spots seen, and a timestamped video breakdown of each pair's film afterward (each video runs 20 to 40 minutes and takes about an hour to put together), shared with your notes in a private YouTube playlist and a Google Doc you keep. Private lessons: $85 per hour. Small-group lessons: $50 per person for 2 players, $40 per person for 3. Private lessons and 2-player small groups include a slow-motion clip with a biomechanical analysis of one shot. With 3 players, Lane fills in as the fourth, plays a game with them, and sends one video review of the game afterward for all three.",
+      "description": "Private lessons are $80 per hour. Two players are $50 per person. Three to five players are $45 per person. Six to eight players are $40 per person. Every in-person session is 60 minutes on court. With four or more players, games are filmed and the weak spots coached, then each pair gets a timestamped video breakdown of its film afterward (each video runs 20 to 40 minutes and takes about an hour to put together), shared with notes in a private YouTube playlist and a Google Doc you keep. Private lessons and two-player lessons include a slow-motion clip with a biomechanical analysis of one shot. With three players, Lane fills in as the fourth, plays a game with them, and sends one video review of the game afterward for all three.",
       "offers": [
         {
           "@type": "Offer",
-          "name": "Team Hybrid lesson (4 to 8 players)",
-          "price": "60",
+          "name": "Private lesson (1 hour)",
+          "price": "80",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "60",
+            "price": "80",
             "priceCurrency": "USD",
             "referenceQuantity": {
               "@type": "QuantitativeValue",
               "value": "1",
-              "unitText": "player"
+              "unitText": "hour"
             }
           }
         },
         {
           "@type": "Offer",
-          "name": "Private lesson (1 hour)",
-          "price": "85",
-          "priceCurrency": "USD"
-        },
-        {
-          "@type": "Offer",
-          "name": "Small-group lesson (2 players)",
+          "name": "Two-player lesson",
           "price": "50",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -585,7 +572,23 @@
         },
         {
           "@type": "Offer",
-          "name": "Small-group lesson (3 players)",
+          "name": "Group lesson (3 to 5 players)",
+          "price": "45",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "45",
+            "priceCurrency": "USD",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": "1",
+              "unitText": "player"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Group lesson (6 to 8 players)",
           "price": "40",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -615,15 +618,15 @@
         "name": "Which option should I pick?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "If you play on a league team or with a regular group of 4 or more, pick the team lesson. It's the main thing I do. Not on a team? Get three to seven people you already play with and that's a team for this. If it's just you, or you and one or two friends, open the private and small-group section under Pricing. If you're not local, or want match film reviewed between lessons, try virtual coaching. Still not sure? Text me."
+          "text": "If you play on a league team or with a regular group of 3 or more, pick the team lesson. It's the main thing I do. Three to five players are $45 a person, and six to eight are $40 a person. If it's just you, that's a private lesson at $80 an hour. If it's you and one friend, that's $50 each. Both are listed under Pricing. If you're not local, or want match film reviewed between lessons, try virtual coaching. Still not sure? Text me."
         }
       },
       {
         "@type": "Question",
-        "name": "Isn't $50 a lot for a one-hour group lesson?",
+        "name": "Isn't $40 to $45 a lot for a one-hour group lesson?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For a private lesson, $50 wouldn't raise an eyebrow. For a group of 4 to 8, I get why it might. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep."
+          "text": "A private lesson is $80 an hour, so $45 a person for three to five players, or $40 a person for six to eight, can still look like a lot for a group hour. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep."
         }
       },
       {
@@ -663,7 +666,7 @@
         "name": "Who books and pays, and what if our roster changes?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 4, tell me as early as you can and we'll sort it out. I ask for at least 12 hours' notice to cancel or reschedule."
+          "text": "One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 3, tell me as early as you can and we'll book it as a private or two-player lesson. I ask for at least 12 hours' notice to cancel or reschedule."
         }
       },
       {
@@ -679,7 +682,7 @@
         "name": "What do I get in a private or small-group lesson?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A small group of 2 works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $85 an hour; a small group is $50 each for 2 players or $40 each for 3."
+          "text": "In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A two-player lesson works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $80 an hour, two players are $50 each, three to five players are $45 each, and six to eight are $40 each."
         }
       },
       {
@@ -717,7 +720,7 @@
     "@type": "WebPage",
     "name": "Pickleball Lessons · Dr. Lane Odom",
     "url": "https://pickleballchiro.co/lessons/",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-13",
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": [".hero-headline", ".faq-answer"]
@@ -825,10 +828,10 @@
           <span class="price-tag tier-badge">&#128293; Most Popular</span>
           <div class="tier-top">
             <span class="tier-name">Team Lesson</span>
-            <span class="tier-price">$50 <small>/ player</small></span>
+            <span class="tier-price">$40&ndash;$45 <small>/ player</small></span>
           </div>
-          <p class="tier-who">4&ndash;8 players &middot; league teams &amp; regular groups</p>
-          <p class="tier-desc">One hour on court. I film your real games and coach the weak spots I see. Then I go home and record a breakdown of each pair&rsquo;s film. You keep the videos and notes.</p>
+          <p class="tier-who">3&ndash;8 players &middot; $45 for 3&ndash;5, $40 for 6&ndash;8</p>
+          <p class="tier-desc">One hour on court. I film your real games and coach the weak spots I see. Groups of four to eight get a breakdown of each pair&rsquo;s film to keep. With three, I fill in as your fourth and send one video of that game.</p>
         </div>
         <div class="tier-card card">
           <div class="tier-top">
@@ -847,9 +850,9 @@
         <figcaption>Right after the games: what I saw, while it&rsquo;s still fresh.</figcaption>
       </figure>
       <ol class="steps" style="margin-top: 14px;">
-        <li><span><strong>We play.</strong> Bring your team (4 to 8 players). We play real games while I film from the side.</span></li>
+        <li><span><strong>We play.</strong> Bring your group (3 to 8 players). We play real games while I film from the side. With three, I fill in as your fourth.</span></li>
         <li><span><strong>We fix it.</strong> For the rest of the hour I coach the weak spots I saw, on court, while it&rsquo;s fresh.</span></li>
-        <li><span><strong>I break it down at home.</strong> I watch each pair&rsquo;s film and talk through it on video, with timestamps. It goes up unedited, so you hear everything I see.</span></li>
+        <li><span><strong>I break it down at home.</strong> I watch each pair&rsquo;s film and talk through it on video, with timestamps. It goes up unedited, so you hear everything I see. With three players, that review is one video of the game for all three.</span></li>
         <li><span><strong>You keep it.</strong> Your videos go into a private YouTube playlist and your notes into a Google Doc, so you can rewatch them before the next match.</span></li>
       </ol>
       <h3 class="table-label" id="sample-breakdown">See What a Breakdown Looks Like<span>A real game I broke down on my YouTube channel. Your team&rsquo;s videos look like this, on your own games.</span></h3>
@@ -868,7 +871,7 @@
       <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
       <script>
         (function () {
-          var msg = 'Found a lesson for our team: Dr. Lane Odom films our real games, coaches what we need on court, then sends each pair its own video breakdown to keep. $50 each for 4 to 8 of us, one hour, at Chipshot or a court near us. Take a look: https://pickleballchiro.co/lessons/';
+          var msg = 'Found a lesson for our group: Dr. Lane Odom films our real games, coaches what we need on court, then sends the video breakdown to keep. $45 each for 3 to 5 of us, or $40 each for 6 to 8, one hour, at Chipshot or a court near us. Take a look: https://pickleballchiro.co/lessons/';
           var status = document.getElementById('share-status');
           function copied(ok) { status.textContent = ok ? 'Copied. Paste it into your team group chat.' : 'Send your team this link: pickleballchiro.co/lessons/'; }
           function legacyCopy() {
@@ -971,7 +974,7 @@
 
 
   <!-- ============================================================
-       PRICING — real tables (kept for AI/GEO extractability); private + small group in a closed dropdown
+       PRICING — four in-person tiers plus virtual (kept for AI/GEO extractability)
        ============================================================ -->
   <section class="band fade-up" id="pricing">
     <div class="container">
@@ -986,8 +989,23 @@
           </thead>
           <tbody>
             <tr>
-              <td data-label="Format">Team Lesson, 4&ndash;8 Players <span class="price-tag">Most Popular</span></td>
-              <td data-label="Price">$50/player (4 players = $200)</td>
+              <td data-label="Format">Private</td>
+              <td data-label="Price">$80/hour</td>
+              <td data-label="Includes">On-court coaching, a short slow-motion video (usually 2 to 3 minutes) of a few reps of one shot with my biomechanical breakdown, and your focuses in your portal</td>
+            </tr>
+            <tr>
+              <td data-label="Format">Two Players</td>
+              <td data-label="Price">$50/person ($100)</td>
+              <td data-label="Includes">The same coaching split between you two, plus a slow-motion clip with a biomechanical analysis of one shot</td>
+            </tr>
+            <tr>
+              <td data-label="Format">Three to Five Players <span class="price-tag">Most Popular</span></td>
+              <td data-label="Price">$45/person (4 players = $180)</td>
+              <td data-label="Includes">An hour on court. With four or five, your games are filmed and the weak spots coached, then each pair gets a timestamped video breakdown and written notes to keep. With three, I fill in as your fourth, we play a real game, and I send one video review of that game afterward for all three of you</td>
+            </tr>
+            <tr>
+              <td data-label="Format">Six to Eight Players <span class="price-tag">Most Popular</span></td>
+              <td data-label="Price">$40/person (6 players = $240)</td>
               <td data-label="Includes">An hour on court with your games filmed and the weak spots coached, then a timestamped video breakdown of each pair&rsquo;s film and written notes, yours to keep</td>
             </tr>
             <tr>
@@ -999,38 +1017,8 @@
         </table>
       </div>
 
-      <details class="pricing-packages-toggle" id="private">
-        <summary>Looking for a private or small-group lesson?</summary>
-        <div class="toggle-body">
-          <p>I still teach these. With one or two players we pick one skill, go over the technique and drill it. With three, I fill in as your fourth and we play.</p>
-          <div class="table-wrap">
-            <table class="pricing-table">
-              <thead>
-                <tr><th scope="col">Format</th><th scope="col">Price</th><th scope="col">Includes</th></tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-label="Format">Private, 1-on-1</td>
-                  <td data-label="Price">$85/hour</td>
-                  <td data-label="Includes">On-court coaching, a short slow-motion video (usually 2 to 3 minutes) of a few reps of one shot with my biomechanical breakdown, and your focuses in your portal</td>
-                </tr>
-                <tr>
-                  <td data-label="Format">Small Group, 2 Players</td>
-                  <td data-label="Price">$50/player ($100)</td>
-                  <td data-label="Includes">The same coaching split between you two, plus a slow-motion clip with a biomechanical analysis of one shot</td>
-                </tr>
-                <tr>
-                  <td data-label="Format">Small Group, 3 Players</td>
-                  <td data-label="Price">$40/player ($120)</td>
-                  <td data-label="Includes">I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p>The private and 2-player clip is a close look at one shot and the body mechanics behind it. If you want every pair&rsquo;s games broken down, that&rsquo;s the team lesson.</p>
-          <p><a href="https://forms.gle/Dz98yAxHX2rUjHQx7" target="_blank" rel="noopener noreferrer" data-track="lessons_private_cta">Book a private or small-group lesson &rarr;</a></p>
-        </div>
-      </details>
+      <p class="section-subtext" style="max-width: 640px;">The private and two-player clip is a close look at one shot and the body mechanics behind it. If you want every pair&rsquo;s games broken down, that&rsquo;s a group of four to eight. With three players, I still fill in as your fourth.</p>
+      <p class="section-subtext"><a href="https://forms.gle/Dz98yAxHX2rUjHQx7" target="_blank" rel="noopener noreferrer" data-track="lessons_private_cta">Book a lesson &rarr;</a></p>
 
       <p class="pricing-cap-note" style="text-align:center; margin-top: 12px;">Playing a full league season? <a href="sms:+14079956966" data-track="lessons_season_sms">Message me</a> about being your team&rsquo;s coach for the season.</p>
 
@@ -1072,12 +1060,12 @@
 
         <details class="faq-item">
           <summary>Which option should I pick?</summary>
-          <p class="faq-answer">If you play on a league team or with a regular group of 4 or more, pick the team lesson. It's the main thing I do. Not on a team? Get three to seven people you already play with and that's a team for this. If it's just you, or you and one or two friends, open the <a href="#private" data-track="lessons_faq_private">private and small-group section</a> under Pricing. If you're not local, or want match film reviewed between lessons, try <a href="/virtual-coaching/" data-track="lessons_faq_virtual">virtual coaching</a>. Still not sure? Text me.</p>
+          <p class="faq-answer">If you play on a league team or with a regular group of 3 or more, pick the team lesson. It's the main thing I do. Three to five players are $45 a person, and six to eight are $40 a person. If it's just you, that's a private lesson at $80 an hour. If it's you and one friend, that's $50 each. Both are listed under <a href="#pricing" data-track="lessons_faq_private">Pricing</a>. If you're not local, or want match film reviewed between lessons, try <a href="/virtual-coaching/" data-track="lessons_faq_virtual">virtual coaching</a>. Still not sure? Text me.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Isn't $50 a lot for a one-hour group lesson?</summary>
-          <p class="faq-answer">For a private lesson, $50 wouldn't raise an eyebrow. For a group of 4 to 8, I get why it might. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep.</p>
+          <summary>Isn't $40 to $45 a lot for a one-hour group lesson?</summary>
+          <p class="faq-answer">A private lesson is $80 an hour, so $45 a person for three to five players, or $40 a person for six to eight, can still look like a lot for a group hour. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep.</p>
         </details>
 
         <details class="faq-item">
@@ -1102,7 +1090,7 @@
 
         <details class="faq-item">
           <summary>Who books and pays, and what if our roster changes?</summary>
-          <p class="faq-answer">One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 4, tell me as early as you can and we'll sort it out. I ask for at least 12 hours' notice to cancel or reschedule.</p>
+          <p class="faq-answer">One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 3, tell me as early as you can and we'll book it as a private or two-player lesson. I ask for at least 12 hours' notice to cancel or reschedule.</p>
         </details>
 
         <details class="faq-item">
@@ -1112,7 +1100,7 @@
 
         <details class="faq-item">
           <summary>What do I get in a private or small-group lesson?</summary>
-          <p class="faq-answer">In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A small group of 2 works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $85 an hour; a small group is $50 each for 2 players or $40 each for 3.</p>
+          <p class="faq-answer">In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A two-player lesson works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $80 an hour, two players are $50 each, three to five players are $45 each, and six to eight are $40 each.</p>
         </details>
 
         <details class="faq-item">

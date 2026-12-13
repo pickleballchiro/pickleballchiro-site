@@ -36,7 +36,7 @@ Pro and Premium plans · video reviews every month
 
 [Team Lessons: Your Games Filmed](https://pickleballchiro.co/lessons/)
 
-League teams & groups of 4–8 · Volusia County only
+League teams & groups of 3–8 · Volusia County only
 
 [Book a Lesson](https://forms.gle/Dz98yAxHX2rUjHQx7)
 
