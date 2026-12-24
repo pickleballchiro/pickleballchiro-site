@@ -3,7 +3,7 @@
 
 // Sign-up. The address of the MailerLite form goes here and nowhere else (it is public, not a secret).
 // Empty = not connected: the form shows an error, never a false "on its way".
-const SIGNUP_URL = '';
+const SIGNUP_URL = 'https://assets.mailerlite.com/jsonp/2886437/forms/207771493996692942/subscribe';
 
 // Resolves only when MailerLite says it accepted the address.
 async function sendToMailerLite({ email, source }) {

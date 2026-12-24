@@ -145,7 +145,17 @@
       <h2>Why you’re stuck at 3.5</h2>
       <p class="lead">My free guide covers what keeps costing 3.5 players points and how to start fixing yours.</p>
     </div>
-    <div class="signup"><a class="btn ink" href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" target="_blank" rel="noopener" data-track="guide_35">Get the free guide</a><p class="small">Free on Gumroad. It asks for your email so it can send you the guide.</p></div>
+    <form class="signup" data-source="home" action="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" method="get" novalidate>
+      <div class="ask">
+        <label for="email">Your email</label>
+        <input id="email" type="email" autocomplete="email" inputmode="email" placeholder="name@email.com" aria-describedby="err fine">
+        <p class="error" id="err">Check that email address and try again.</p>
+        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" class="trap" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn ink">Send me the free guide</button>
+        <p class="small" id="fine">I might also email you a coaching tip now and then. Unsubscribe any time. <a href="/privacy/" style="color:inherit;text-decoration-color:currentColor">Privacy</a></p>
+      </div>
+      <div class="done" tabindex="-1" role="status"><p class="display">Check your email</p><p>Your guide is on its way. If you don’t see it, look in spam or promotions, or <a href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" data-track="guide_35_backup" style="padding-block:11px" target="_blank" rel="noopener">get it here</a>.</p><p>While you wait, send me a game and I’ll tell you the one thing I’d work on first. Your first one is free.</p><p><a class="link" href="/free-analysis/" data-track="after_signup_analysis">Get a free gameplay analysis</a></p></div>
+    </form>
   </div>
 </section>
 </main>
@@ -162,6 +172,6 @@
   <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
 </div></footer>
 <!--/email_off-->
-<script src="/site.js?v=497dc0fc"></script>
+<script src="/site.js?v=e11dd913"></script>
 </body>
 </html>

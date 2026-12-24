@@ -42,7 +42,17 @@
     <h1>Stop <em>guessing</em><br>what to practice</h1>
     <p class="goal">Playing at 3.0 or 3.5? Let’s get you to 4.0.</p>
     <p class="lead">Start with my free guide, <b>Why You’re Stuck at 3.5</b>. It covers what keeps costing you points and how to start fixing it.</p>
-    <div class="signup"><a class="btn" href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" target="_blank" rel="noopener" data-track="guide_35">Get the free guide</a><p class="small">Free on Gumroad. It asks for your email so it can send you the guide.</p></div>
+    <form class="signup" data-source="bio" action="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" method="get" novalidate>
+      <div class="ask">
+        <label for="email">Your email</label>
+        <input id="email" type="email" autocomplete="email" inputmode="email" placeholder="name@email.com" aria-describedby="err fine">
+        <p class="error" id="err">Check that email address and try again.</p>
+        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" class="trap" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn">Send me the free guide</button>
+        <p class="small" id="fine">I might also email you a coaching tip now and then. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>
+      </div>
+      <div class="done" tabindex="-1" role="status"><p class="display">Check your email</p><p>Your guide is on its way. If you don’t see it, look in spam or promotions, or <a href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" data-track="guide_35_backup" style="padding-block:11px" target="_blank" rel="noopener">get it here</a>.</p><p>While you wait, send me a game and I’ll tell you the one thing I’d work on first. Your first one is free.</p><p><a class="link" href="/free-analysis/" data-track="after_signup_analysis">Get a free gameplay analysis</a></p></div>
+    </form>
     <p class="creds"><strong>Dr. Lane Odom, pickleball coach</strong><br>4.7 DUPR, 20+ medals at 4.5 and up, Doctor of Chiropractic</p>
   </div>
 </section>
@@ -77,6 +87,6 @@
   <div class="legal" style="margin-top:0"><span>Pickleball Chiro LLC</span><a href="/gear/">Gear I use</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></div>
 </div></footer>
 <!--/email_off-->
-<script src="/site.js?v=497dc0fc"></script>
+<script src="/site.js?v=e11dd913"></script>
 </body>
 </html>
