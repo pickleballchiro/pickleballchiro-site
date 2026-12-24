@@ -2,19 +2,21 @@
 
 Canonical: https://pickleballchiro.co/why-youre-stuck-at-3-5/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
+
+[Pickleball Chiro](https://pickleballchiro.co/)
+
+MenuClose
 
 ## Why You’re Stuck at 3.5: The Five Leaks
 
 You have the shots. You’re losing the same point over and over. Here’s where, and here’s the fix for each.
 
-4.7 DUPR Doctor of Chiropractic PCI Certified Coach
-
 By [Dr. Lane Odom, DC](https://pickleballchiro.co/about/) · PCI Certified Coach · Published September 13, 2026 · Updated October 12, 2026 · 10 min read
 
 A 3.5 player isn’t missing a shot. A 3.5 player has a leak: one shot or movement pattern that loses the same point several times a game. Most 3.0–4.0 players have exactly one, it’s almost always in the first four shots or the transition zone, and it’s why drilling harder hasn’t moved your rating.
 
-I coach players between 3.0 and 4.0 in person across Volusia County, Florida, and virtually anywhere through game film. I’m also a Doctor of Chiropractic, so I watch the body as closely as the paddle. After a few hundred hours of lessons and film reviews, the same five leaks keep showing up. Every player I’ve seen stuck at 3.5 has at least one of them. Most have exactly one.
+I coach players between 3.0 and 4.0 in person across Volusia County, Florida, and virtually anywhere through game film. I’m also a Doctor of Chiropractic, so I watch the body as closely as the paddle. In lessons and on film, the same five leaks keep showing up. Every player I’ve seen stuck at 3.5 has at least one of them. Most have exactly one.
 
 This article walks through all five: how each one shows up in a rec game, why it happens, and what actually fixes it. Read the whole thing, then use the self-checks to find yours. Try the [free 15-question quiz](https://pickleballchiro.co/quiz/) for a look at your game and one thing to practice next.
 
@@ -172,11 +174,11 @@ So when a coach, a rating system, or a self-assessment says “you are a 3.5,”
 
 ### What to Do Next
 
-Pick your leak. Run its 10-minute drill twice a week for a month instead of playing one more rec game. That alone moves most 3.5s.
+Pick your leak. Run its 10-minute drill twice a week for a month instead of playing one more rec game.
 
-If you want my read on your specific game, that happens on [Crestline](https://www.gocrestline.app/coaches/lane-odom): you send footage (drills are fine: serves, returns, resets, volleys, dinks), I break down exactly which leak it is and what to do about it, and you get a drill plan built around it. It works from anywhere and starts free. If you’re in Volusia County, Florida, [in-person lessons](https://pickleballchiro.co/lessons/) are the other route.
+If you want my read on your specific game, that happens on [Crestline](https://www.gocrestline.app/coaches/lane-odom): you send me a game (one you lost usually shows me the most), I break down exactly which leak it is and what to do about it, and on Pro and Premium you get a drill plan built around it. It works from anywhere and starts free. If you’re in Volusia County, Florida, [in-person lessons](https://pickleballchiro.co/lessons/) are the other route.
 
-[Get My Read on Your Game →](https://www.gocrestline.app/coaches/lane-odom) [Take the Free Diagnosis →](https://pickleballchiro.co/quiz/)
+[Get a free gameplay analysis](https://pickleballchiro.co/free-analysis/) [Take the free quiz](https://pickleballchiro.co/quiz/)
 
 ### Questions
 

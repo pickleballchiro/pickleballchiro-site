@@ -17,6 +17,8 @@ PAGES = [
     ("Chiropractic Rehab Plan", "https://pickleballchiro.co/rehab-plan/", "rehab-plan/index.html"),
     ("Virtual Pickleball Coaching", "https://pickleballchiro.co/virtual-coaching/", "virtual-coaching/index.html"),
     ("What Should You Practice Next? (quiz)", "https://pickleballchiro.co/quiz/", "quiz/index.html"),
+    ("Free Gameplay Analysis", "https://pickleballchiro.co/free-analysis/", "free-analysis/index.html"),
+    ("Gear I Use", "https://pickleballchiro.co/gear/", "gear/index.html"),
     ("Links / Bio Hub", "https://pickleballchiro.co/links/", "links/index.html"),
 ]
 

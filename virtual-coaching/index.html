@@ -1,944 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Virtual pickleball coaching with Dr. Lane Odom: 4.7 DUPR, Doctor of Chiropractic, PCI Certified Coach. Send game footage, get expert feedback and drills from anywhere." />
-  <title>Virtual Pickleball Coaching Online &middot; Dr. Lane Odom</title>
-  <link rel="canonical" href="https://pickleballchiro.co/virtual-coaching/" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <!-- Favicon: orange pickleball -->
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <!-- Social link previews (IG DMs, texts, etc.) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pickleballchiro.co/virtual-coaching/" />
-  <meta property="og:title" content="Virtual Pickleball Coaching Online | Dr. Lane Odom" />
-  <meta property="og:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Virtual pickleball coaching through Crestline, for players anywhere in the world." />
-  <meta property="og:image" content="https://pickleballchiro.co/images/profile.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Virtual Pickleball Coaching Online | Dr. Lane Odom" />
-  <meta name="twitter:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Virtual pickleball coaching through Crestline, for players anywhere in the world." />
-  <meta name="twitter:image" content="https://pickleballchiro.co/images/profile.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
-
-  <!-- Reuse the site's shared stylesheet so colors, fonts, and buttons match exactly.
-       The leading slash means "from the top of the site", so it works from /virtual-coaching too. -->
-  <link rel="stylesheet" href="/styles.css" />
-
-  <!-- Page-specific tweak: mirrors the /lessons hero-headline sizing pattern since this
-       headline is also longer than the homepage's one-liner. -->
-  <style>
-    .hero-headline--vc {
-      font-size: clamp(1.5rem, 6.4vw, 2.9rem);
-    }
-    .hero-name--vc {
-      font-size: clamp(0.6rem, 3vw, 0.95rem);
-      letter-spacing: 0.08em;
-      white-space: nowrap;
-    }
-  
-    .video-grid { display: grid; gap: 22px; }
-    .video-card--short { max-width: 360px; margin: 0 auto 22px; }
-    .video-card { background: var(--card, #202226); border-radius: 12px; padding: 14px 14px 18px; border: 1px solid rgba(255,255,255,0.08); }
-    .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #000; margin-bottom: 12px; }
-    .video-frame--short { aspect-ratio: 9 / 16; }
-    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  </style>
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
-  <script src="/analytics.js"></script>
-
-  <!-- Structured data: canonical Person + business entity (same @ids as the homepage, so every page carries the full entity) -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@id": "https://pickleballchiro.co/#lane-odom",
-      "@type": "Person",
-      "name": "Dr. Lane Odom",
-      "alternateName": "The Pickleball Chiro",
-      "honorificSuffix": "DC",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic",
-      "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.",
-      "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.",
-      "worksFor": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693778",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "knowsAbout": [
-        "Pickleball coaching",
-        "Chiropractic",
-        "Sports performance",
-        "Injury rehabilitation"
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "license",
-          "name": "Doctor of Chiropractic, licensed in Florida",
-          "educationalLevel": "Professional degree",
-          "recognizedBy": {
-            "@type": "CollegeOrUniversity",
-            "name": "Palmer College of Chiropractic"
-          },
-          "dateCreated": "2025-03"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "certification",
-          "name": "PCI Certified Coach",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Pickleball Coaching International"
-          },
-          "dateCreated": "2026"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "LocalBusiness",
-        "ProfessionalService"
-      ],
-      "@id": "https://pickleballchiro.co/#business",
-      "name": "Pickleball Chiro",
-      "legalName": "Pickleball Chiro LLC",
-      "foundingDate": "2026",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "logo": "https://pickleballchiro.co/images/profile.jpg",
-      "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.",
-      "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.",
-      "priceRange": "$40-$1,995",
-      "telephone": "+14079956966",
-      "email": "drlanepickleballchiro@gmail.com",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "contactType": "customer service",
-          "telephone": "+14079956966",
-          "email": "drlanepickleballchiro@gmail.com",
-          "url": "https://pickleballchiro.co/contact/",
-          "areaServed": "US",
-          "availableLanguage": "English"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "29.21",
-        "longitude": "-81.06"
-      },
-      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc",
-      "founder": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "employee": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "Volusia County, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Daytona Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Ormond Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "New Smyrna Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Port Orange, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Edgewater, FL"
-        }
-      ],
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693780",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Michael Caviness"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Laura Cadigan"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "The results have been incredible. My knee and shoulder feel stronger and more stable, I'm moving better on the court, and I have more confidence in my game than I've had in a long time. Working with him has been one of the best investments I've made in my health, mobility, and athletic performance."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amanda Maxim"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I can't recommend working with Lane enough! In just two weeks, he's helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you're looking to level up, Lane is the coach to call!"
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Katy Savage"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I've had the pleasure of coaching alongside Lane Odom and also being coached by him as my mixed doubles partner, and the improvement in my game has been huge. Lane has a keen eye for body mechanics \u2014 he sees things in your movement that other coaches miss, and he's incredibly generous with his advice. He's helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective. My movement on the court has genuinely improved because of him. If you're looking for a coach who combines technical skill with real insight into how the body works, I can't recommend Lane enough."
-        }
-      ],
-      "makesOffer": [
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/lessons/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "In-Person Pickleball Lessons",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/lessons/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/rehab-plan/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Chiropractic Rehab Plan",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/rehab-plan/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/virtual-coaching/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Virtual Pickleball Coaching (Crestline)",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.",
-            "url": "https://pickleballchiro.co/virtual-coaching/",
-            "areaServed": "Worldwide"
-          }
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday"
-          ],
-          "opens": "08:00",
-          "closes": "19:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "08:00",
-          "closes": "18:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "12:00",
-          "closes": "18:00"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://pickleballchiro.co/#website",
-      "name": "The Pickleball Chiro",
-      "alternateName": "Pickleball Chiro",
-      "url": "https://pickleballchiro.co/",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://pickleballchiro.co/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Virtual Pickleball Coaching",
-          "item": "https://pickleballchiro.co/virtual-coaching/"
-        }
-      ]
-    }
-  ]
-}
-</script>
-
-  <!-- Structured data: the service itself -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Virtual Pickleball Coaching",
-    "serviceType": "Online pickleball coaching",
-    "description": "Async virtual pickleball coaching through Crestline: send game or drill footage, get written or voice-and-video feedback and a custom drill plan from a coach who competes at the 5.0 level and a Doctor of Chiropractic. Available to players anywhere.",
-    "url": "https://pickleballchiro.co/virtual-coaching/",
-    "provider": { "@id": "https://pickleballchiro.co/#business" },
-    "areaServed": "Worldwide",
-    "offers": {
-      "@type": "AggregateOffer",
-      "lowPrice": "0",
-      "highPrice": "199",
-      "priceCurrency": "USD",
-      "offerCount": "4",
-      "url": "https://www.gocrestline.app/coaches/lane-odom",
-      "availability": "https://schema.org/InStock",
-      "description": "Crestline: free trial (gameplay diagnosis) and monthly plans Pro $99 (2 video reviews) and Premium $199 (4 video reviews)."
-    }
-  }
-  </script>
-
-  <!-- Structured data: the FAQ block further down the page -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How does virtual pickleball coaching work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It runs on the three-step loop above: you upload footage through Crestline, I break it down and send feedback in the format your plan includes, then you get a drill plan built around exactly what showed up in that footage. Pro covers 2 reviews a month and Premium covers 4, about one a week, so pick the plan that matches how often you want feedback."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "I'm not great with technology. Is this hard?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "If you can take a video on your phone, you can do this. You film a game, open Crestline, and upload the video. My review comes back in the same place. If you get stuck on the first upload, message me and I'll walk you through it."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "I don't like watching myself on video. Do I have to?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Almost nobody does at first. You don't have to study it: I watch the whole thing and tell you the one or two things that matter most. Seeing it once is usually when it clicks, because you can finally see what everyone's been telling you."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is a review worth paying for?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Start with the free gameplay diagnosis and decide after. You get your own match broken down by someone who plays at a 5.0 level and knows the body, plus a plan for what to fix first. You can rewatch it as often as you like, which you can't do with a lesson you only hear once."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to live near Florida to work with you?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No, that's the point of this page. In-person lessons only run in Volusia County, FL, but footage review doesn't care where you're standing when you film it. If you do live nearby, in-person team lessons are still worth a look."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "I already take a team lesson with you. Does this help?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. It's the same breakdown I do after a team lesson, on a match you film yourself. Send a league match between sessions and you'll know whether the fix from the lesson is showing up when it counts."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What's included in a Crestline coaching program?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The pricing table above breaks down exactly what each plan includes. The short version: both monthly plans get voice-and-video footage review with a custom drill plan and priority replies. Pro covers 2 video reviews a month; Premium covers 4 and adds strength, rehab, and nutrition support. Start with the free gameplay diagnosis, then pick the plan that fits how much feedback you want."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if I don't have game footage yet?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "That's fine. Any video from your phone works to start, even a casual drill or practice game. No special camera or setup needed. Once I see how you move and play, I'll tell you exactly what to film next to get the most out of your review."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I switch or cancel my plan later?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Crestline virtual coaching is a monthly subscription you manage directly in your Crestline account, so you can change plans or cancel anytime before your next billing date."
-        }
-      }
-    ]
-  }
-  </script>
-
-  <!-- Structured data: page-level freshness + speakable FAQ answers for voice/AI citation -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Virtual Pickleball Coaching · Dr. Lane Odom",
-    "url": "https://pickleballchiro.co/virtual-coaching/",
-    "dateModified": "2026-10-18",
-    "speakable": {
-      "@type": "SpeakableSpecification",
-      "cssSelector": [".faq-answer"]
-    }
-  }
-  </script>
-
-  <!-- Structured data: the embedded match analyses -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Game film breakdowns embedded on this page",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "item": {
-          "@type": "VideoObject",
-          "name": "3.0 Rec Game Match Analysis",
-          "description": "A full rec game at the 3.0 level, broken down point by point: where the leaks are, why they happen, and what to drill.",
-          "thumbnailUrl": "https://i.ytimg.com/vi/xMtTSqcm0SU/hqdefault.jpg",
-          "uploadDate": "2026-08-27",
-          "duration": "PT25M11S",
-          "contentUrl": "https://www.youtube.com/watch?v=xMtTSqcm0SU",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/xMtTSqcm0SU",
-          "creator": { "@id": "https://pickleballchiro.co/#lane-odom" },
-          "publisher": { "@id": "https://pickleballchiro.co/#business" }
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "item": {
-          "@type": "VideoObject",
-          "name": "4.5 Men's Doubles Match Analysis",
-          "description": "A 4.5 men's doubles match reviewed the way a Crestline submission gets reviewed: patterns, decisions, and the physical side of the game.",
-          "thumbnailUrl": "https://i.ytimg.com/vi/9weUOg7VKoE/hqdefault.jpg",
-          "uploadDate": "2026-08-20",
-          "duration": "PT31M15S",
-          "contentUrl": "https://www.youtube.com/watch?v=9weUOg7VKoE",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/9weUOg7VKoE",
-          "creator": { "@id": "https://pickleballchiro.co/#lane-odom" },
-          "publisher": { "@id": "https://pickleballchiro.co/#business" }
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "item": {
-          "@type": "VideoObject",
-          "name": "4.5 Rec Play Game Analysis",
-          "description": "Rec play at 4.5, analyzed for the one or two patterns that separate the players who keep climbing from the ones who stall.",
-          "thumbnailUrl": "https://i.ytimg.com/vi/9_0esVmdwbs/hqdefault.jpg",
-          "uploadDate": "2026-08-02",
-          "duration": "PT26M56S",
-          "contentUrl": "https://www.youtube.com/watch?v=9_0esVmdwbs",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/9_0esVmdwbs",
-          "creator": { "@id": "https://pickleballchiro.co/#lane-odom" },
-          "publisher": { "@id": "https://pickleballchiro.co/#business" }
-        }
-      }
-    ]
-  }
-  </script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://assets.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://pickleballchiro.gumroad.com; base-uri 'self'; object-src 'none'">
+<title>Virtual Pickleball Coaching Online · Dr. Lane Odom</title>
+<meta name="theme-color" content="#121316">
+<meta name="description" content="Virtual pickleball coaching with Dr. Lane Odom: 4.7 DUPR, Doctor of Chiropractic, PCI Certified Coach. Send game footage, get expert feedback and drills from anywhere.">
+<link rel="canonical" href="https://pickleballchiro.co/virtual-coaching/" />
+<meta property="og:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Virtual pickleball coaching through Crestline, for players anywhere in the world.">
+<meta property="og:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:site_name" content="Pickleball Chiro">
+<meta property="og:title" content="Virtual Pickleball Coaching Online | Dr. Lane Odom">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pickleballchiro.co/virtual-coaching/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Virtual pickleball coaching through Crestline, for players anywhere in the world.">
+<meta name="twitter:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta name="twitter:title" content="Virtual Pickleball Coaching Online | Dr. Lane Odom">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://pickleballchiro.co/#lane-odom", "@type": "Person", "name": "Dr. Lane Odom", "alternateName": "The Pickleball Chiro", "honorificSuffix": "DC", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic", "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.", "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.", "worksFor": {"@id": "https://pickleballchiro.co/#business"}, "sameAs": ["https://www.wikidata.org/wiki/Q141693778", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "knowsAbout": ["Pickleball coaching", "Chiropractic", "Sports performance", "Injury rehabilitation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Doctor of Chiropractic, licensed in Florida", "educationalLevel": "Professional degree", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Palmer College of Chiropractic"}, "dateCreated": "2025-03"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "PCI Certified Coach", "recognizedBy": {"@type": "Organization", "name": "Pickleball Coaching International"}, "dateCreated": "2026"}]}, {"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://pickleballchiro.co/#business", "name": "Pickleball Chiro", "legalName": "Pickleball Chiro LLC", "foundingDate": "2026", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "logo": "https://pickleballchiro.co/images/profile.jpg", "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.", "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.", "priceRange": "$40-$1,995", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "url": "https://pickleballchiro.co/contact/", "areaServed": "US", "availableLanguage": "English"}], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "29.21", "longitude": "-81.06"}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc", "founder": {"@id": "https://pickleballchiro.co/#lane-odom"}, "employee": {"@id": "https://pickleballchiro.co/#lane-odom"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Volusia County, FL"}, {"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "sameAs": ["https://www.wikidata.org/wiki/Q141693780", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "makesOffer": [{"@type": "Offer", "url": "https://pickleballchiro.co/lessons/", "itemOffered": {"@type": "Service", "name": "In-Person Pickleball Lessons", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/lessons/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/rehab-plan/", "itemOffered": {"@type": "Service", "name": "Chiropractic Rehab Plan", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/rehab-plan/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/virtual-coaching/", "itemOffered": {"@type": "Service", "name": "Virtual Pickleball Coaching (Crestline)", "provider": {"@id": "https://pickleballchiro.co/#business"}, "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.", "url": "https://pickleballchiro.co/virtual-coaching/", "areaServed": "Worldwide"}}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00"}]}, {"@type": "WebSite", "@id": "https://pickleballchiro.co/#website", "name": "The Pickleball Chiro", "alternateName": "Pickleball Chiro", "url": "https://pickleballchiro.co/", "inLanguage": "en-US", "publisher": {"@id": "https://pickleballchiro.co/#business"}, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pickleballchiro.co/"}, {"@type": "ListItem", "position": 2, "name": "Virtual Pickleball Coaching", "item": "https://pickleballchiro.co/virtual-coaching/"}]}, {"@type": "Service", "name": "Virtual Pickleball Coaching", "serviceType": "Online pickleball coaching", "description": "Async virtual pickleball coaching through Crestline: send game or drill footage, get a written diagnosis on the free trial, or voice-and-video feedback and a custom drill plan on Pro and Premium, from a coach who plays at a 5.0 level and a Doctor of Chiropractic. Available to players anywhere.", "url": "https://pickleballchiro.co/virtual-coaching/", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": "Worldwide", "offers": {"@type": "AggregateOffer", "lowPrice": "0", "highPrice": "199", "priceCurrency": "USD", "offerCount": "4", "url": "https://www.gocrestline.app/coaches/lane-odom", "availability": "https://schema.org/InStock", "description": "Crestline: free trial (gameplay diagnosis) and monthly plans Pro $99 (2 video reviews) and Premium $199 (4 video reviews)."}}, {"@type": "WebPage", "name": "Virtual Pickleball Coaching · Dr. Lane Odom", "url": "https://pickleballchiro.co/virtual-coaching/", "dateModified": "2026-10-18"}, {"@type": "VideoObject", "name": "3.0 Rec Game Match Analysis", "description": "A full 3.0 rec game broken down point by point by Dr. Lane Odom: where the points are lost, why, and what to do instead.", "thumbnailUrl": "https://i.ytimg.com/vi/xMtTSqcm0SU/hqdefault.jpg", "uploadDate": "2026-08-27", "duration": "PT25M11S", "contentUrl": "https://www.youtube.com/watch?v=xMtTSqcm0SU", "embedUrl": "https://www.youtube-nocookie.com/embed/xMtTSqcm0SU", "creator": {"@id": "https://pickleballchiro.co/#lane-odom"}, "publisher": {"@id": "https://pickleballchiro.co/#business"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kind of game should I send?", "acceptedAnswer": {"@type": "Answer", "text": "If you can, one against players at your level or better that you lost or that gave you trouble. I want to see where you struggle. Any game you already have works too. Here’s how to pick one and trim it to 4 minutes."}}, {"@type": "Question", "name": "I’m not great with technology. Is this hard?", "acceptedAnswer": {"@type": "Answer", "text": "If you can take a video on your phone, you can do this. If you get stuck on the first upload, message me and I’ll walk you through it."}}, {"@type": "Question", "name": "I don’t like watching myself on video", "acceptedAnswer": {"@type": "Answer", "text": "Almost nobody does at first. You don’t have to study it. I watch the whole thing and tell you the one thing that matters most."}}, {"@type": "Question", "name": "What if I don’t have any footage yet?", "acceptedAnswer": {"@type": "Answer", "text": "Film your next rec game. You don’t need a special camera. Here’s how to set up your phone."}}, {"@type": "Question", "name": "I already take lessons with you. Does this help?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send me a league match between lessons and we’ll know whether the fix is showing up when it counts."}}, {"@type": "Question", "name": "Do I need to live near Florida to work with you?", "acceptedAnswer": {"@type": "Answer", "text": "No. In-person lessons only run in Volusia County, Florida, but I can watch your game wherever you filmed it. If you do live nearby, team lessons are worth a look."}}, {"@type": "Question", "name": "Can I switch or cancel my plan later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It’s a monthly subscription you manage in your Crestline account, so you can change plans or cancel anytime before your next billing date."}}]}]}</script>
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Oswald.woff2" crossorigin>
+<link rel="stylesheet" href="/matchday.css?v=84a7e385">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
+<script src="/analytics.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <!--email_off-->
-
-  <!-- ============================================================
-       HERO (always visible on load, no fade-up)
-       ============================================================ -->
-  <section class="hero">
-    <div class="container">
-      <img src="/images/profile-192.jpg" srcset="/images/profile-192.jpg 192w, /profile.jpg 600w" sizes="96px" width="96" height="96" alt="Dr. Lane Odom, DC" class="hero-photo" fetchpriority="high" />
-      <p class="hero-name hero-name--vc">Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <h1 class="hero-headline hero-headline--vc">Virtual Pickleball Coaching, <span class="highlight">Wherever You Play</span></h1>
-      <p class="hero-sub">Film a match on your phone and send it in. I&rsquo;ll show you what&rsquo;s costing you points and what to fix first. From a coach who still competes at the 5.0 level and a Doctor of Chiropractic who knows how your body moves. No court to book, no schedule to work around.</p>
-      <div class="chip-row">
-        <span class="chip">4.7 DUPR</span>
-        <span class="chip">Doctor of Chiropractic</span>
-        <span class="chip">PCI Certified Coach</span>
-      </div>
-      <div class="hero-cta-wrap">
-        <a href="https://www.gocrestline.app/coaches/lane-odom" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_hero_cta">See the Program on Crestline <span class="arrow">&rarr;</span></a>
-        <p class="cta-note">Start with a free gameplay diagnosis. Questions first? DM me on Instagram or send an email.</p>
-      </div>
+<header class="top"><div class="wrap"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+  <nav aria-label="Main"><a href="/virtual-coaching/" aria-current="page">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn line compact" href="/free-analysis/" data-track="nav_analysis">Free gameplay analysis</a></nav>
+  <details class="menu"><summary><span class="open">Menu</span><span class="close">Close</span></summary>
+    <nav class="sheet" aria-label="Menu"><a href="/virtual-coaching/" aria-current="page">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn" href="/free-analysis/" data-track="menu_analysis">Free gameplay analysis</a></nav>
+  </details>
+</div></header>
+<main id="main">
+<section class="hero framed">
+  <div class="wrap copy">
+    <h1 class="service">Virtual pickleball coaching</h1>
+    <p class="lead">Film a game on your phone, wherever you play. I’ll send back a video of it with me talking you through what’s costing you points and what to fix first.</p>
+    <div class="actions">
+      <a class="btn" href="/free-analysis/" data-track="virtual_analysis">Get a free gameplay analysis</a>
+      <a class="btn line" href="#pricing" data-track="virtual_plans">See plans</a>
     </div>
-  </section>
-
-
-  <!-- ============================================================
-       IS THIS YOU — who virtual coaching is for
-       ============================================================ -->
-  <section class="band fade-up">
-    <div class="container">
-      <span class="eyebrow">Sound Familiar?</span>
-      <h2 class="section-title">Is This You?</h2>
-      <ul class="fit-list">
-        <li class="fit-item"><span class="fit-mark yes" aria-hidden="true">&#10003;</span><span>You play a league or a regular group, and you can tell something&rsquo;s off but can&rsquo;t name it.</span></li>
-        <li class="fit-item"><span class="fit-mark yes" aria-hidden="true">&#10003;</span><span>Everyone gives you a different tip, and you want one person to watch you play and tell you what to fix first.</span></li>
-        <li class="fit-item"><span class="fit-mark yes" aria-hidden="true">&#10003;</span><span>You don&rsquo;t live near Volusia County, or you want your matches reviewed between in-person lessons.</span></li>
-        <li class="fit-item"><span class="fit-mark yes" aria-hidden="true">&#10003;</span><span>You&rsquo;d rather fit coaching around your week than around a court schedule.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       HOW IT WORKS — async submit / review / drill loop
-       ============================================================ -->
-  <section class="fade-up">
-    <div class="container">
-      <span class="eyebrow">How It Works</span>
-      <h2 class="section-title">Coaching That Fits Your Life, Not A Court Schedule</h2>
-      <p class="section-subtext">Same whole chain approach as in-person lessons. I look at your technique and the chain of legs, hips, core, and arm behind it, delivered async, wherever you are.</p>
-      <div class="stage-grid stagger">
-
-        <div class="stage-card card">
-          <p class="stage-label">Step 1</p>
-          <h3 class="stage-title">Send Footage</h3>
-          <p class="stage-body">Film a game or drill session on your phone and upload it through Crestline: 2 a month on Pro, 4 a month (about one a week) on Premium. No special equipment, no scheduling around a court.</p>
-        </div>
-
-        <div class="stage-card card">
-          <p class="stage-label">Step 2</p>
-          <h3 class="stage-title">Get Reviewed</h3>
-          <p class="stage-body">I break down the footage and send back feedback (a written diagnosis on the free trial, voice and video with live commentary on Pro and Premium) on your technique and the chain of movement behind it.</p>
-        </div>
-
-        <div class="stage-card card">
-          <p class="stage-label">Step 3</p>
-          <h3 class="stage-title">Drill The Fix</h3>
-          <p class="stage-body">Every review comes with a custom drill plan built around exactly what I see in your footage, so you know exactly what to work on before the next review.</p>
-        </div>
-
-      </div>
-
-      <div class="callout">
-        <p>Everything happens through Crestline: footage submission, feedback, and your drill plans all live in one place, so you can see your progress from review to review.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       REAL BREAKDOWNS — the YouTube match analyses, embedded so the
-       page shows the actual product instead of describing it
-       ============================================================ -->
-  <section class="fade-up" id="breakdowns">
-    <div class="container">
-      <span class="eyebrow">Watch a Real Breakdown</span>
-      <h2 class="section-title">This Is What a Review Looks Like</h2>
-      <p class="section-subtext">A minute from a women&rsquo;s 3.5 game, then three full match analyses from my <a href="https://www.youtube.com/@pickleballchiro" target="_blank" rel="noopener noreferrer" data-track="vc_youtube_channel">YouTube channel</a>. A Crestline review is the same read, on your footage, with a drill plan attached.</p>
-      <div class="video-card video-card--short">
-        <div class="video-frame video-frame--short">
-          <iframe src="https://www.youtube-nocookie.com/embed/DZxSskANi24" title="Never stand here when your partner is serving, from a women's 3.5 game breakdown by Dr. Lane Odom" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-        <h3 class="stage-title">Women&rsquo;s 3.5 Game: Where to Stand on Your Partner&rsquo;s Serve</h3>
-        <p class="stage-body">A clip from a breakdown of a women&rsquo;s 3.5 game, the same kind of read you get on your own footage.</p>
-      </div>
-      <div class="video-grid stagger">
-        <div class="video-card">
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/xMtTSqcm0SU" title="3.0 Rec Game Match Analysis by Dr. Lane Odom" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          </div>
-          <h3 class="stage-title">3.0 Rec Game Match Analysis</h3>
-          <p class="stage-body">A full rec game at the 3.0 level, broken down point by point: where the leaks are, why they happen, and what to drill.</p>
-        </div>
-        <div class="video-card">
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/9weUOg7VKoE" title="4.5 Men's Doubles Match Analysis by Dr. Lane Odom" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          </div>
-          <h3 class="stage-title">4.5 Men's Doubles Match Analysis</h3>
-          <p class="stage-body">A 4.5 men's doubles match reviewed the way a Crestline submission gets reviewed: patterns, decisions, and the physical side of the game.</p>
-        </div>
-        <div class="video-card">
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/9_0esVmdwbs" title="4.5 Rec Play Game Analysis by Dr. Lane Odom" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          </div>
-          <h3 class="stage-title">4.5 Rec Play Game Analysis</h3>
-          <p class="stage-body">Rec play at 4.5, analyzed for the one or two patterns that separate the players who keep climbing from the ones who stall.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       PRICING — real table, per the platform-optimization audit's
-       note that AI systems extract pricing tables more reliably
-       than prose or card layouts.
-       ============================================================ -->
-  <section class="band fade-up" id="pricing">
-    <div class="container">
-      <span class="eyebrow">Investment</span>
-      <h2 class="section-title">Crestline Pricing</h2>
-      <p class="section-subtext">Every plan includes footage review and a custom drill plan. Pick the plan that matches how much feedback you want.</p>
-
-      <div class="table-wrap">
-        <table class="pricing-table">
-          <thead>
-            <tr>
-              <th scope="col">Plan</th>
-              <th scope="col">Price</th>
-              <th scope="col">Reviews / Month</th>
-              <th scope="col">Feedback Format</th>
-              <th scope="col">Response Time</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td data-label="Plan">Free Trial</td>
-              <td data-label="Price">$0/mo</td>
-              <td data-label="Reviews / Month">1 total (one video, one time)</td>
-              <td data-label="Feedback Format">Gameplay diagnosis: written, up to a 4 min clip, biggest limitation identified</td>
-              <td data-label="Response Time">N/A</td>
-            </tr>
-            <tr>
-              <td data-label="Plan">Pro</td>
-              <td data-label="Price">$99/mo</td>
-              <td data-label="Reviews / Month">2 video reviews</td>
-              <td data-label="Feedback Format">Voice + video feedback with live commentary, custom drill plan</td>
-              <td data-label="Response Time">Within 3 days, usually sooner</td>
-            </tr>
-            <tr>
-              <td data-label="Plan">Premium</td>
-              <td data-label="Price">$199/mo</td>
-              <td data-label="Reviews / Month">4 video reviews</td>
-              <td data-label="Feedback Format">Voice + video feedback with live commentary, custom drill and training plan, strength, rehab &amp; nutrition support</td>
-              <td data-label="Response Time">Within 3 days, usually sooner</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-
-      <div class="hero-cta-wrap" style="margin-top: 28px;">
-        <a href="https://www.gocrestline.app/coaches/lane-odom" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_pricing_cta">See the Program on Crestline <span class="arrow">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       VIRTUAL COACHING REVIEW
-       ============================================================ -->
-  <section class="reviews-section band fade-up">
-    <div class="container">
-      <span class="eyebrow">What Virtual Clients Say</span>
-      <h2 class="section-title">Real Results, Real Reviews</h2>
-      <div class="review-grid stagger">
-
-        <div class="review-card review-card--wide card">
-          <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-          <p class="review-text">&ldquo;I can&rsquo;t recommend working with Lane enough! In just two weeks, he&rsquo;s helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you&rsquo;re looking to level up, Lane is the coach to call!&rdquo;</p>
-          <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">A</span>
-            <div>
-              <p class="review-name">Amanda Maxim</p>
-              <p class="review-source">Google review</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="review-card card">
-          <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-          <p class="review-text">&ldquo;Lane provided a detailed explanation of my video. His feedback was specific and actionable. He provided feedback about what was working and areas that need improvement. I would absolutely recommend him.&rdquo;</p>
-          <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">N</span>
-            <div>
-              <p class="review-name">Nicholas C</p>
-              <p class="review-source">Crestline review</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="review-card card">
-          <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-          <p class="review-text">&ldquo;Great communication and attention to detail. The suggestions Lane gave were very helpful for my game. Really impressed by the video commentary style of coaching and how effective it is. I look forward to many more sessions with him.&rdquo;</p>
-          <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">J</span>
-            <div>
-              <p class="review-name">James S</p>
-              <p class="review-source">Crestline review</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="review-card card">
-          <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-          <p class="review-text">&ldquo;Great written review with actionable tips.&rdquo;</p>
-          <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">D</span>
-            <div>
-              <p class="review-name">Dave Roberts</p>
-              <p class="review-source">Crestline review</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       FAQ — native <details>, no JS needed
-       ============================================================ -->
-  <section class="fade-up">
-    <div class="container">
-      <span class="eyebrow">Before You Sign Up</span>
-      <h2 class="section-title">Questions</h2>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>How does virtual pickleball coaching work?</summary>
-          <p class="faq-answer">It runs on the three-step loop above: you upload footage through Crestline, I break it down and send feedback in the format your plan includes, then you get a drill plan built around exactly what showed up in that footage. Pro covers 2 reviews a month and Premium covers 4, about one a week, so pick the plan that matches how often you want feedback.</p>
-        </details>
-        <details class="faq-item">
-          <summary>I'm not great with technology. Is this hard?</summary>
-          <p class="faq-answer">If you can take a video on your phone, you can do this. You film a game, open Crestline, and upload the video. My review comes back in the same place. If you get stuck on the first upload, message me and I'll walk you through it.</p>
-        </details>
-        <details class="faq-item">
-          <summary>I don't like watching myself on video. Do I have to?</summary>
-          <p class="faq-answer">Almost nobody does at first. You don't have to study it: I watch the whole thing and tell you the one or two things that matter most. Seeing it once is usually when it clicks, because you can finally see what everyone's been telling you.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Is a review worth paying for?</summary>
-          <p class="faq-answer">Start with the free gameplay diagnosis and decide after. You get your own match broken down by someone who plays at a 5.0 level and knows the body, plus a plan for what to fix first. You can rewatch it as often as you like, which you can't do with a lesson you only hear once.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Do I need to live near Florida to work with you?</summary>
-          <p class="faq-answer">No, that's the point of this page. In-person lessons only run in Volusia County, FL, but footage review doesn't care where you're standing when you film it. If you do live nearby, <a href="/lessons/" data-track="virtualcoaching_faq_lessons_link">in-person team lessons</a> are still worth a look.</p>
-        </details>
-        <details class="faq-item">
-          <summary>I already take a team lesson with you. Does this help?</summary>
-          <p class="faq-answer">Yes. It's the same breakdown I do after a team lesson, on a match you film yourself. Send a league match between sessions and you'll know whether the fix from the lesson is showing up when it counts.</p>
-        </details>
-        <details class="faq-item">
-          <summary>What's included in a Crestline coaching program?</summary>
-          <p class="faq-answer">The pricing table above breaks down exactly what each plan includes. The short version: both monthly plans get voice-and-video footage review with a custom drill plan and priority replies. Pro covers 2 video reviews a month; Premium covers 4 and adds strength, rehab, and nutrition support. Start with the free gameplay diagnosis, then pick the plan that fits how much feedback you want.</p>
-        </details>
-        <details class="faq-item">
-          <summary>What if I don't have game footage yet?</summary>
-          <p class="faq-answer">That's fine. Any video from your phone works to start, even a casual drill or practice game. No special camera or setup needed. Once I see how you move and play, I'll tell you exactly what to film next to get the most out of your review.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Can I switch or cancel my plan later?</summary>
-          <p class="faq-answer">Yes. Crestline virtual coaching is a monthly subscription you manage directly in your Crestline account, so you can change plans or cancel anytime before your next billing date.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       NEXT STEPS / FINAL CTA
-       ============================================================ -->
-  <section class="band fade-up">
-    <div class="container">
-      <span class="eyebrow">Ready?</span>
-      <h2 class="section-title">Start Virtual Coaching</h2>
-      <p class="body-text">Pick your plan on Crestline, send your first clip, and get your first review. Or DM me on Instagram or send an email first if you have questions.</p>
-      <div class="hero-cta-wrap">
-        <a href="https://www.gocrestline.app/coaches/lane-odom" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_final_cta">See the Program on Crestline <span class="arrow">&rarr;</span></a>
-      </div>
-      <p class="contact-line">
-        <a href="mailto:drlanepickleballchiro@gmail.com" data-track="virtualcoaching_contact_email">drlanepickleballchiro@gmail.com</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_contact_ig">@dr.lane_o on Instagram</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="tel:+14079956966" data-track="virtualcoaching_contact_phone">(407) 995-6966</a>
-      </p>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer class="site-footer fade-up">
-    <div class="container">
-      <p class="contact-line">
-        <a href="tel:+14079956966" data-track="virtualcoaching_footer_phone">(407) 995-6966</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="mailto:drlanepickleballchiro@gmail.com" data-track="virtualcoaching_footer_email">drlanepickleballchiro@gmail.com</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_footer_ig">@dr.lane_o on Instagram</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://www.yelp.com/biz/pickleball-chiro-daytona-beach" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_footer_yelp">Find us on Yelp</a>
-      </p>
-      <p class="contact-line">
-        <a href="/about/" data-track="virtualcoaching_footer_about">About</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/contact/" data-track="virtualcoaching_footer_contact">Contact</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/privacy/" data-track="virtualcoaching_footer_privacy">Privacy Policy</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/terms/" data-track="virtualcoaching_footer_terms">Terms of Service</a>
-      </p>
-      <p>&copy; 2026 Dr. Lane Odom &middot; The Pickleball Chiro</p>
-    </div>
-  </footer>
-
-
-  <!-- ============================================================
-       STICKY MOBILE CTA BAR
-       ============================================================ -->
-  <div class="sticky-cta-bar" id="sticky-cta-bar">
-    <a href="https://www.gocrestline.app/coaches/lane-odom" class="sticky-cta-link" target="_blank" rel="noopener noreferrer" data-track="virtualcoaching_sticky_cta">See the Program &rarr;</a>
-    <button class="sticky-cta-dismiss" id="sticky-cta-dismiss" aria-label="Dismiss">&times;</button>
   </div>
+  <figure class="proof">
+      <div class="player" data-video="xMtTSqcm0SU" data-title="3.0 rec game match analysis by Dr. Lane Odom">
+        <img src="/img/review-1108.webp" srcset="/img/review-720.webp 720w, /img/review-1108.webp 1108w" sizes="(min-width:900px) 50vw, 100vw" width="1108" height="660" alt="A doubles game on screen with Lane talking through it from the corner">
+        <button type="button"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg>Watch a real review</span></button>
+      </div>
+      <figcaption>A 3.0 rec game I broke down on my YouTube channel. Yours works the same way, and it comes with a drill plan.</figcaption>
+    </figure>
+</section>
 
-  <script src="/main.js"></script>
+<section class="surface">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Film a game</h3><p>Use your phone. Rec play works, and a game you lost usually shows me more than one you won easy.</p></li>
+      <li><h3>Send it to me</h3><p>You upload it on Crestline, the app I coach through. Everything stays there in one place.</p></li>
+      <li><h3>Watch it with me</h3><p>You get a video back within 3 days, usually sooner, plus drills built from what I saw. Rewatch it as often as you want.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="head"><h2>Plans</h2><p class="lead">Try the free one first. If it helps, pick how often you want me looking at your game.</p></div>
+    <div class="plans">
+      <article class="plan first"><h3>Free analysis</h3><p class="display">$0 <small>one time</small></p>
+        <ul class="ticks"><li>Up to 4 minutes of a game</li><li>What you’re doing well</li><li>The one thing to work on first</li><li>No card needed</li></ul>
+        <a class="btn" href="/free-analysis/" data-track="plan_free">Send me your game</a></article>
+      <article class="plan"><h3>Pro</h3><p class="display">$99 <small>a month</small></p>
+        <ul class="ticks"><li>2 video reviews a month</li><li>Me talking you through your game</li><li>A custom drill plan</li><li>Back within 3 days, usually sooner</li></ul>
+        <a class="btn line" href="https://www.gocrestline.app/coaches/lane-odom" data-track="virtual_crestline" data-goal="crestline_click" target="_blank" rel="noopener">Choose Pro</a></article>
+      <article class="plan"><h3>Premium</h3><p class="display">$199 <small>a month</small></p>
+        <ul class="ticks"><li>4 video reviews a month</li><li>Everything in Pro</li><li>A custom training plan</li><li>Strength, rehab and nutrition support</li></ul>
+        <a class="btn line" href="https://www.gocrestline.app/coaches/lane-odom" data-track="virtual_crestline_2" data-goal="crestline_click" target="_blank" rel="noopener">Choose Premium</a></article>
+    </div>
+    <p class="small" style="margin-top:36px">You sign up and pay on Crestline. Change or cancel any time before your next billing date.</p>
+  </div>
+</section>
+
+<section class="surface">
+  <div class="wrap halves">
+    <blockquote><p>“Great communication, and attention to detail … Really impressed by the video commentary style of coaching.”</p><footer><b>James S.</b>Crestline review</footer></blockquote>
+    <div class="folds" data-faq>
+      <h2 class="sr">Questions</h2>
+      <details class="fold"><summary>What kind of game should I send?</summary><div class="in"><p>If you can, one against players at your level or better that you lost or that gave you trouble. I want to see where you struggle. Any game you already have works too. <a href="/free-analysis/#which">Here’s how to pick one and trim it to 4 minutes.</a></p></div></details>
+      <details class="fold"><summary>I’m not great with technology. Is this hard?</summary><div class="in"><p>If you can take a video on your phone, you can do this. If you get stuck on the first upload, message me and I’ll walk you through it.</p></div></details>
+      <details class="fold"><summary>I don’t like watching myself on video</summary><div class="in"><p>Almost nobody does at first. You don’t have to study it. I watch the whole thing and tell you the one thing that matters most.</p></div></details>
+      <details class="fold"><summary>What if I don’t have any footage yet?</summary><div class="in"><p>Film your next rec game. You don’t need a special camera. <a href="/free-analysis/#film">Here’s how to set up your phone.</a></p></div></details>
+      <details class="fold"><summary>I already take lessons with you. Does this help?</summary><div class="in"><p>Yes. Send me a league match between lessons and we’ll know whether the fix is showing up when it counts.</p></div></details>
+      <details class="fold"><summary>Do I need to live near Florida to work with you?</summary><div class="in"><p>No. In-person lessons only run in Volusia County, Florida, but I can watch your game wherever you filmed it. If you do live nearby, <a href="/lessons/">team lessons</a> are worth a look.</p></div></details>
+      <details class="fold"><summary>Can I switch or cancel my plan later?</summary><div class="in"><p>Yes. It’s a monthly subscription you manage in your Crestline account, so you can change plans or cancel anytime before your next billing date.</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="who"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+      <p>Pickleball coaching with Dr. Lane Odom, DC. Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, Florida. Virtual coaching anywhere.</p>
+      <p><a class="link" href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a><br><a class="link" href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">Email me</a></p>
+    </div>
+    <div><h2>Coaching</h2><ul><li><a href="/virtual-coaching/" data-track="footer_virtual">Virtual coaching</a></li><li><a href="/lessons/" data-track="footer_lessons">In-person lessons</a></li><li><a href="/free-analysis/" data-track="footer_analysis">Free gameplay analysis</a></li><li><a href="/pickleball-coaches-daytona-beach/" data-track="footer_daytona">Coaching in Daytona Beach</a></li><li><a href="/rehab-plan/" data-track="footer_rehab">Rehab plan</a></li></ul></div>
+    <div><h2>Learn free</h2><ul><li><a href="/#guide" data-track="footer_guide">Free guide</a></li><li><a href="/quiz/" data-track="footer_quiz">Quiz</a></li><li><a href="/why-youre-stuck-at-3-5/" data-track="footer_stuck">Why you’re stuck at 3.5</a></li><li><a href="/third-shot-drive-or-drop/" data-track="footer_third">Third shot: drive or drop</a></li><li><a href="/pickleball-knee-pain/" data-track="footer_knee">Knee pain</a></li></ul></div>
+    <div class="more"><h2>More</h2><ul><li><a href="/about/" data-track="footer_about">About Lane</a></li><li><a href="/contact/" data-track="footer_contact">Contact</a></li><li><a href="https://instagram.com/dr.lane_o" data-track="footer_contact_ig" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@pickleballchiro" data-track="footer_youtube" target="_blank" rel="noopener">YouTube</a></li><li><a href="/gear/" data-track="footer_gear">Gear I use</a></li><li><a href="https://g.page/r/CenOIwS3ow1nEBM/review" data-track="footer_review" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</div></footer>
 <!--/email_off-->
+<script src="/site.js?v=497dc0fc"></script>
 </body>
 </html>

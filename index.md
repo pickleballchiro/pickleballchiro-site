@@ -2,205 +2,105 @@
 
 Canonical: https://pickleballchiro.co/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
 
-## What’s Keeping You Stuck at 3.5
+[Pickleball Chiro](https://pickleballchiro.co/)
 
-Most 3.0–4.0 players have one leak: the shot or movement pattern that loses them the most points. I find yours and fix it.
+MenuClose
 
-[Get the Free “Stuck at 3.5” Guide →](https://pickleballchiro.gumroad.com/l/whyyourestuckat35)
+## Stop guessing what to practice
 
-[Take the free 3-minute quiz](https://pickleballchiro.co/quiz/) [Team lessons →](https://pickleballchiro.co/lessons/)
+I coach 3.0 and 3.5 players who want to get to 4.0. I’ll watch you play, find what’s costing you points, and tell you what to work on first.
 
-4.7
+[Get a free gameplay analysis](https://pickleballchiro.co/free-analysis/) See coaching options
 
-DUPR, Still Competing
+Dr. Lane Odom, pickleball coach 4.7 DUPR, 20+ medals at 4.5 and up, Doctor of Chiropractic
 
-13+
+### You know something’s off. I’ll show you what.
 
-Years of Racket Sports
+You play up and everything feels a little too fast. Everybody at the courts gives you a different tip. So you keep practicing, and your games look about the same.
 
-DC
+Most of the time it isn’t ten small things. It’s one pattern that costs you more points than anything else. I call it your leak, and finding it is the first thing I do.
 
-Doctor of Chiropractic
+### How the coaching works
 
-The Performance System
+#### Identify the leak
 
-### How I Help Players Break Through
+I watch your real games: the shot you picked, where you were standing, how your body got there. A lot of the time the miss started a shot or two earlier.
 
-Coaching built around your real games, whether you bring your team or come on your own. Three stages that actually move your rating.
+#### Build the fix
 
-Stage 1
+You get one thing to work on first, why it’s happening and how to practice it.
 
-#### Identify the Leak
+#### Make it stick
 
-Find the specific shot, pattern, or movement flaw keeping you stuck. Not a general assessment. The exact thing your game needs most right now.
+Take it into real games and send me another one. If it’s holding up, we move on.
 
-Stage 2
+### Two ways to work with me
 
-#### Build the Fix
+A 3.0 game I broke down on YouTube. Yours works the same way.
 
-Fix it on court with targeted drilling. Reset mechanics, third shot consistency, kitchen game, footwork, whatever your game needs most.
+#### Virtual coaching
 
-Stage 3
+From $99 a month Wherever you play
 
-#### Make It Stick
+Film a game on your phone and send it in. You get a video back with me talking you through it, and a drill plan for what I’d fix first.
 
-Take it into real play. Build the habits that hold under pressure, show up in your DUPR, and last more than one good practice session.
+- 2 or 4 video reviews a month
 
-Work With Me
+- Back within 3 days, usually sooner
 
-### Ways to Train Together
+[See virtual coaching](https://pickleballchiro.co/virtual-coaching/)
 
-📍 Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, FL · Virtual coaching available anywhere
+Talking a team through their games.
 
-🏓
+#### Team lessons
 
-#### Team Lessons
+$40 to $45 a player In Volusia County, Florida
 
-Most Popular
+Bring your league team or your regular group. I film your games, coach what I see on the court, then break down the film at home.
 
-Your league team’s real games, filmed and fixed. I coach the weak spots on court, then go home and break down each pair’s film on video. You keep the videos and notes. $50 per player for teams of 4 to 8, with a 4.7 DUPR player and Doctor of Chiropractic.
+- 4 to 8 players, one hour on the court
 
-[See What’s Included →](https://pickleballchiro.co/lessons/) [Book a Team Lesson →](https://forms.gle/6MXZ4vofGd27bbDP6)
+- A video for each pair, usually 20 to 40 minutes
 
-📈
+[See team lessons](https://pickleballchiro.co/lessons/)
 
-#### Virtual Coaching: Book on Crestline
+#### Not sure yet? Start free.
 
-Anywhere
+Send me up to 4 minutes of a game, even one you lost. I’ll tell you what you’re doing well and the one thing I’d work on first.
 
-Game film review, custom drill programming, and weekly accountability, built to move your rating no matter where you live.
+[Send me your game](https://pickleballchiro.co/free-analysis/)
 
-[See the Program →](https://www.gocrestline.app/coaches/lane-odom) [Pricing & FAQ →](https://pickleballchiro.co/virtual-coaching/)
+[Private and small-group lessons](https://pickleballchiro.co/lessons/#private)
 
-🚗
+### I’m Dr. Lane Odom
 
-#### Chiropractic Rehab Plan
+I coach pickleball and I still compete, so what I coach is what I use. When I watch you play, I’m looking at the shot you picked, where you were standing and how you moved to get there.
 
-For pickleball players dealing with an injury: one evaluation, a rehab plan built around where you want to get back to, and weekly check-ins with me online.
+I’m also a chiropractor, and that helps with the movement part.
 
-Local in Volusia County or fully remote
+4.7DUPR rating, playing at a 5.0 level
 
-[See How It Works →](https://pickleballchiro.co/rehab-plan/)
+20+tournament medals at 4.5 and up since 2023
 
-[@pickleballchiro Full game film breakdowns on YouTube](https://www.youtube.com/@pickleballchiro)
+13+years in racket sports, tennis first
 
-Free Downloads
+PCILevel 1 certified pickleball coach, and a Doctor of Chiropractic
 
-### Start Fixing Your Game Today
+[More about me](https://pickleballchiro.co/about/)
 
-Two free guides. Real fixes, not fluff.
+“Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own.”
 
-[Free Guide Why You’re Stuck at 3.5 The patterns capping your rating, and how to break them](https://pickleballchiro.gumroad.com/l/whyyourestuckat35) [Free Guide The Knee Pain Guide Why your knee hurts on the court, and what to do about it](https://pickleballchiro.gumroad.com/l/kneepainguide)
+“Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve.”
 
-Want the full breakdown on knee pain first? Read [Pickleball Knee Pain: The 3-Stage Fix](https://pickleballchiro.co/pickleball-knee-pain/).
+### Why you’re stuck at 3.5
 
-Educational content, not medical advice. See the full disclaimer in our [Terms](https://pickleballchiro.co/terms/).
+My free guide covers what keeps costing 3.5 players points and how to start fixing yours.
 
-Free Self-Diagnosis
+[Get the free guide](https://pickleballchiro.gumroad.com/l/whyyourestuckat35)
 
-### Why You’re Stuck at 3.5
-
-17 quick questions. Instant breakdown of the #1 leak in your game: first four shots, shot selection, transition zone, kitchen game, or the physical side.
-
-[Start the Quiz →](https://pickleballchiro.co/quiz/)
-
-Want the full breakdown first? Read [Why You’re Stuck at 3.5: The Five Leaks](https://pickleballchiro.co/why-youre-stuck-at-3-5/) or [Third Shot Drive or Drop? The Three-Read Checklist](https://pickleballchiro.co/third-shot-drive-or-drop/). Looking for a coach nearby? See [how I’m different from the average pickleball coach in Daytona Beach](https://pickleballchiro.co/pickleball-coaches-daytona-beach/).
-
-What Players Say
-
-### Real Results, Real Reviews
-
-★★★★★
-
-“If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions.”
-
-Michael Caviness
-
-Google review
-
-★★★★★
-
-“The results have been incredible. My knee and shoulder feel stronger and more stable, I’m moving better on the court, and I have more confidence in my game than I’ve had in a long time… Working with him has been one of the best investments I’ve made in my health, mobility, and athletic performance.”
-
-Laura Cadigan
-
-Google review
-
-★★★★★
-
-“I can’t recommend working with Lane enough! In just two weeks, he’s helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful… His video analysis has been a game changer too.”
-
-Amanda Maxim
-
-Google review
-
-★★★★★
-
-“Lane has a keen eye for body mechanics — he sees things in your movement that other coaches miss, and he’s incredibly generous with his advice. He’s helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective.”
-
-Katy Savage
-
-Google review
-
-[Leave me a review on Google →](https://g.page/r/CenOIwS3ow1nEBM/review)
-
-🦵 The Pickleball Knee Fix $97
-
-The complete pickleball-specific rehab course. Three stages, movement by movement. Built for players who want to actually fix it instead of managing it.
-
-[Get the Course →](https://pickleballchiro.gumroad.com/l/thepickleballkneefix)
-
-Educational content, not medical advice. See the full disclaimer in our [Terms](https://pickleballchiro.co/terms/).
-
-On the Court
-
-### Highlights
-
-[@dr.lane_o Daily drills, breakdowns, and behind-the-scenes on Instagram](https://instagram.com/dr.lane_o)
-
-Gear I Use
-
-### My Setup, With Discounts
-
-Some of these are affiliate links; I may earn a commission at no extra cost to you.
-
-[11six24 Code PBCHIRO](https://11six24.com/pickleballchiro) [UDRIPPIN Code PBCHIRO15](https://www.udrippin.com/pbchiro) [Hesacore Code PBCHIRO](https://shop.hesacore.com/discount/PBCHIRO?ref=pbchiro) [L Cubed Lifestyle Code PBCHIRO](https://www.lcubedlifestyle.com?sca_ref=8365911.T1OAMWMDCg)
-
-Common Questions
-
-### Questions
-
-What makes a chiropractor-coach different from a regular pickleball coach?
-
-Most coaches only see your technique. I look at the whole chain that produces the shot, your legs, hips, core, and arm, and how well they're working together. Most breakdowns come from that chain firing out of order. A physical limitation shows up sometimes too, and I'll catch that along the way. Either way you get the real cause instead of a guess.
-
-How does virtual pickleball coaching work?
-
-Through Crestline, you send me footage of your games or drills: 2 video reviews a month on Pro, 4 on Premium. I review it and send back voice-and-video feedback with live commentary (the free trial is a written diagnosis), plus a custom drill plan built around exactly what I see. No travel, no scheduling around a court.
-
-Do I need to live near Florida to work with you?
-
-No. My in-person lessons are limited to Volusia County, FL (my chiropractic rehab plan has a fully online option), but virtual coaching through Crestline works with players anywhere in the world. All I need is footage of your games or drills. The coaching works the same no matter where you play.
-
-What's included in a Crestline coaching program?
-
-Crestline starts with a free gameplay diagnosis. Monthly plans are $99 for 2 video reviews or $199 for 4, both with voice-and-video feedback and a custom drill plan; the $199 plan adds strength, rehab, and nutrition support.
-
-What level of player do you work with?
-
-Mostly serious recreational players in the 3.0 to 4.0 range who are ready to break through a plateau, plus higher-level players wanting a second set of eyes on their game. Put simply: 3.5 is the intermediate rating and 4.0+ is advanced, and I coach the intermediate player who wants to get there. Not sure where you fall or if it's a fit? Just reach out and ask.
-
-How much do lessons cost?
-
-Team lessons for league teams and regular groups of 4 to 8 players are $50 per player: an hour on court with your games filmed and coached, then a video breakdown of each pair's film afterward, shared with your notes in a private YouTube playlist and a Google Doc you keep. Private lessons ($85 an hour) and small-group lessons ($50 per person for 2 players, $40 per person for 3) are also available. Virtual coaching through Crestline starts with a free gameplay diagnosis, with monthly plans after that.
-
-What's your cancellation policy?
-
-For in-person lessons, I ask for at least 12 hours' notice to cancel or reschedule. Last-minute no-shows affect other players' time too. Crestline virtual coaching is a monthly subscription you can pause or cancel anytime before your next billing date.
-
-[Free “Stuck at 3.5” Guide →](https://pickleballchiro.gumroad.com/l/whyyourestuckat35)
+Free on Gumroad. It asks for your email so it can send you the guide.
 
 ---
 

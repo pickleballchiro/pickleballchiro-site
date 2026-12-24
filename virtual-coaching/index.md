@@ -2,213 +2,113 @@
 
 Canonical: https://pickleballchiro.co/virtual-coaching/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
 
-## Virtual Pickleball Coaching, Wherever You Play
+[Pickleball Chiro](https://pickleballchiro.co/)
 
-Film a match on your phone and send it in. I’ll show you what’s costing you points and what to fix first. From a coach who still competes at the 5.0 level and a Doctor of Chiropractic who knows how your body moves. No court to book, no schedule to work around.
+MenuClose
 
-4.7 DUPR Doctor of Chiropractic PCI Certified Coach
+## Virtual pickleball coaching
 
-[See the Program on Crestline →](https://www.gocrestline.app/coaches/lane-odom)
+Film a game on your phone, wherever you play. I’ll send back a video of it with me talking you through what’s costing you points and what to fix first.
 
-Start with a free gameplay diagnosis. Questions first? DM me on Instagram or send an email.
+[Get a free gameplay analysis](https://pickleballchiro.co/free-analysis/) See plans
 
-Sound Familiar?
+A 3.0 rec game I broke down on my YouTube channel. Yours works the same way, and it comes with a drill plan.
 
-### Is This You?
+### How it works
 
-- You play a league or a regular group, and you can tell something’s off but can’t name it.
+#### Film a game
 
-- Everyone gives you a different tip, and you want one person to watch you play and tell you what to fix first.
+Use your phone. Rec play works, and a game you lost usually shows me more than one you won easy.
 
-- You don’t live near Volusia County, or you want your matches reviewed between in-person lessons.
+#### Send it to me
 
-- You’d rather fit coaching around your week than around a court schedule.
+You upload it on Crestline, the app I coach through. Everything stays there in one place.
 
-How It Works
+#### Watch it with me
 
-### Coaching That Fits Your Life, Not A Court Schedule
+You get a video back within 3 days, usually sooner, plus drills built from what I saw. Rewatch it as often as you want.
 
-Same whole chain approach as in-person lessons. I look at your technique and the chain of legs, hips, core, and arm behind it, delivered async, wherever you are.
+### Plans
 
-Step 1
+Try the free one first. If it helps, pick how often you want me looking at your game.
 
-#### Send Footage
+#### Free analysis
 
-Film a game or drill session on your phone and upload it through Crestline: 2 a month on Pro, 4 a month (about one a week) on Premium. No special equipment, no scheduling around a court.
+$0 one time
 
-Step 2
+- Up to 4 minutes of a game
 
-#### Get Reviewed
+- What you’re doing well
 
-I break down the footage and send back feedback (a written diagnosis on the free trial, voice and video with live commentary on Pro and Premium) on your technique and the chain of movement behind it.
+- The one thing to work on first
 
-Step 3
+- No card needed
 
-#### Drill The Fix
+[Send me your game](https://pickleballchiro.co/free-analysis/)
 
-Every review comes with a custom drill plan built around exactly what I see in your footage, so you know exactly what to work on before the next review.
+#### Pro
 
-Everything happens through Crestline: footage submission, feedback, and your drill plans all live in one place, so you can see your progress from review to review.
+$99 a month
 
-Watch a Real Breakdown
+- 2 video reviews a month
 
-### This Is What a Review Looks Like
+- Me talking you through your game
 
-A minute from a women’s 3.5 game, then three full match analyses from my [YouTube channel](https://www.youtube.com/@pickleballchiro). A Crestline review is the same read, on your footage, with a drill plan attached.
+- A custom drill plan
 
-#### Women’s 3.5 Game: Where to Stand on Your Partner’s Serve
+- Back within 3 days, usually sooner
 
-A clip from a breakdown of a women’s 3.5 game, the same kind of read you get on your own footage.
+[Choose Pro](https://www.gocrestline.app/coaches/lane-odom)
 
-#### 3.0 Rec Game Match Analysis
+#### Premium
 
-A full rec game at the 3.0 level, broken down point by point: where the leaks are, why they happen, and what to drill.
+$199 a month
 
-#### 4.5 Men's Doubles Match Analysis
+- 4 video reviews a month
 
-A 4.5 men's doubles match reviewed the way a Crestline submission gets reviewed: patterns, decisions, and the physical side of the game.
+- Everything in Pro
 
-#### 4.5 Rec Play Game Analysis
+- A custom training plan
 
-Rec play at 4.5, analyzed for the one or two patterns that separate the players who keep climbing from the ones who stall.
+- Strength, rehab and nutrition support
 
-Investment
+[Choose Premium](https://www.gocrestline.app/coaches/lane-odom)
 
-### Crestline Pricing
+You sign up and pay on Crestline. Change or cancel any time before your next billing date.
 
-Every plan includes footage review and a custom drill plan. Pick the plan that matches how much feedback you want.
-
-Plan
-
-Price
-
-Reviews / Month
-
-Feedback Format
-
-Response Time
-
-Free Trial
-
-$0/mo
-
-1 total (one video, one time)
-
-Gameplay diagnosis: written, up to a 4 min clip, biggest limitation identified
-
-N/A
-
-Pro
-
-$99/mo
-
-2 video reviews
-
-Voice + video feedback with live commentary, custom drill plan
-
-Within 3 days, usually sooner
-
-Premium
-
-$199/mo
-
-4 video reviews
-
-Voice + video feedback with live commentary, custom drill and training plan, strength, rehab & nutrition support
-
-Within 3 days, usually sooner
-
-[See the Program on Crestline →](https://www.gocrestline.app/coaches/lane-odom)
-
-What Virtual Clients Say
-
-### Real Results, Real Reviews
-
-★★★★★
-
-“I can’t recommend working with Lane enough! In just two weeks, he’s helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you’re looking to level up, Lane is the coach to call!”
-
-Amanda Maxim
-
-Google review
-
-★★★★★
-
-“Lane provided a detailed explanation of my video. His feedback was specific and actionable. He provided feedback about what was working and areas that need improvement. I would absolutely recommend him.”
-
-Nicholas C
-
-Crestline review
-
-★★★★★
-
-“Great communication and attention to detail. The suggestions Lane gave were very helpful for my game. Really impressed by the video commentary style of coaching and how effective it is. I look forward to many more sessions with him.”
-
-James S
-
-Crestline review
-
-★★★★★
-
-“Great written review with actionable tips.”
-
-Dave Roberts
-
-Crestline review
-
-Before You Sign Up
+“Great communication, and attention to detail … Really impressed by the video commentary style of coaching.”
 
 ### Questions
 
-How does virtual pickleball coaching work?
+What kind of game should I send?
 
-It runs on the three-step loop above: you upload footage through Crestline, I break it down and send feedback in the format your plan includes, then you get a drill plan built around exactly what showed up in that footage. Pro covers 2 reviews a month and Premium covers 4, about one a week, so pick the plan that matches how often you want feedback.
+If you can, one against players at your level or better that you lost or that gave you trouble. I want to see where you struggle. Any game you already have works too. [Here’s how to pick one and trim it to 4 minutes.](https://pickleballchiro.co/free-analysis/#which)
 
-I'm not great with technology. Is this hard?
+I’m not great with technology. Is this hard?
 
-If you can take a video on your phone, you can do this. You film a game, open Crestline, and upload the video. My review comes back in the same place. If you get stuck on the first upload, message me and I'll walk you through it.
+If you can take a video on your phone, you can do this. If you get stuck on the first upload, message me and I’ll walk you through it.
 
-I don't like watching myself on video. Do I have to?
+I don’t like watching myself on video
 
-Almost nobody does at first. You don't have to study it: I watch the whole thing and tell you the one or two things that matter most. Seeing it once is usually when it clicks, because you can finally see what everyone's been telling you.
+Almost nobody does at first. You don’t have to study it. I watch the whole thing and tell you the one thing that matters most.
 
-Is a review worth paying for?
+What if I don’t have any footage yet?
 
-Start with the free gameplay diagnosis and decide after. You get your own match broken down by someone who plays at a 5.0 level and knows the body, plus a plan for what to fix first. You can rewatch it as often as you like, which you can't do with a lesson you only hear once.
+Film your next rec game. You don’t need a special camera. [Here’s how to set up your phone.](https://pickleballchiro.co/free-analysis/#film)
+
+I already take lessons with you. Does this help?
+
+Yes. Send me a league match between lessons and we’ll know whether the fix is showing up when it counts.
 
 Do I need to live near Florida to work with you?
 
-No, that's the point of this page. In-person lessons only run in Volusia County, FL, but footage review doesn't care where you're standing when you film it. If you do live nearby, [in-person team lessons](https://pickleballchiro.co/lessons/) are still worth a look.
-
-I already take a team lesson with you. Does this help?
-
-Yes. It's the same breakdown I do after a team lesson, on a match you film yourself. Send a league match between sessions and you'll know whether the fix from the lesson is showing up when it counts.
-
-What's included in a Crestline coaching program?
-
-The pricing table above breaks down exactly what each plan includes. The short version: both monthly plans get voice-and-video footage review with a custom drill plan and priority replies. Pro covers 2 video reviews a month; Premium covers 4 and adds strength, rehab, and nutrition support. Start with the free gameplay diagnosis, then pick the plan that fits how much feedback you want.
-
-What if I don't have game footage yet?
-
-That's fine. Any video from your phone works to start, even a casual drill or practice game. No special camera or setup needed. Once I see how you move and play, I'll tell you exactly what to film next to get the most out of your review.
+No. In-person lessons only run in Volusia County, Florida, but I can watch your game wherever you filmed it. If you do live nearby, [team lessons](https://pickleballchiro.co/lessons/) are worth a look.
 
 Can I switch or cancel my plan later?
 
-Yes. Crestline virtual coaching is a monthly subscription you manage directly in your Crestline account, so you can change plans or cancel anytime before your next billing date.
-
-Ready?
-
-### Start Virtual Coaching
-
-Pick your plan on Crestline, send your first clip, and get your first review. Or DM me on Instagram or send an email first if you have questions.
-
-[See the Program on Crestline →](https://www.gocrestline.app/coaches/lane-odom)
-
-[drlanepickleballchiro@gmail.com](mailto:drlanepickleballchiro@gmail.com) [@dr.lane_o on Instagram](https://instagram.com/dr.lane_o) [(407) 995-6966](tel:+14079956966)
-
-[See the Program →](https://www.gocrestline.app/coaches/lane-odom)
+Yes. It’s a monthly subscription you manage in your Crestline account, so you can change plans or cancel anytime before your next billing date.
 
 ---
 

@@ -1,72 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
-  <meta name="description" content="That page doesn't exist. Find pickleball lessons, virtual coaching, and the free Stuck at 3.5 quiz from Dr. Lane Odom, The Pickleball Chiro." />
-  <meta name="robots" content="noindex, follow" />
-  <title>Page Not Found · The Pickleball Chiro</title>
-
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="/styles.css" />
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
-  <script src="/analytics.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://assets.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://pickleballchiro.gumroad.com; base-uri 'self'; object-src 'none'">
+<title>Page Not Found · The Pickleball Chiro</title>
+<meta name="theme-color" content="#121316">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Oswald.woff2" crossorigin>
+<link rel="stylesheet" href="/matchday.css?v=84a7e385">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
+<script src="/analytics.js"></script>
 </head>
 <body>
-
-  <!-- GitHub Pages serves this file for any missing path. Keep it a real page with nav, not a dead end. -->
-  <section class="hero">
-    <div class="container">
-      <img src="/profile.jpg" alt="Dr. Lane Odom" class="hero-photo" />
-      <p class="hero-name">Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <h1 class="hero-headline">That Page Went <span class="highlight">Out of Bounds</span></h1>
-      <p class="hero-sub">The link you followed doesn't exist anymore. Here's where the real stuff lives.</p>
-      <div class="hero-cta-wrap">
-        <a href="/lessons/" class="btn btn-primary" data-track="404_lessons">Pickleball Lessons <span class="arrow">&rarr;</span></a>
-        <a href="/virtual-coaching/" class="btn btn-secondary" data-track="404_virtual">Virtual Coaching <span class="arrow">&rarr;</span></a>
-      </div>
-      <p class="contact-line">
-        <a href="/" data-track="404_home">Home</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/quiz/" data-track="404_quiz">Free &ldquo;Stuck at 3.5&rdquo; Quiz</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/about/" data-track="404_about">About Dr. Lane</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/links/" data-track="404_links">All Links</a>
-      </p>
+<a class="skip" href="#main">Skip to content</a>
+<!--email_off-->
+<header class="top"><div class="wrap"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+  <nav aria-label="Main"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn line compact" href="/free-analysis/" data-track="nav_analysis">Free gameplay analysis</a></nav>
+  <details class="menu"><summary><span class="open">Menu</span><span class="close">Close</span></summary>
+    <nav class="sheet" aria-label="Menu"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn" href="/free-analysis/" data-track="menu_analysis">Free gameplay analysis</a></nav>
+  </details>
+</div></header>
+<main id="main">
+<section class="plain">
+  <div class="wrap narrow">
+    <h1 class="service">That page went out of bounds</h1>
+    <p class="lead">The link you followed doesn’t exist anymore. Here’s where to go instead.</p>
+    <div class="rows">
+      <a href="/free-analysis/"><h2>Free gameplay analysis</h2><p>Send me a game and I’ll watch it.</p><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M8 3l10 10L8 23"/></svg></a>
+      <a href="/virtual-coaching/"><h2>Virtual coaching</h2><p>From anywhere, every month.</p><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M8 3l10 10L8 23"/></svg></a>
+      <a href="/lessons/"><h2>In-person lessons</h2><p>Volusia County, Florida.</p><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M8 3l10 10L8 23"/></svg></a>
     </div>
-  </section>
-
-  <footer class="site-footer fade-up">
-    <div class="container">
-      <p class="contact-line">
-        <a href="/about/" data-track="404_footer_about">About</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/contact/" data-track="404_footer_contact">Contact</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/privacy/" data-track="404_footer_privacy">Privacy Policy</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/terms/" data-track="404_footer_terms">Terms of Service</a>
-      </p>
-      <p>&copy; 2026 Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="404_footer_ig">@dr.lane_o on Instagram</a>
-      <span aria-hidden="true">&middot;</span>
-      <a href="https://www.yelp.com/biz/pickleball-chiro-daytona-beach" target="_blank" rel="noopener noreferrer" data-track="404_footer_yelp">Find us on Yelp</a>
+    <a class="link" href="/" style="margin-top:24px">Go to the homepage</a>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="who"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+      <p>Pickleball coaching with Dr. Lane Odom, DC. Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, Florida. Virtual coaching anywhere.</p>
+      <p><a class="link" href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a><br><a class="link" href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">Email me</a></p>
     </div>
-  </footer>
-
-  <script src="/main.js"></script>
+    <div><h2>Coaching</h2><ul><li><a href="/virtual-coaching/" data-track="footer_virtual">Virtual coaching</a></li><li><a href="/lessons/" data-track="footer_lessons">In-person lessons</a></li><li><a href="/free-analysis/" data-track="footer_analysis">Free gameplay analysis</a></li><li><a href="/pickleball-coaches-daytona-beach/" data-track="footer_daytona">Coaching in Daytona Beach</a></li><li><a href="/rehab-plan/" data-track="footer_rehab">Rehab plan</a></li></ul></div>
+    <div><h2>Learn free</h2><ul><li><a href="/#guide" data-track="footer_guide">Free guide</a></li><li><a href="/quiz/" data-track="footer_quiz">Quiz</a></li><li><a href="/why-youre-stuck-at-3-5/" data-track="footer_stuck">Why you’re stuck at 3.5</a></li><li><a href="/third-shot-drive-or-drop/" data-track="footer_third">Third shot: drive or drop</a></li><li><a href="/pickleball-knee-pain/" data-track="footer_knee">Knee pain</a></li></ul></div>
+    <div class="more"><h2>More</h2><ul><li><a href="/about/" data-track="footer_about">About Lane</a></li><li><a href="/contact/" data-track="footer_contact">Contact</a></li><li><a href="https://instagram.com/dr.lane_o" data-track="footer_contact_ig" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@pickleballchiro" data-track="footer_youtube" target="_blank" rel="noopener">YouTube</a></li><li><a href="/gear/" data-track="footer_gear">Gear I use</a></li><li><a href="https://g.page/r/CenOIwS3ow1nEBM/review" data-track="footer_review" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</div></footer>
+<!--/email_off-->
+<script src="/site.js?v=497dc0fc"></script>
 </body>
 </html>

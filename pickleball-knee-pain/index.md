@@ -2,13 +2,15 @@
 
 Canonical: https://pickleballchiro.co/pickleball-knee-pain/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
+
+[Pickleball Chiro](https://pickleballchiro.co/)
+
+MenuClose
 
 ## Pickleball Knee Pain: The 3-Stage Fix
 
 Foam rolling and rest keep the pain quiet for a week. Here’s why it comes back, and the system I use to actually fix it.
-
-4.7 DUPR Doctor of Chiropractic PCI Certified Coach
 
 By [Dr. Lane Odom, DC](https://pickleballchiro.co/about/) · PCI Certified Coach · Published September 14, 2026 · 10 min read Reviewed by [Dr. Lane Odom, DC](https://pickleballchiro.co/about/) · Last reviewed October 12, 2026
 
@@ -166,15 +168,15 @@ You have the framework. Pick the stage that matches where your knee is right now
 
 If you want it in one place: the free guide covers Stages 1–3 with the full exercise breakdown you can save and follow along with.
 
-[Get the Free Knee Pain Guide →](https://pickleballchiro.gumroad.com/l/kneepainguide)
+[Get the Free Knee Pain Guide](https://pickleballchiro.gumroad.com/l/kneepainguide)
 
-If you want the complete system, filmed in clinic, step by step: [Play More, Hurt Less: The Pickleball Knee Fix](https://pickleballchiro.gumroad.com/l/thepickleballkneefix) walks through all three stages on video, plus a pain-filter cheat sheet (play through this, or rest?) and a 90-second court-side self-assessment. One-time purchase, instant access, keep it forever. One PT session costs more than this. One missed tournament costs more than this.
+If you want the complete system, filmed in clinic, step by step: [Play More, Hurt Less: The Pickleball Knee Fix](https://pickleballchiro.gumroad.com/l/thepickleballkneefix) walks through all three stages on video, plus a pain-filter cheat sheet (play through this, or rest?) and a 90-second court-side self-assessment. One-time purchase, instant access, keep it forever.
 
-[Get The Pickleball Knee Fix — $97 →](https://pickleballchiro.gumroad.com/l/thepickleballkneefix)
+[Get The Pickleball Knee Fix — $97](https://pickleballchiro.gumroad.com/l/thepickleballkneefix)
 
 Want me to build and run the plan for you? My [chiropractic rehab plan](https://pickleballchiro.co/rehab-plan/) starts with one evaluation of your knee, in person if you’re in Volusia County or by video call if you’re not, then I manage your plan with you online every week.
 
-[See the Rehab Plan →](https://pickleballchiro.co/rehab-plan/)
+[See the Rehab Plan](https://pickleballchiro.co/rehab-plan/)
 
 ### Questions
 
