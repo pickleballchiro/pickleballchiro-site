@@ -1,624 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play. By Dr. Lane Odom, DC." />
-  <title>Pickleball Knee Pain: The 3-Stage Fix | Dr. Lane Odom, DC</title>
-  <link rel="canonical" href="https://pickleballchiro.co/pickleball-knee-pain/" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <!-- Social link previews -->
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://pickleballchiro.co/pickleball-knee-pain/" />
-  <meta property="og:title" content="Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix" />
-  <meta property="og:description" content="Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play. From a Doctor of Chiropractic who plays at the 5.0 level." />
-  <meta property="og:image" content="https://pickleballchiro.co/images/profile.jpg" />
-  <meta property="article:published_time" content="2026-09-14" />
-  <meta property="article:modified_time" content="2026-09-14" />
-  <meta property="article:author" content="https://pickleballchiro.co/about/" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix" />
-  <meta name="twitter:description" content="Why pickleball knee pain keeps coming back, and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play." />
-  <meta name="twitter:image" content="https://pickleballchiro.co/images/profile.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="/styles.css" />
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
-  <script src="/analytics.js"></script>
-
-  <!-- Article-only layout tweaks: wider reading column, real headings, lead answers -->
-  <style>
-    .article { max-width: 640px; margin: 0 auto; }
-    .article .body-text { max-width: none; font-size: 0.95rem; }
-    .article h2 {
-      font-family: 'Oswald', 'Arial Narrow', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.02em;
-      font-size: clamp(1.35rem, 4.5vw, 1.8rem);
-      color: var(--white);
-      line-height: 1.15;
-      margin: 44px 0 6px;
-    }
-    .article h3 {
-      font-family: 'Oswald', 'Arial Narrow', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      font-size: 1rem;
-      color: var(--orange);
-      margin: 26px 0 8px;
-    }
-    .article .lead { font-weight: 600; color: var(--white); }
-    .article ul, .article ol { margin: 0 0 22px 22px; color: var(--off-white); font-size: 0.93rem; line-height: 1.7; }
-    .article li { margin-bottom: 8px; }
-    .article a { color: var(--orange); }
-    .article a.btn-primary { color: var(--white); }
-    .article a.btn-secondary { color: var(--orange); }
-    .byline { font-size: 0.8rem; color: var(--gray-mid); margin: -10px 0 26px; }
-    .references { font-size: 0.82rem; color: var(--gray-mid); }
-    .references a { color: var(--gray-mid); }
-    sup a { color: var(--orange); text-decoration: none; }
-    .byline a { color: var(--gray-mid); }
-    .disclaimer-line {
-      font-size: 0.82rem;
-      color: var(--gray-mid);
-      border-left: 3px solid var(--orange);
-      padding: 8px 14px;
-      margin: 0 0 26px;
-      line-height: 1.6;
-    }
-    .self-check {
-      background: linear-gradient(180deg, #24262A, #1B1C1F);
-      border: 1px solid var(--border-subtle);
-      border-left: 3px solid var(--orange);
-      border-radius: var(--radius-card);
-      padding: 14px 18px;
-      margin: 14px 0 26px;
-      font-size: 0.88rem;
-      line-height: 1.65;
-      color: var(--off-white);
-    }
-    .self-check strong { color: var(--white); }
-    .article .faq-answer { max-width: none; }
-    .article details { border-bottom: 1px solid var(--border-subtle); padding: 12px 0; }
-    .article summary { cursor: pointer; font-weight: 600; color: var(--white); font-size: 0.93rem; }
-    .article details p { margin: 10px 0 0; font-size: 0.9rem; color: var(--off-white); line-height: 1.7; }
-    .toc { font-size: 0.88rem; color: var(--gray-mid); margin: 0 0 30px; }
-    .toc ol { margin: 8px 0 0 22px; }
-    .article .table-wrap { margin: 0 0 22px; }
-  </style>
-
-  <!-- Structured data: the article, its author, the business, and the FAQ at the bottom -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://pickleballchiro.co/pickleball-knee-pain/#webpage",
-      "url": "https://pickleballchiro.co/pickleball-knee-pain/",
-      "name": "Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix",
-      "isPartOf": {
-        "@id": "https://pickleballchiro.co/#website"
-      },
-      "mainEntity": {
-        "@id": "https://pickleballchiro.co/pickleball-knee-pain/#article"
-      },
-      "lastReviewed": "2026-10-12",
-      "reviewedBy": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      }
-    },
-    {
-      "@type": "Article",
-      "@id": "https://pickleballchiro.co/pickleball-knee-pain/#article",
-      "headline": "Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix (From a Chiropractor Who Plays)",
-      "description": "Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play.",
-      "url": "https://pickleballchiro.co/pickleball-knee-pain/",
-      "mainEntityOfPage": "https://pickleballchiro.co/pickleball-knee-pain/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "datePublished": "2026-09-14",
-      "dateModified": "2026-10-12",
-      "inLanguage": "en-US",
-      "wordCount": 2090,
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "publisher": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "isPartOf": {
-        "@id": "https://pickleballchiro.co/#website"
-      },
-      "about": [
-        {
-          "@type": "Thing",
-          "name": "Pickleball knee pain"
-        },
-        {
-          "@type": "Thing",
-          "name": "Sports injury rehabilitation"
-        }
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".lead",
-          ".self-check"
-        ]
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://pickleballchiro.co/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Pickleball Knee Pain",
-          "item": "https://pickleballchiro.co/pickleball-knee-pain/"
-        }
-      ]
-    },
-    {
-      "@type": "Course",
-      "@id": "https://pickleballchiro.co/pickleball-knee-pain/#knee-fix-course",
-      "name": "Play More, Hurt Less: The Pickleball Knee Fix",
-      "description": "A complete pickleball-specific knee rehab course from Dr. Lane Odom, DC: three stages (Reduce Irritation, Build Strength, Return to Full Play), movement by movement, filmed in clinic, plus a pain-filter cheat sheet and a 90-second court-side self-assessment. Self-paced video course delivered via Gumroad.",
-      "url": "https://pickleballchiro.gumroad.com/l/thepickleballkneefix",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "provider": { "@id": "https://pickleballchiro.co/#business" },
-      "instructor": { "@id": "https://pickleballchiro.co/#lane-odom" },
-      "inLanguage": "en-US",
-      "educationalLevel": "Beginner",
-      "teaches": [
-        "Reducing knee irritation while continuing to play pickleball",
-        "Hip and glute strength progressions that support the knee",
-        "A progressive return-to-play plan for pickleball"
-      ],
-      "hasCourseInstance": {
-        "@type": "CourseInstance",
-        "courseMode": "Online",
-        "courseWorkload": "PT3H",
-        "instructor": { "@id": "https://pickleballchiro.co/#lane-odom" }
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "97",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://pickleballchiro.gumroad.com/l/thepickleballkneefix",
-        "category": "Paid"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is pickleball knee pain usually an IT band problem?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually not, even though the IT band is the first thing most players foam roll. The IT band can feel tight and sore because of what's happening upstream: weak hips, movement mechanics that put extra load through the outside of the knee, or a recent jump in how much you're playing. Foam rolling the IT band can feel good for a few hours, but if the hips and mechanics behind it never get addressed, the tightness comes right back."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I keep playing pickleball with knee pain?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In Stage 1, yes, in most cases. You don't have to leave the court. You reduce match play volume, avoid explosive cuts temporarily, and drill instead of compete while you calm the knee down and activate the hips. The exception is pain that's sharp, swelling, or getting worse each session. That's a sign to get it looked at before you keep loading it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take to fix pickleball knee pain?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on the person. The Quick Start Plan is built as a five-week minimum: two weeks reducing irritation, two weeks building strength, then a gradual return to full play from week five on. How long it actually takes depends on how long the knee has been irritated, your starting strength, and how you respond to Stage 1, and some players need considerably longer. Consistency and gradual progression matter more than speed. Players who skip Stage 2 to rush back to full play are usually the ones back in my inbox a few weeks later. If the pain isn't improving after a real attempt at Stages 1 and 2, get it evaluated in person."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need an MRI for pickleball knee pain, or when should I see someone?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most pickleball knee pain doesn't need imaging to start working on it. This guide is educational content, not medical advice, so if pain is sharp, if the knee swells, locks, gives way, or if it isn't responding after a real attempt at Stage 1 and Stage 2, that's the point to see a licensed provider and get it properly evaluated instead of guessing further on your own."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my pickleball knee pain caused by my shoes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Footwear can be a small piece of the puzzle, but it's rarely the actual cause. The pattern I see over and over is weak hips, movement mechanics that load the knee wrong, and volume spikes, not the shoe on your foot. Before you spend money on new shoes, work the 3-stage system here. If the mechanics and strength are solid and something still feels off, footwear is worth a look."
-          }
-        }
-      ]
-    },
-    {
-      "@id": "https://pickleballchiro.co/#lane-odom",
-      "@type": "Person",
-      "name": "Dr. Lane Odom",
-      "alternateName": "The Pickleball Chiro",
-      "honorificSuffix": "DC",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic",
-      "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.",
-      "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.",
-      "worksFor": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693778",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "knowsAbout": [
-        "Pickleball coaching",
-        "Chiropractic",
-        "Sports performance",
-        "Injury rehabilitation"
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "license",
-          "name": "Doctor of Chiropractic, licensed in Florida",
-          "educationalLevel": "Professional degree",
-          "recognizedBy": {
-            "@type": "CollegeOrUniversity",
-            "name": "Palmer College of Chiropractic"
-          },
-          "dateCreated": "2025-03"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "certification",
-          "name": "PCI Certified Coach",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Pickleball Coaching International"
-          },
-          "dateCreated": "2026"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "LocalBusiness",
-        "ProfessionalService"
-      ],
-      "@id": "https://pickleballchiro.co/#business",
-      "name": "Pickleball Chiro",
-      "legalName": "Pickleball Chiro LLC",
-      "foundingDate": "2026",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "logo": "https://pickleballchiro.co/images/profile.jpg",
-      "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.",
-      "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.",
-      "priceRange": "$40-$1,995",
-      "telephone": "+14079956966",
-      "email": "drlanepickleballchiro@gmail.com",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "contactType": "customer service",
-          "telephone": "+14079956966",
-          "email": "drlanepickleballchiro@gmail.com",
-          "url": "https://pickleballchiro.co/contact/",
-          "areaServed": "US",
-          "availableLanguage": "English"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "29.21",
-        "longitude": "-81.06"
-      },
-      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc",
-      "founder": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "employee": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "Volusia County, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Daytona Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Ormond Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "New Smyrna Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Port Orange, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Edgewater, FL"
-        }
-      ],
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693780",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Michael Caviness"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Laura Cadigan"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "The results have been incredible. My knee and shoulder feel stronger and more stable, I'm moving better on the court, and I have more confidence in my game than I've had in a long time. Working with him has been one of the best investments I've made in my health, mobility, and athletic performance."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amanda Maxim"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I can't recommend working with Lane enough! In just two weeks, he's helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you're looking to level up, Lane is the coach to call!"
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Katy Savage"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I've had the pleasure of coaching alongside Lane Odom and also being coached by him as my mixed doubles partner, and the improvement in my game has been huge. Lane has a keen eye for body mechanics \u2014 he sees things in your movement that other coaches miss, and he's incredibly generous with his advice. He's helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective. My movement on the court has genuinely improved because of him. If you're looking for a coach who combines technical skill with real insight into how the body works, I can't recommend Lane enough."
-        }
-      ],
-      "makesOffer": [
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/lessons/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "In-Person Pickleball Lessons",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/lessons/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/rehab-plan/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Chiropractic Rehab Plan",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/rehab-plan/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/virtual-coaching/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Virtual Pickleball Coaching (Crestline)",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.",
-            "url": "https://pickleballchiro.co/virtual-coaching/",
-            "areaServed": "Worldwide"
-          }
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday"
-          ],
-          "opens": "08:00",
-          "closes": "19:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "08:00",
-          "closes": "18:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "12:00",
-          "closes": "18:00"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://pickleballchiro.co/#website",
-      "name": "The Pickleball Chiro",
-      "alternateName": "Pickleball Chiro",
-      "url": "https://pickleballchiro.co/",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      }
-    }
-  ]
-}
-</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://assets.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://pickleballchiro.gumroad.com; base-uri 'self'; object-src 'none'">
+<title>Pickleball Knee Pain: The 3-Stage Fix | Dr. Lane Odom, DC</title>
+<meta name="theme-color" content="#121316">
+<meta name="description" content="Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play. By Dr. Lane Odom, DC.">
+<link rel="canonical" href="https://pickleballchiro.co/pickleball-knee-pain/" />
+<meta property="article:author" content="https://pickleballchiro.co/about/">
+<meta property="article:modified_time" content="2026-09-14">
+<meta property="article:published_time" content="2026-09-14">
+<meta property="og:description" content="Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play. From a Doctor of Chiropractic who plays at the 5.0 level.">
+<meta property="og:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:site_name" content="Pickleball Chiro">
+<meta property="og:title" content="Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pickleballchiro.co/pickleball-knee-pain/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Why pickleball knee pain keeps coming back, and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play.">
+<meta name="twitter:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta name="twitter:title" content="Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://pickleballchiro.co/pickleball-knee-pain/#webpage", "url": "https://pickleballchiro.co/pickleball-knee-pain/", "name": "Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix", "isPartOf": {"@id": "https://pickleballchiro.co/#website"}, "mainEntity": {"@id": "https://pickleballchiro.co/pickleball-knee-pain/#article"}, "lastReviewed": "2026-10-12", "reviewedBy": {"@id": "https://pickleballchiro.co/#lane-odom"}}, {"@type": "Article", "@id": "https://pickleballchiro.co/pickleball-knee-pain/#article", "headline": "Pickleball Knee Pain: Why It Keeps Coming Back and the 3-Stage Fix (From a Chiropractor Who Plays)", "description": "Why pickleball knee pain keeps coming back and the 3-stage fix: Reduce Irritation, Build Strength, Return to Full Play.", "url": "https://pickleballchiro.co/pickleball-knee-pain/", "mainEntityOfPage": "https://pickleballchiro.co/pickleball-knee-pain/", "image": "https://pickleballchiro.co/images/profile.jpg", "datePublished": "2026-09-14", "dateModified": "2026-10-12", "inLanguage": "en-US", "wordCount": 2090, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}, "publisher": {"@id": "https://pickleballchiro.co/#business"}, "isPartOf": {"@id": "https://pickleballchiro.co/#website"}, "about": [{"@type": "Thing", "name": "Pickleball knee pain"}, {"@type": "Thing", "name": "Sports injury rehabilitation"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lead", ".self-check"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pickleballchiro.co/"}, {"@type": "ListItem", "position": 2, "name": "Pickleball Knee Pain", "item": "https://pickleballchiro.co/pickleball-knee-pain/"}]}, {"@type": "Course", "@id": "https://pickleballchiro.co/pickleball-knee-pain/#knee-fix-course", "name": "Play More, Hurt Less: The Pickleball Knee Fix", "description": "A complete pickleball-specific knee rehab course from Dr. Lane Odom, DC: three stages (Reduce Irritation, Build Strength, Return to Full Play), movement by movement, filmed in clinic, plus a pain-filter cheat sheet and a 90-second court-side self-assessment. Self-paced video course delivered via Gumroad.", "url": "https://pickleballchiro.gumroad.com/l/thepickleballkneefix", "image": "https://pickleballchiro.co/images/profile.jpg", "provider": {"@id": "https://pickleballchiro.co/#business"}, "instructor": {"@id": "https://pickleballchiro.co/#lane-odom"}, "inLanguage": "en-US", "educationalLevel": "Beginner", "teaches": ["Reducing knee irritation while continuing to play pickleball", "Hip and glute strength progressions that support the knee", "A progressive return-to-play plan for pickleball"], "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "PT3H", "instructor": {"@id": "https://pickleballchiro.co/#lane-odom"}}, "offers": {"@type": "Offer", "price": "97", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://pickleballchiro.gumroad.com/l/thepickleballkneefix", "category": "Paid"}}, {"@id": "https://pickleballchiro.co/#lane-odom", "@type": "Person", "name": "Dr. Lane Odom", "alternateName": "The Pickleball Chiro", "honorificSuffix": "DC", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic", "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.", "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.", "worksFor": {"@id": "https://pickleballchiro.co/#business"}, "sameAs": ["https://www.wikidata.org/wiki/Q141693778", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "knowsAbout": ["Pickleball coaching", "Chiropractic", "Sports performance", "Injury rehabilitation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Doctor of Chiropractic, licensed in Florida", "educationalLevel": "Professional degree", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Palmer College of Chiropractic"}, "dateCreated": "2025-03"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "PCI Certified Coach", "recognizedBy": {"@type": "Organization", "name": "Pickleball Coaching International"}, "dateCreated": "2026"}]}, {"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://pickleballchiro.co/#business", "name": "Pickleball Chiro", "legalName": "Pickleball Chiro LLC", "foundingDate": "2026", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "logo": "https://pickleballchiro.co/images/profile.jpg", "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.", "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.", "priceRange": "$40-$1,995", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "url": "https://pickleballchiro.co/contact/", "areaServed": "US", "availableLanguage": "English"}], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "29.21", "longitude": "-81.06"}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc", "founder": {"@id": "https://pickleballchiro.co/#lane-odom"}, "employee": {"@id": "https://pickleballchiro.co/#lane-odom"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Volusia County, FL"}, {"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "sameAs": ["https://www.wikidata.org/wiki/Q141693780", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "makesOffer": [{"@type": "Offer", "url": "https://pickleballchiro.co/lessons/", "itemOffered": {"@type": "Service", "name": "In-Person Pickleball Lessons", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/lessons/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/rehab-plan/", "itemOffered": {"@type": "Service", "name": "Chiropractic Rehab Plan", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/rehab-plan/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/virtual-coaching/", "itemOffered": {"@type": "Service", "name": "Virtual Pickleball Coaching (Crestline)", "provider": {"@id": "https://pickleballchiro.co/#business"}, "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.", "url": "https://pickleballchiro.co/virtual-coaching/", "areaServed": "Worldwide"}}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00"}]}, {"@type": "WebSite", "@id": "https://pickleballchiro.co/#website", "name": "The Pickleball Chiro", "alternateName": "Pickleball Chiro", "url": "https://pickleballchiro.co/", "inLanguage": "en-US", "publisher": {"@id": "https://pickleballchiro.co/#business"}, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is pickleball knee pain usually an IT band problem?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not, even though the IT band is the first thing most players foam roll. The IT band can feel tight and sore because of what’s happening upstream: weak hips, movement mechanics that put extra load through the outside of the knee, or a recent jump in how much you’re playing. Foam rolling the IT band can feel good for a few hours, but if the hips and mechanics behind it never get addressed, the tightness comes right back."}}, {"@type": "Question", "name": "Can I keep playing pickleball with knee pain?", "acceptedAnswer": {"@type": "Answer", "text": "In Stage 1, yes, in most cases. You don’t have to leave the court. You reduce match play volume, avoid explosive cuts temporarily, and drill instead of compete while you calm the knee down and activate the hips. The exception is pain that’s sharp, swelling, or getting worse each session. That’s a sign to get it looked at before you keep loading it."}}, {"@type": "Question", "name": "How long does it take to fix pickleball knee pain?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the person. The Quick Start Plan is built as a five-week minimum: two weeks reducing irritation, two weeks building strength, then a gradual return to full play from week five on. How long it actually takes depends on how long the knee has been irritated, your starting strength, and how you respond to Stage 1, and some players need considerably longer. Consistency and gradual progression matter more than speed. Players who skip Stage 2 to rush back to full play are usually the ones back in my inbox a few weeks later. If the pain isn’t improving after a real attempt at Stages 1 and 2, get it evaluated in person."}}, {"@type": "Question", "name": "Do I need an MRI for pickleball knee pain, or when should I see someone?", "acceptedAnswer": {"@type": "Answer", "text": "Most pickleball knee pain doesn’t need imaging to start working on it. This guide is educational content, not medical advice, so if pain is sharp, if the knee swells, locks, gives way, or if it isn’t responding after a real attempt at Stage 1 and Stage 2, that’s the point to see a licensed provider and get it properly evaluated instead of guessing further on your own."}}, {"@type": "Question", "name": "Is my pickleball knee pain caused by my shoes?", "acceptedAnswer": {"@type": "Answer", "text": "Footwear can be a small piece of the puzzle, but it’s rarely the actual cause. The pattern I see over and over is weak hips, movement mechanics that load the knee wrong, and volume spikes, not the shoe on your foot. Before you spend money on new shoes, work the 3-stage system here. If the mechanics and strength are solid and something still feels off, footwear is worth a look."}}]}]}</script>
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Oswald.woff2" crossorigin>
+<link rel="stylesheet" href="/matchday.css?v=84a7e385">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
+<script src="/analytics.js"></script>
 </head>
 <body>
-
-  <!-- ============================================================
-       HERO
-       ============================================================ -->
-  <section class="hero">
-    <div class="container">
-      <img src="/images/profile-192.jpg" srcset="/images/profile-192.jpg 192w, /profile.jpg 600w" sizes="96px" width="96" height="96" alt="Dr. Lane Odom, DC" class="hero-photo" fetchpriority="high" />
-      <p class="hero-name">Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <h1 class="hero-headline">Pickleball Knee Pain:<br> The <span class="highlight">3-Stage Fix</span></h1>
-      <p class="hero-sub">Foam rolling and rest keep the pain quiet for a week. Here&rsquo;s why it comes back, and the system I use to actually fix it.</p>
-      <div class="chip-row">
-        <span class="chip">4.7 DUPR</span>
-        <span class="chip">Doctor of Chiropractic</span>
-        <span class="chip">PCI Certified Coach</span>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       ARTICLE
-       ============================================================ -->
-  <section class="fade-up">
-    <div class="container">
-      <article class="article" id="article">
-        <p class="byline">By <a href="/about/">Dr. Lane Odom, DC</a> &middot; PCI Certified Coach &middot; Published <time datetime="2026-09-14">September 14, 2026</time> &middot; 10 min read<br>Reviewed by <a href="/about/">Dr. Lane Odom, DC</a> &middot; Last reviewed <time datetime="2026-10-12">October 12, 2026</time></p>
-
+<a class="skip" href="#main">Skip to content</a>
+<!--email_off-->
+<header class="top"><div class="wrap"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+  <nav aria-label="Main"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn line compact" href="/free-analysis/" data-track="nav_analysis">Free gameplay analysis</a></nav>
+  <details class="menu"><summary><span class="open">Menu</span><span class="close">Close</span></summary>
+    <nav class="sheet" aria-label="Menu"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn" href="/free-analysis/" data-track="menu_analysis">Free gameplay analysis</a></nav>
+  </details>
+</div></header>
+<main id="main">
+<div class="art-head wrap"><h1>Pickleball Knee Pain: The 3-Stage Fix</h1><p class="dek">Foam rolling and rest keep the pain quiet for a week. Here’s why it comes back, and the system I use to actually fix it.</p></div>
+<article class="article wrap">
+        <p class="byline">By <a href="/about/">Dr. Lane Odom, DC</a> · PCI Certified Coach · Published <time datetime="2026-09-14">September 14, 2026</time> · 10 min read<br>Reviewed by <a href="/about/">Dr. Lane Odom, DC</a> · Last reviewed <time datetime="2026-10-12">October 12, 2026</time></p>
         <p class="disclaimer-line">Educational content only. Not intended to diagnose or treat. Results vary. Consult your physician before beginning any exercise program.</p>
-
-        <p class="body-text lead">Knee pain is one of the most common complaints I see in recreational players over 45, and on most courts I&rsquo;m on, somebody is managing a nagging knee. The pain shows up at the knee, but in my experience the cause is usually not the knee itself. It&rsquo;s upstream: weak hips, movement mechanics that overload the joint, and volume spikes. Fix the upstream problem and the knee tends to calm down and stay that way.</p>
-
+        <p class="body-text lead">Knee pain is one of the most common complaints I see in recreational players over 45, and on most courts I’m on, somebody is managing a nagging knee. The pain shows up at the knee, but in my experience the cause is usually not the knee itself. It’s upstream: weak hips, movement mechanics that overload the joint, and volume spikes. Fix the upstream problem and the knee tends to calm down and stay that way.</p>
         <p class="body-text">Most players try the same three things: foam roll the IT band, stretch and ice, take a week off. All three can make the knee feel better for a little while. None of them fix why it started hurting in the first place, so it comes right back the next time you play a full session. This guide is the 3-stage system I use with players to actually get it to stop, built for people who refuse to just stop playing.</p>
-
-        <p class="body-text">I&rsquo;m a Doctor of Chiropractic and I play at a 5.0 level myself, so I see this from both sides of the net. As a chiropractor, the knee is one of the most common complaints that walks through the door. As a player, I&rsquo;ve watched the same pattern happen to partners and opponents for years: they manage the pain instead of fixing it, and it costs them a season instead of a few weeks. This is the framework I built to stop that cycle.</p>
-
+        <p class="body-text">I’m a Doctor of Chiropractic and I play at a 5.0 level myself, so I see this from both sides of the net. As a chiropractor, the knee is one of the most common complaints that walks through the door. As a player, I’ve watched the same pattern happen to partners and opponents for years: they manage the pain instead of fixing it, and it costs them a season instead of a few weeks. This is the framework I built to stop that cycle.</p>
         <nav class="toc" aria-label="Contents">
           On this page:
           <ol>
@@ -630,66 +61,45 @@
             <li><a href="#faq">FAQ</a></li>
           </ol>
         </nav>
-
-        <!-- ─────────────── WHY ─────────────── -->
         <h2 id="why">Why the Pain Keeps Coming Back</h2>
         <p class="body-text lead">Most players are treating the symptom, not the cause. Foam rolling, icing, and resting can all help temporarily. But if the actual cause never gets addressed, the knee flares up again the next time you go back to playing. The knee is where it hurts. The cause is almost always somewhere else in the chain.</p>
-
-        <p class="body-text">The real problems are usually upstream: weak hips, poor movement mechanics, and volume spikes. Not the knee itself. Every low ball you dig out is a squat. Every lateral shuffle is a lunge. If your hips can&rsquo;t do their job, the knee absorbs load it was never built to handle alone, and it lets you know.</p>
-
-        <p class="body-text">This isn&rsquo;t just a clinic observation. A 2015 systematic review in the <em>British Journal of Sports Medicine</em> found strong evidence that adding hip and glute rehab to knee-focused rehab reduced pain and improved function in people with patellofemoral (front-of-knee) pain, and that hip work alone beat quad work alone in the short and medium term.<sup><a href="#ref-1">1</a></sup> On the volume side, sports-science work on training load shows that injury risk climbs when the amount you do in a week jumps well above what your body has been used to, not simply when you play a lot.<sup><a href="#ref-2">2</a></sup> That&rsquo;s the volume spike. And the number of senior pickleball injuries treated in U.S. emergency departments rose sharply from 2010 to 2019, approaching the count for senior tennis injuries by the end of that decade, with strains and sprains among the most common diagnoses, so this is not a small-scale problem.<sup><a href="#ref-3">3</a></sup></p>
-
+        <p class="body-text">The real problems are usually upstream: weak hips, poor movement mechanics, and volume spikes. Not the knee itself. Every low ball you dig out is a squat. Every lateral shuffle is a lunge. If your hips can’t do their job, the knee absorbs load it was never built to handle alone, and it lets you know.</p>
+        <p class="body-text">This isn’t just a clinic observation. A 2015 systematic review in the <em>British Journal of Sports Medicine</em> found strong evidence that adding hip and glute rehab to knee-focused rehab reduced pain and improved function in people with patellofemoral (front-of-knee) pain, and that hip work alone beat quad work alone in the short and medium term.<sup><a href="#ref-1">1</a></sup> On the volume side, sports-science work on training load shows that injury risk climbs when the amount you do in a week jumps well above what your body has been used to, not simply when you play a lot.<sup><a href="#ref-2">2</a></sup> That’s the volume spike. And the number of senior pickleball injuries treated in U.S. emergency departments rose sharply from 2010 to 2019, approaching the count for senior tennis injuries by the end of that decade, with strains and sprains among the most common diagnoses, so this is not a small-scale problem.<sup><a href="#ref-3">3</a></sup></p>
         <h3>Why It Comes Back: Four Common Mistakes</h3>
         <ul>
           <li><strong>Treating only the symptom.</strong> Icing and resting without addressing the movement cause. It feels better, then it returns the moment you're back on court at full volume, because nothing about how you move actually changed.</li>
-          <li><strong>Returning too fast.</strong> Pain fades, so full play resumes immediately. The knee re-loads before it&rsquo;s actually ready to handle it, and the same irritation shows back up within a week or two of hard play.</li>
-          <li><strong>Skipping hip strength.</strong> Weak glutes and hip stabilizers are the most common mechanical driver of recurring knee pain I see, and the stage most players skip because it doesn&rsquo;t feel urgent once the pain is gone. It's the least exciting stage and the most important one.</li>
-          <li><strong>Stopping when it feels good.</strong> Strength requires maintenance. Pain relief is not the finish line, it&rsquo;s the halfway point. The players who stay pain-free are the ones still doing the maintenance work months later.</li>
+          <li><strong>Returning too fast.</strong> Pain fades, so full play resumes immediately. The knee re-loads before it’s actually ready to handle it, and the same irritation shows back up within a week or two of hard play.</li>
+          <li><strong>Skipping hip strength.</strong> Weak glutes and hip stabilizers are the most common mechanical driver of recurring knee pain I see, and the stage most players skip because it doesn’t feel urgent once the pain is gone. It's the least exciting stage and the most important one.</li>
+          <li><strong>Stopping when it feels good.</strong> Strength requires maintenance. Pain relief is not the finish line, it’s the halfway point. The players who stay pain-free are the ones still doing the maintenance work months later.</li>
         </ul>
-
-        <div class="self-check"><strong>Self-check:</strong> if your knee pain has come back more than once after resting it, you&rsquo;re dealing with an upstream cause, not a knee problem. That&rsquo;s exactly what the 3-stage system below is built to fix.</div>
-
-        <!-- ─────────────── STAGE 1 ─────────────── -->
+        <div class="self-check"><strong>Self-check:</strong> if your knee pain has come back more than once after resting it, you’re dealing with an upstream cause, not a knee problem. That’s exactly what the 3-stage system below is built to fix.</div>
         <h2 id="stage-1">Stage 1: Reduce Irritation</h2>
-        <p class="body-text lead">This doesn&rsquo;t mean leave the court. It means reducing the load on the knee while keeping the body moving and waking up the muscles that should be doing more of the work. You don&rsquo;t have to leave the court, just change how you use it while Stage 1 works.</p>
-
+        <p class="body-text lead">This doesn’t mean leave the court. It means reducing the load on the knee while keeping the body moving and waking up the muscles that should be doing more of the work. You don’t have to leave the court, just change how you use it while Stage 1 works.</p>
         <p class="body-text">Focus on four things: reduce match play volume without eliminating it, avoid explosive cuts temporarily, activate the hips and glutes starting day one, and drill instead of compete. None of that means sitting on the couch. It means being intentional about what you ask the knee to do while the tissue calms down and the hips start picking up more of the load.</p>
-
-        <div class="self-check"><strong>Don&rsquo;t start this program on your own if:</strong> the knee swelled up suddenly, it locks or gives way, the pain started with a fall or a collision, it wakes you up at night, or you can&rsquo;t put weight on it. Those need to be evaluated in person first. This program is for the nagging, load-related knee that&rsquo;s been building for weeks.</div>
-
-        <p class="body-text"><strong>Not sure what an exercise looks like?</strong> Pictures and step-by-step instructions for every exercise on this page are in the <a href="https://pickleballchiro.gumroad.com/l/kneepainguide" target="_blank" rel="noopener noreferrer" data-track="knee_article_exercise_pics">free Knee Pain Guide</a>.</p>
-        <h3>Stage 1 Exercises &mdash; start here, 3&ndash;4x per week</h3>
+        <div class="self-check"><strong>Don’t start this program on your own if:</strong> the knee swelled up suddenly, it locks or gives way, the pain started with a fall or a collision, it wakes you up at night, or you can’t put weight on it. Those need to be evaluated in person first. This program is for the nagging, load-related knee that’s been building for weeks.</div>
+        <p class="body-text"><strong>Not sure what an exercise looks like?</strong> Pictures and step-by-step instructions for every exercise on this page are in the <a href="https://pickleballchiro.gumroad.com/l/kneepainguide" target="_blank" data-track="knee_article_exercise_pics" target="_blank" rel="noopener">free Knee Pain Guide</a>.</p>
+        <h3>Stage 1 Exercises — start here, 3–4x per week</h3>
         <ul>
-          <li><strong>Modified Side Plank</strong> &mdash; activates the lateral hip, reduces the load the knee takes on every lateral cut and shuffle.</li>
-          <li><strong>Single Leg Glute Bridges</strong> &mdash; engages the glutes and teaches the hip to carry load so the knee doesn&rsquo;t do all the work.</li>
-          <li><strong>Modified Copenhagen Plank</strong> &mdash; builds inner-thigh and hip control, stabilizes knee alignment during the split-step and shuffle.</li>
-          <li><strong>Fire Hydrants</strong> &mdash; targets the glute medius, the primary hip stabilizer that protects the knee during play.</li>
+          <li><strong>Modified Side Plank</strong> — activates the lateral hip, reduces the load the knee takes on every lateral cut and shuffle.</li>
+          <li><strong>Single Leg Glute Bridges</strong> — engages the glutes and teaches the hip to carry load so the knee doesn’t do all the work.</li>
+          <li><strong>Modified Copenhagen Plank</strong> — builds inner-thigh and hip control, stabilizes knee alignment during the split-step and shuffle.</li>
+          <li><strong>Fire Hydrants</strong> — targets the glute medius, the primary hip stabilizer that protects the knee during play.</li>
         </ul>
-
-        <div class="self-check"><strong>You&rsquo;re ready for Stage 2 when:</strong> walking and stairs are pain-free, all four Stage 1 exercises cause zero knee pain, and drilling feels comfortable.</div>
-
-        <!-- ─────────────── STAGE 2 ─────────────── -->
+        <div class="self-check"><strong>You’re ready for Stage 2 when:</strong> walking and stairs are pain-free, all four Stage 1 exercises cause zero knee pain, and drilling feels comfortable.</div>
         <h2 id="stage-2">Stage 2: Build Strength</h2>
         <p class="body-text lead">This is the stage most players skip. Pain fades, they return to full play, and it comes back within weeks because the knee never actually got the support it needed. The goal here is building the hip and glute strength that takes pressure off the knee during every lateral move, split-step, and push-off.</p>
-
         <p class="body-text">This is the difference between managing knee pain and actually fixing it. Stage 1 calms the tissue down. Stage 2 is where the knee gets stronger than it was before the pain started, which is the only thing that keeps it from coming back once you're playing full volume again.</p>
-
-        <h3>Stage 2 Exercises &mdash; build the foundation, 3&ndash;4x per week</h3>
+        <h3>Stage 2 Exercises — build the foundation, 3–4x per week</h3>
         <ul>
-          <li><strong>Full Side / Copenhagen Plank</strong> &mdash; strengthens the hip abductors and adductors, controls leg alignment under every court stance and lunge.</li>
-          <li><strong>Single Leg Hip Thruster</strong> &mdash; builds the glute power that absorbs force before it reaches the knee on every push-off.</li>
-          <li><strong>Single Leg Step-Downs</strong> &mdash; trains the hip to stabilize the knee during the loading phase that happens before every shot.</li>
-          <li><strong>Kickstand RDLs</strong> &mdash; builds posterior chain and single-leg balance that transfers directly to court movement and deceleration.</li>
+          <li><strong>Full Side / Copenhagen Plank</strong> — strengthens the hip abductors and adductors, controls leg alignment under every court stance and lunge.</li>
+          <li><strong>Single Leg Hip Thruster</strong> — builds the glute power that absorbs force before it reaches the knee on every push-off.</li>
+          <li><strong>Single Leg Step-Downs</strong> — trains the hip to stabilize the knee during the loading phase that happens before every shot.</li>
+          <li><strong>Kickstand RDLs</strong> — builds posterior chain and single-leg balance that transfers directly to court movement and deceleration.</li>
         </ul>
-
-        <div class="self-check"><strong>You&rsquo;re ready for Stage 3 when:</strong> Stage 2 exercises are pain-free and feel genuinely stronger, not just tolerable, and you can drill at real intensity without the knee reacting the next day.</div>
-
-        <!-- ─────────────── STAGE 3 ─────────────── -->
+        <div class="self-check"><strong>You’re ready for Stage 3 when:</strong> Stage 2 exercises are pain-free and feel genuinely stronger, not just tolerable, and you can drill at real intensity without the knee reacting the next day.</div>
         <h2 id="stage-3">Stage 3: Return to Full Play</h2>
         <p class="body-text lead">Pain is gone. Strength is built. Now we reintroduce the explosive demands of pickleball, gradually. Even once pain is gone, the knee still needs time to rebuild tolerance to the impact of competitive play, so this stage is a progression, not a light switch.</p>
-
         <p class="body-text">This is where I see the most players get impatient. Pain-free feels like the finish line, so they go from drilling straight back to three-hour tournament days. The knee has to rebuild tolerance to real match intensity the same way it rebuilt strength in Stage 2: gradually, with a plan, not all at once.</p>
-
         <h3>Return-to-Play Progression</h3>
         <div class="table-wrap">
           <table class="pricing-table">
@@ -703,7 +113,7 @@
             <tbody>
               <tr>
                 <td data-label="Week">Week 1</td>
-                <td data-label="Volume">2&ndash;3x/week, short sessions</td>
+                <td data-label="Volume">2–3x/week, short sessions</td>
                 <td data-label="Focus">Drilling only, no match play</td>
               </tr>
               <tr>
@@ -718,23 +128,18 @@
               </tr>
             </tbody>
           </table>
-          <p class="body-text" style="font-size:0.9em;opacity:0.85;margin-top:8px">Typical progression, not a guarantee. Move faster or slower based on how the knee responds, and get it evaluated if it isn&rsquo;t improving.</p>
+          <p class="body-text" style="font-size:0.9em;opacity:0.85;margin-top:8px">Typical progression, not a guarantee. Move faster or slower based on how the knee responds, and get it evaluated if it isn’t improving.</p>
         </div>
-
-        <h3>Stage 3 Exercises &mdash; build power, 2&ndash;3x per week</h3>
+        <h3>Stage 3 Exercises — build power, 2–3x per week</h3>
         <ul>
-          <li><strong>Single Leg RDLs</strong> &mdash; single-leg stability and hip control that transfers directly to explosive court cuts and changes of direction.</li>
-          <li><strong>Heavy Farmer&rsquo;s Carries</strong> &mdash; core and hip stability under load, trains the body to resist the lateral forces of competitive play.</li>
-          <li><strong>Bulgarian Split Squats</strong> &mdash; builds quad and glute strength in a lunge position that mirrors the split-step and court lunge.</li>
-          <li><strong>Single Leg Bounds</strong> &mdash; controlled plyometric loading that prepares the knee for the impact of full competitive play.</li>
+          <li><strong>Single Leg RDLs</strong> — single-leg stability and hip control that transfers directly to explosive court cuts and changes of direction.</li>
+          <li><strong>Heavy Farmer’s Carries</strong> — core and hip stability under load, trains the body to resist the lateral forces of competitive play.</li>
+          <li><strong>Bulgarian Split Squats</strong> — builds quad and glute strength in a lunge position that mirrors the split-step and court lunge.</li>
+          <li><strong>Single Leg Bounds</strong> — controlled plyometric loading that prepares the knee for the impact of full competitive play.</li>
         </ul>
-
-        <div class="self-check"><strong>Self-check:</strong> if any part of this progression brings the knee pain back, that&rsquo;s not a setback, it&rsquo;s information. Drop back to the last pain-free week and rebuild from there instead of pushing through it.</div>
-
-        <!-- ─────────────── MAINTENANCE + QUICK START ─────────────── -->
+        <div class="self-check"><strong>Self-check:</strong> if any part of this progression brings the knee pain back, that’s not a setback, it’s information. Drop back to the last pain-free week and rebuild from there instead of pushing through it.</div>
         <h2 id="maintenance">Maintenance: Keep These Forever</h2>
-        <p class="body-text">Strength requires maintenance. Pain relief is not the finish line. Keep these in rotation 1&ndash;2x per week for good, even once you feel completely normal: single-leg hip thrusters, side plank variations, Bulgarian split squats, single-leg RDLs.</p>
-
+        <p class="body-text">Strength requires maintenance. Pain relief is not the finish line. Keep these in rotation 1–2x per week for good, even once you feel completely normal: single-leg hip thrusters, side plank variations, Bulgarian split squats, single-leg RDLs.</p>
         <h3>The Quick Start Plan</h3>
         <div class="table-wrap">
           <table class="pricing-table">
@@ -747,99 +152,67 @@
             </thead>
             <tbody>
               <tr>
-                <td data-label="Weeks">Week 1&ndash;2</td>
-                <td data-label="Stage">Stage 1, 3&ndash;4x/wk</td>
+                <td data-label="Weeks">Week 1–2</td>
+                <td data-label="Stage">Stage 1, 3–4x/wk</td>
                 <td data-label="Focus">Reduce knee irritation, limit match play, drill and activate the hips</td>
               </tr>
               <tr>
-                <td data-label="Weeks">Week 3&ndash;4</td>
-                <td data-label="Stage">Stage 2, 3&ndash;4x/wk</td>
+                <td data-label="Weeks">Week 3–4</td>
+                <td data-label="Stage">Stage 2, 3–4x/wk</td>
                 <td data-label="Focus">Build single-leg strength, reintroduce recreational play at reduced intensity</td>
               </tr>
               <tr>
                 <td data-label="Weeks">Week 5+</td>
-                <td data-label="Stage">Stage 3, 2&ndash;3x/wk</td>
+                <td data-label="Stage">Stage 3, 2–3x/wk</td>
                 <td data-label="Focus">Power and court readiness, return to full competitive play progressively</td>
               </tr>
             </tbody>
           </table>
-          <p class="body-text" style="font-size:0.9em;opacity:0.85;margin-top:8px">Typical progression, not a guarantee. Move faster or slower based on how the knee responds, and get it evaluated if it isn&rsquo;t improving.</p>
+          <p class="body-text" style="font-size:0.9em;opacity:0.85;margin-top:8px">Typical progression, not a guarantee. Move faster or slower based on how the knee responds, and get it evaluated if it isn’t improving.</p>
         </div>
         <p class="body-text">Consistency plus gradual progression is what keeps you on the court for the next 20 years, not the fastest possible return.</p>
-
-        <!-- ─────────────── NEXT ─────────────── -->
         <h2 id="next">What to Do Next</h2>
-        <p class="body-text">You have the framework. Pick the stage that matches where your knee is right now and start there, not at Stage 1 by default. If walking and stairs already don&rsquo;t bother you, you may be ready to start in Stage 2. If you have no idea where to start, run the self-checks above in order until one of them tells you no.</p>
-        <p class="body-text">If you want it in one place: the free guide covers Stages 1&ndash;3 with the full exercise breakdown you can save and follow along with.</p>
-        <div class="hero-cta-wrap">
-          <a href="https://pickleballchiro.gumroad.com/l/kneepainguide" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="knee_article_cta_guide">Get the Free Knee Pain Guide <span class="arrow">&rarr;</span></a>
+        <p class="body-text">You have the framework. Pick the stage that matches where your knee is right now and start there, not at Stage 1 by default. If walking and stairs already don’t bother you, you may be ready to start in Stage 2. If you have no idea where to start, run the self-checks above in order until one of them tells you no.</p>
+        <p class="body-text">If you want it in one place: the free guide covers Stages 1–3 with the full exercise breakdown you can save and follow along with.</p>
+        <div class="actions">
+          <a href="https://pickleballchiro.gumroad.com/l/kneepainguide" class="btn" target="_blank" data-track="knee_article_cta_guide" target="_blank" rel="noopener">Get the Free Knee Pain Guide</a>
         </div>
-        <p class="body-text">If you want the complete system, filmed in clinic, step by step: <a href="https://pickleballchiro.gumroad.com/l/thepickleballkneefix" target="_blank" rel="noopener noreferrer">Play More, Hurt Less: The Pickleball Knee Fix</a> walks through all three stages on video, plus a pain-filter cheat sheet (play through this, or rest?) and a 90-second court-side self-assessment. One-time purchase, instant access, keep it forever. One PT session costs more than this. One missed tournament costs more than this.</p>
-        <div class="hero-cta-wrap">
-          <a href="https://pickleballchiro.gumroad.com/l/thepickleballkneefix" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="knee_article_cta_course">Get The Pickleball Knee Fix &mdash; $97 <span class="arrow">&rarr;</span></a>
+        <p class="body-text">If you want the complete system, filmed in clinic, step by step: <a href="https://pickleballchiro.gumroad.com/l/thepickleballkneefix" target="_blank" target="_blank" rel="noopener">Play More, Hurt Less: The Pickleball Knee Fix</a> walks through all three stages on video, plus a pain-filter cheat sheet (play through this, or rest?) and a 90-second court-side self-assessment. One-time purchase, instant access, keep it forever.</p>
+        <div class="actions">
+          <a href="https://pickleballchiro.gumroad.com/l/thepickleballkneefix" class="btn" target="_blank" data-track="knee_article_cta_course" target="_blank" rel="noopener">Get The Pickleball Knee Fix — $97</a>
         </div>
-        <p class="body-text">Want me to build and run the plan for you? My <a href="/rehab-plan/">chiropractic rehab plan</a> starts with one evaluation of your knee, in person if you&rsquo;re in Volusia County or by video call if you&rsquo;re not, then I manage your plan with you online every week.</p>
-        <div class="hero-cta-wrap">
-          <a href="/rehab-plan/" class="btn btn-secondary" data-track="knee_article_cta_mobilechiro">See the Rehab Plan <span class="arrow">&rarr;</span></a>
+        <p class="body-text">Want me to build and run the plan for you? My <a href="/rehab-plan/">chiropractic rehab plan</a> starts with one evaluation of your knee, in person if you’re in Volusia County or by video call if you’re not, then I manage your plan with you online every week.</p>
+        <div class="actions">
+          <a href="/rehab-plan/" class="btn line" data-track="knee_article_cta_mobilechiro">See the Rehab Plan</a>
         </div>
-
-        <!-- ─────────────── FAQ ─────────────── -->
         <h2 id="faq">Questions</h2>
-        <details>
-          <summary>Is pickleball knee pain usually an IT band problem?</summary>
-          <p class="faq-answer">Usually not, even though the IT band is the first thing most players foam roll. The IT band can feel tight and sore because of what&rsquo;s happening upstream: weak hips, movement mechanics that put extra load through the outside of the knee, or a recent jump in how much you&rsquo;re playing. Foam rolling the IT band can feel good for a few hours, but if the hips and mechanics behind it never get addressed, the tightness comes right back.</p>
-        </details>
-        <details>
-          <summary>Can I keep playing pickleball with knee pain?</summary>
-          <p class="faq-answer">In Stage 1, yes, in most cases. You don&rsquo;t have to leave the court. You reduce match play volume, avoid explosive cuts temporarily, and drill instead of compete while you calm the knee down and activate the hips. The exception is pain that&rsquo;s sharp, swelling, or getting worse each session. That&rsquo;s a sign to get it looked at before you keep loading it.</p>
-        </details>
-        <details>
-          <summary>How long does it take to fix pickleball knee pain?</summary>
-          <p class="faq-answer">It depends on the person. The Quick Start Plan is built as a five-week minimum: two weeks reducing irritation, two weeks building strength, then a gradual return to full play from week five on. How long it actually takes depends on how long the knee has been irritated, your starting strength, and how you respond to Stage 1, and some players need considerably longer. Consistency and gradual progression matter more than speed. Players who skip Stage 2 to rush back to full play are usually the ones back in my inbox a few weeks later. If the pain isn&rsquo;t improving after a real attempt at Stages 1 and 2, get it evaluated in person.</p>
-        </details>
-        <details>
-          <summary>Do I need an MRI for pickleball knee pain, or when should I see someone?</summary>
-          <p class="faq-answer">Most pickleball knee pain doesn&rsquo;t need imaging to start working on it. This guide is educational content, not medical advice, so if pain is sharp, if the knee swells, locks, gives way, or if it isn&rsquo;t responding after a real attempt at Stage 1 and Stage 2, that&rsquo;s the point to see a licensed provider and get it properly evaluated instead of guessing further on your own.</p>
-        </details>
-        <details>
-          <summary>Is my pickleball knee pain caused by my shoes?</summary>
-          <p class="faq-answer">Footwear can be a small piece of the puzzle, but it&rsquo;s rarely the actual cause. The pattern I see over and over is weak hips, movement mechanics that load the knee wrong, and volume spikes, not the shoe on your foot. Before you spend money on new shoes, work the 3-stage system here. If the mechanics and strength are solid and something still feels off, footwear is worth a look.</p>
-        </details>
-
+        <details class="fold"><summary>Is pickleball knee pain usually an IT band problem?</summary><div class="in"><p>Usually not, even though the IT band is the first thing most players foam roll. The IT band can feel tight and sore because of what’s happening upstream: weak hips, movement mechanics that put extra load through the outside of the knee, or a recent jump in how much you’re playing. Foam rolling the IT band can feel good for a few hours, but if the hips and mechanics behind it never get addressed, the tightness comes right back.</p></div></details>
+        <details class="fold"><summary>Can I keep playing pickleball with knee pain?</summary><div class="in"><p>In Stage 1, yes, in most cases. You don’t have to leave the court. You reduce match play volume, avoid explosive cuts temporarily, and drill instead of compete while you calm the knee down and activate the hips. The exception is pain that’s sharp, swelling, or getting worse each session. That’s a sign to get it looked at before you keep loading it.</p></div></details>
+        <details class="fold"><summary>How long does it take to fix pickleball knee pain?</summary><div class="in"><p>It depends on the person. The Quick Start Plan is built as a five-week minimum: two weeks reducing irritation, two weeks building strength, then a gradual return to full play from week five on. How long it actually takes depends on how long the knee has been irritated, your starting strength, and how you respond to Stage 1, and some players need considerably longer. Consistency and gradual progression matter more than speed. Players who skip Stage 2 to rush back to full play are usually the ones back in my inbox a few weeks later. If the pain isn’t improving after a real attempt at Stages 1 and 2, get it evaluated in person.</p></div></details>
+        <details class="fold"><summary>Do I need an MRI for pickleball knee pain, or when should I see someone?</summary><div class="in"><p>Most pickleball knee pain doesn’t need imaging to start working on it. This guide is educational content, not medical advice, so if pain is sharp, if the knee swells, locks, gives way, or if it isn’t responding after a real attempt at Stage 1 and Stage 2, that’s the point to see a licensed provider and get it properly evaluated instead of guessing further on your own.</p></div></details>
+        <details class="fold"><summary>Is my pickleball knee pain caused by my shoes?</summary><div class="in"><p>Footwear can be a small piece of the puzzle, but it’s rarely the actual cause. The pattern I see over and over is weak hips, movement mechanics that load the knee wrong, and volume spikes, not the shoe on your foot. Before you spend money on new shoes, work the 3-stage system here. If the mechanics and strength are solid and something still feels off, footwear is worth a look.</p></div></details>
         <h2 id="references">References</h2>
         <ol class="references">
-          <li id="ref-1">Lack S, Barton C, Sohan O, Crossley K, Morrissey D. Proximal muscle rehabilitation is effective for patellofemoral pain: a systematic review with meta-analysis. <em>Br J Sports Med</em>. 2015;49(21):1365-1376. <a href="https://pubmed.ncbi.nlm.nih.gov/26175019/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
-          <li id="ref-2">Gabbett TJ. The training-injury prevention paradox: should athletes be training smarter and harder? <em>Br J Sports Med</em>. 2016;50(5):273-280. <a href="https://pubmed.ncbi.nlm.nih.gov/26758673/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
-          <li id="ref-3">Weiss H, Dougherty J, DiMaggio C. Non-fatal senior pickleball and tennis-related injuries treated in United States emergency departments, 2010&ndash;2019. <em>Inj Epidemiol</em>. 2021;8:34. <a href="https://doi.org/10.1186/s40621-021-00327-9" target="_blank" rel="noopener noreferrer">doi:10.1186/s40621-021-00327-9</a></li>
+          <li id="ref-1">Lack S, Barton C, Sohan O, Crossley K, Morrissey D. Proximal muscle rehabilitation is effective for patellofemoral pain: a systematic review with meta-analysis. <em>Br J Sports Med</em>. 2015;49(21):1365-1376. <a href="https://pubmed.ncbi.nlm.nih.gov/26175019/" target="_blank" target="_blank" rel="noopener">PubMed</a></li>
+          <li id="ref-2">Gabbett TJ. The training-injury prevention paradox: should athletes be training smarter and harder? <em>Br J Sports Med</em>. 2016;50(5):273-280. <a href="https://pubmed.ncbi.nlm.nih.gov/26758673/" target="_blank" target="_blank" rel="noopener">PubMed</a></li>
+          <li id="ref-3">Weiss H, Dougherty J, DiMaggio C. Non-fatal senior pickleball and tennis-related injuries treated in United States emergency departments, 2010–2019. <em>Inj Epidemiol</em>. 2021;8:34. <a href="https://doi.org/10.1186/s40621-021-00327-9" target="_blank" target="_blank" rel="noopener">doi:10.1186/s40621-021-00327-9</a></li>
         </ol>
-
         <p class="byline" style="margin-top:30px;">Dr. Lane Odom, DC is a Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), a PCI Level 1 certified pickleball coach, and a 4.7 DUPR player who plays at a 5.0 level, with 20+ tournament medals at 4.5+ since 2023 and 13+ years of racket sports experience. He works with injured players through his <a href="/rehab-plan/">chiropractic rehab plan</a>, locally in Volusia County, FL or fully online. <a href="/about/">More about Lane</a>.</p>
-      </article>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="who"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+      <p>Pickleball coaching with Dr. Lane Odom, DC. Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, Florida. Virtual coaching anywhere.</p>
+      <p><a class="link" href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a><br><a class="link" href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">Email me</a></p>
     </div>
-  </section>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer class="site-footer fade-up">
-    <div class="container">
-      <p class="contact-line">
-        <a href="/about/" data-track="knee_article_footer_about">About</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/contact/" data-track="knee_article_footer_contact">Contact</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/privacy/" data-track="knee_article_footer_privacy">Privacy Policy</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/terms/" data-track="knee_article_footer_terms">Terms of Service</a>
-      </p>
-      <p>&copy; 2026 Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="knee_article_footer_ig">@dr.lane_o on Instagram</a>
-      <span aria-hidden="true">&middot;</span>
-      <a href="https://www.yelp.com/biz/pickleball-chiro-daytona-beach" target="_blank" rel="noopener noreferrer" data-track="knee_article_footer_yelp">Find us on Yelp</a>
-    </div>
-  </footer>
-
-  <script src="/main.js"></script>
+    <div><h2>Coaching</h2><ul><li><a href="/virtual-coaching/" data-track="footer_virtual">Virtual coaching</a></li><li><a href="/lessons/" data-track="footer_lessons">In-person lessons</a></li><li><a href="/free-analysis/" data-track="footer_analysis">Free gameplay analysis</a></li><li><a href="/pickleball-coaches-daytona-beach/" data-track="footer_daytona">Coaching in Daytona Beach</a></li><li><a href="/rehab-plan/" data-track="footer_rehab">Rehab plan</a></li></ul></div>
+    <div><h2>Learn free</h2><ul><li><a href="/#guide" data-track="footer_guide">Free guide</a></li><li><a href="/quiz/" data-track="footer_quiz">Quiz</a></li><li><a href="/why-youre-stuck-at-3-5/" data-track="footer_stuck">Why you’re stuck at 3.5</a></li><li><a href="/third-shot-drive-or-drop/" data-track="footer_third">Third shot: drive or drop</a></li><li><a href="/pickleball-knee-pain/" data-track="footer_knee">Knee pain</a></li></ul></div>
+    <div class="more"><h2>More</h2><ul><li><a href="/about/" data-track="footer_about">About Lane</a></li><li><a href="/contact/" data-track="footer_contact">Contact</a></li><li><a href="https://instagram.com/dr.lane_o" data-track="footer_contact_ig" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@pickleballchiro" data-track="footer_youtube" target="_blank" rel="noopener">YouTube</a></li><li><a href="/gear/" data-track="footer_gear">Gear I use</a></li><li><a href="https://g.page/r/CenOIwS3ow1nEBM/review" data-track="footer_review" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</div></footer>
+<!--/email_off-->
+<script src="/site.js?v=497dc0fc"></script>
 </body>
 </html>

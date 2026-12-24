@@ -1,582 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="What Dr. Lane Odom does differently in Daytona Beach pickleball lessons for 3.5 players reaching 4.0+: film, diagnosis, and the body behind the shot." />
-  <title>Pickleball Coach in Daytona Beach: Not the Average Lesson</title>
-  <link rel="canonical" href="https://pickleballchiro.co/pickleball-coaches-daytona-beach/" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <!-- Social link previews -->
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://pickleballchiro.co/pickleball-coaches-daytona-beach/" />
-  <meta property="og:title" content="Pickleball Coach in Daytona Beach: Not the Average Lesson" />
-  <meta property="og:description" content="What a typical pickleball lesson in the Daytona Beach area looks like, who it's right for, and what Dr. Lane Odom does differently for intermediate (3.5) players trying to reach 4.0+: film, diagnosis, and the body behind the shot." />
-  <meta property="og:image" content="https://pickleballchiro.co/images/og-lane-1200x630.jpg" />
-  <meta property="article:published_time" content="2026-09-15" />
-  <meta property="article:modified_time" content="2026-09-15" />
-  <meta property="article:author" content="https://pickleballchiro.co/about/" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pickleball Coach in Daytona Beach: Not the Average Lesson" />
-  <meta name="twitter:description" content="Most lessons in Daytona are built for beginners. Here&#39;s what&#39;s different when you&#39;re a 3.5 trying to reach 4.0." />
-  <meta name="twitter:image" content="https://pickleballchiro.co/images/og-lane-1200x630.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="/styles.css" />
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
-  <script src="/analytics.js"></script>
-
-  <!-- Article-only layout tweaks: wider reading column, real headings, lead answers -->
-  <style>
-    .article { max-width: 640px; margin: 0 auto; }
-    .article .body-text { max-width: none; font-size: 0.95rem; }
-    .article h2 {
-      font-family: 'Oswald', 'Arial Narrow', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.02em;
-      font-size: clamp(1.35rem, 4.5vw, 1.8rem);
-      color: var(--white);
-      line-height: 1.15;
-      margin: 44px 0 6px;
-    }
-    .article h3 {
-      font-family: 'Oswald', 'Arial Narrow', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      font-size: 1rem;
-      color: var(--orange);
-      margin: 26px 0 8px;
-    }
-    .article .lead { font-weight: 600; color: var(--white); }
-    .article ul, .article ol { margin: 0 0 22px 22px; color: var(--off-white); font-size: 0.93rem; line-height: 1.7; }
-    .article li { margin-bottom: 8px; }
-    .article a { color: var(--orange); }
-    .article a.btn-primary { color: var(--white); }
-    .article a.btn-secondary { color: var(--orange); }
-    .byline { font-size: 0.8rem; color: var(--gray-mid); margin: -10px 0 26px; }
-    .references { font-size: 0.82rem; color: var(--gray-mid); }
-    .references a { color: var(--gray-mid); }
-    sup a { color: var(--orange); text-decoration: none; }
-    .byline a { color: var(--gray-mid); }
-    .self-check {
-      background: linear-gradient(180deg, #24262A, #1B1C1F);
-      border: 1px solid var(--border-subtle);
-      border-left: 3px solid var(--orange);
-      border-radius: var(--radius-card);
-      padding: 14px 18px;
-      margin: 14px 0 26px;
-      font-size: 0.88rem;
-      line-height: 1.65;
-      color: var(--off-white);
-    }
-    .self-check strong { color: var(--white); }
-    .article .faq-answer { max-width: none; }
-    .article details { border-bottom: 1px solid var(--border-subtle); padding: 12px 0; }
-    .article summary { cursor: pointer; font-weight: 600; color: var(--white); font-size: 0.93rem; }
-    .article details p { margin: 10px 0 0; font-size: 0.9rem; color: var(--off-white); line-height: 1.7; }
-    .toc { font-size: 0.88rem; color: var(--gray-mid); margin: 0 0 30px; }
-    .toc ol { margin: 8px 0 0 22px; }
-  </style>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/#article",
-      "headline": "Pickleball Coach in Daytona Beach: Not the Average Lesson",
-      "description": "What a typical pickleball lesson in the Daytona Beach area looks like, who it's right for, and what Dr. Lane Odom does differently for intermediate (3.5) players trying to reach 4.0+: film, diagnosis, and the body behind the shot.",
-      "url": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/",
-      "mainEntityOfPage": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/",
-      "image": "https://pickleballchiro.co/images/og-lane-1200x630.jpg",
-      "datePublished": "2026-09-15",
-      "dateModified": "2026-10-23",
-      "inLanguage": "en-US",
-      "wordCount": 1700,
-      "author": { "@id": "https://pickleballchiro.co/#lane-odom" },
-      "publisher": { "@id": "https://pickleballchiro.co/#business" },
-      "isPartOf": { "@id": "https://pickleballchiro.co/#website" },
-      "about": [
-        { "@type": "Thing", "name": "Pickleball lessons in Daytona Beach, FL" },
-        { "@type": "Thing", "name": "Pickleball coaching for intermediate (3.5) players reaching 4.0" }
-      ],
-      "spatialCoverage": [
-        { "@type": "City", "name": "Daytona Beach, FL" },
-        { "@type": "City", "name": "New Smyrna Beach, FL" },
-        { "@type": "City", "name": "Port Orange, FL" },
-        { "@type": "City", "name": "Ormond Beach, FL" }
-      ],
-      "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".lead", ".self-check"] }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pickleballchiro.co/" },
-        { "@type": "ListItem", "position": 2, "name": "Pickleball Lessons", "item": "https://pickleballchiro.co/lessons/" },
-        { "@type": "ListItem", "position": 3, "name": "Pickleball Coach in Daytona Beach: Not the Average Lesson", "item": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Who is the best pickleball coach in Daytona Beach for an intermediate player trying to reach 4.0?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on what is actually holding you back, and most 3.5 players guess wrong about that. Look for a coach who will watch you play before telling you what to work on, who can explain why a shot breaks down under pressure and not just how to hit it, and who has played at the level you are trying to reach. That’s how I coach: I film your real games, I play at a 5.0 level, I’m PCI certified, and I’m a Doctor of Chiropractic, so lessons cover the shot and the body mechanics behind it. Most of my players come with their league team, and every pair gets its own video breakdown afterward."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much do pickleball lessons cost in Daytona Beach?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lessons in the Daytona Beach area are usually priced by the hour. I charge $50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward), $85 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Group clinics and community classes cost less per person and are the better value for beginners."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where do pickleball lessons happen in Daytona Beach?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most of my lessons happen at Chipshot in Daytona Beach, which is indoor and air conditioned with a court always available, so there are no rainouts. I also teach at public courts around Volusia County when they are not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange that work during quieter hours."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should a beginner take private lessons or a clinic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A beginner or a player under about 3.0 gets more from a class or clinic: you need reps, rules, and a friendly group more than you need diagnosis. Private lessons start paying off once you are a consistent 3.0 to 3.5 and losing the same kinds of points, because the thing holding you back is usually one specific pattern a coach has to see in your game."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is different about a lesson with a chiropractor who coaches pickleball?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A standard lesson looks at the shot. I also look at the chain behind it: how your feet, hips, and trunk are set at contact, why a reset pops up when you are tired, why a knee or shoulder starts hurting in the fourth game. Because I’m a licensed Doctor of Chiropractic as well as a PCI certified coach, the fix can include the movement pattern, not just the paddle, and the drill you leave with is built for your body and your leak."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many lessons does it take to go from 3.5 to 4.0 in pickleball?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most 3.5 players do not need a long series of lessons. They need one or two sessions to find the leak, a ten-minute drill they can run twice a week, and a check-in a few weeks later to confirm it stuck. A few sessions spread over six to eight weeks is a realistic starting point. The more you practice the fix between sessions, even ten minutes before rec play, the faster it sticks."
-          }
-        }
-      ]
-    },
-    {
-      "@id": "https://pickleballchiro.co/#lane-odom",
-      "@type": "Person",
-      "name": "Dr. Lane Odom",
-      "alternateName": "The Pickleball Chiro",
-      "honorificSuffix": "DC",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic",
-      "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.",
-      "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.",
-      "worksFor": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693778",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "knowsAbout": [
-        "Pickleball coaching",
-        "Chiropractic",
-        "Sports performance",
-        "Injury rehabilitation"
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "license",
-          "name": "Doctor of Chiropractic, licensed in Florida",
-          "educationalLevel": "Professional degree",
-          "recognizedBy": {
-            "@type": "CollegeOrUniversity",
-            "name": "Palmer College of Chiropractic"
-          },
-          "dateCreated": "2025-03"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "certification",
-          "name": "PCI Certified Coach",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Pickleball Coaching International"
-          },
-          "dateCreated": "2026"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "LocalBusiness",
-        "ProfessionalService"
-      ],
-      "@id": "https://pickleballchiro.co/#business",
-      "name": "Pickleball Chiro",
-      "legalName": "Pickleball Chiro LLC",
-      "foundingDate": "2026",
-      "url": "https://pickleballchiro.co/",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "logo": "https://pickleballchiro.co/images/profile.jpg",
-      "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.",
-      "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.",
-      "priceRange": "$40-$1,995",
-      "telephone": "+14079956966",
-      "email": "drlanepickleballchiro@gmail.com",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "contactType": "customer service",
-          "telephone": "+14079956966",
-          "email": "drlanepickleballchiro@gmail.com",
-          "url": "https://pickleballchiro.co/contact/",
-          "areaServed": "US",
-          "availableLanguage": "English"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Daytona Beach",
-        "addressRegion": "FL",
-        "postalCode": "32117",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "29.21",
-        "longitude": "-81.06"
-      },
-      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc",
-      "founder": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "employee": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "areaServed": [
-        {
-          "@type": "AdministrativeArea",
-          "name": "Volusia County, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Daytona Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Ormond Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "New Smyrna Beach, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Port Orange, FL"
-        },
-        {
-          "@type": "City",
-          "name": "Edgewater, FL"
-        }
-      ],
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141693780",
-        "https://www.instagram.com/dr.lane_o/",
-        "https://www.youtube.com/@pickleballchiro",
-        "https://www.gocrestline.app/coaches/lane-odom",
-        "https://pickleballchiro.gumroad.com",
-        "https://www.linkedin.com/in/drlaneodom/",
-        "https://www.facebook.com/profile.php?id=61578074523794",
-        "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-        "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-        "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-      ],
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Michael Caviness"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Laura Cadigan"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "The results have been incredible. My knee and shoulder feel stronger and more stable, I'm moving better on the court, and I have more confidence in my game than I've had in a long time. Working with him has been one of the best investments I've made in my health, mobility, and athletic performance."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amanda Maxim"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I can't recommend working with Lane enough! In just two weeks, he's helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you're looking to level up, Lane is the coach to call!"
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Katy Savage"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          },
-          "reviewBody": "I've had the pleasure of coaching alongside Lane Odom and also being coached by him as my mixed doubles partner, and the improvement in my game has been huge. Lane has a keen eye for body mechanics \u2014 he sees things in your movement that other coaches miss, and he's incredibly generous with his advice. He's helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective. My movement on the court has genuinely improved because of him. If you're looking for a coach who combines technical skill with real insight into how the body works, I can't recommend Lane enough."
-        }
-      ],
-      "makesOffer": [
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/lessons/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "In-Person Pickleball Lessons",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/lessons/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/rehab-plan/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Chiropractic Rehab Plan",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "Daytona Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Ormond Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "New Smyrna Beach, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Port Orange, FL"
-              },
-              {
-                "@type": "City",
-                "name": "Edgewater, FL"
-              }
-            ],
-            "url": "https://pickleballchiro.co/rehab-plan/"
-          }
-        },
-        {
-          "@type": "Offer",
-          "url": "https://pickleballchiro.co/virtual-coaching/",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Virtual Pickleball Coaching (Crestline)",
-            "provider": {
-              "@id": "https://pickleballchiro.co/#business"
-            },
-            "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.",
-            "url": "https://pickleballchiro.co/virtual-coaching/",
-            "areaServed": "Worldwide"
-          }
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday"
-          ],
-          "opens": "08:00",
-          "closes": "19:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "08:00",
-          "closes": "18:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "12:00",
-          "closes": "18:00"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://pickleballchiro.co/#website",
-      "name": "The Pickleball Chiro",
-      "alternateName": "Pickleball Chiro",
-      "url": "https://pickleballchiro.co/",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      }
-    }
-  ]
-}
-</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://assets.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://pickleballchiro.gumroad.com; base-uri 'self'; object-src 'none'">
+<title>Pickleball Coach in Daytona Beach: Not the Average Lesson</title>
+<meta name="theme-color" content="#121316">
+<meta name="description" content="What Dr. Lane Odom does differently in Daytona Beach pickleball lessons for 3.5 players reaching 4.0+: film, diagnosis, and the body behind the shot.">
+<link rel="canonical" href="https://pickleballchiro.co/pickleball-coaches-daytona-beach/" />
+<meta property="article:author" content="https://pickleballchiro.co/about/">
+<meta property="article:modified_time" content="2026-09-15">
+<meta property="article:published_time" content="2026-09-15">
+<meta property="og:description" content="What a typical pickleball lesson in the Daytona Beach area looks like, who it&#x27;s right for, and what Dr. Lane Odom does differently for intermediate (3.5) players trying to reach 4.0+: film, diagnosis, and the body behind the shot.">
+<meta property="og:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:site_name" content="Pickleball Chiro">
+<meta property="og:title" content="Pickleball Coach in Daytona Beach: Not the Average Lesson">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pickleballchiro.co/pickleball-coaches-daytona-beach/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Most lessons in Daytona are built for beginners. Here&#x27;s what&#x27;s different when you&#x27;re a 3.5 trying to reach 4.0.">
+<meta name="twitter:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta name="twitter:title" content="Pickleball Coach in Daytona Beach: Not the Average Lesson">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/#article", "headline": "Pickleball Coach in Daytona Beach: Not the Average Lesson", "description": "What a typical pickleball lesson in the Daytona Beach area looks like, who it's right for, and what Dr. Lane Odom does differently for intermediate (3.5) players trying to reach 4.0+: film, diagnosis, and the body behind the shot.", "url": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/", "mainEntityOfPage": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/", "image": "https://pickleballchiro.co/images/og-lane-1200x630.jpg", "datePublished": "2026-09-15", "dateModified": "2026-10-23", "inLanguage": "en-US", "wordCount": 1700, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}, "publisher": {"@id": "https://pickleballchiro.co/#business"}, "isPartOf": {"@id": "https://pickleballchiro.co/#website"}, "about": [{"@type": "Thing", "name": "Pickleball lessons in Daytona Beach, FL"}, {"@type": "Thing", "name": "Pickleball coaching for intermediate (3.5) players reaching 4.0"}], "spatialCoverage": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lead", ".self-check"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pickleballchiro.co/"}, {"@type": "ListItem", "position": 2, "name": "Pickleball Lessons", "item": "https://pickleballchiro.co/lessons/"}, {"@type": "ListItem", "position": 3, "name": "Pickleball Coach in Daytona Beach: Not the Average Lesson", "item": "https://pickleballchiro.co/pickleball-coaches-daytona-beach/"}]}, {"@id": "https://pickleballchiro.co/#lane-odom", "@type": "Person", "name": "Dr. Lane Odom", "alternateName": "The Pickleball Chiro", "honorificSuffix": "DC", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic", "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.", "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.", "worksFor": {"@id": "https://pickleballchiro.co/#business"}, "sameAs": ["https://www.wikidata.org/wiki/Q141693778", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "knowsAbout": ["Pickleball coaching", "Chiropractic", "Sports performance", "Injury rehabilitation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Doctor of Chiropractic, licensed in Florida", "educationalLevel": "Professional degree", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Palmer College of Chiropractic"}, "dateCreated": "2025-03"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "PCI Certified Coach", "recognizedBy": {"@type": "Organization", "name": "Pickleball Coaching International"}, "dateCreated": "2026"}]}, {"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://pickleballchiro.co/#business", "name": "Pickleball Chiro", "legalName": "Pickleball Chiro LLC", "foundingDate": "2026", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "logo": "https://pickleballchiro.co/images/profile.jpg", "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.", "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.", "priceRange": "$40-$1,995", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "url": "https://pickleballchiro.co/contact/", "areaServed": "US", "availableLanguage": "English"}], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "29.21", "longitude": "-81.06"}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc", "founder": {"@id": "https://pickleballchiro.co/#lane-odom"}, "employee": {"@id": "https://pickleballchiro.co/#lane-odom"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Volusia County, FL"}, {"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "sameAs": ["https://www.wikidata.org/wiki/Q141693780", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "makesOffer": [{"@type": "Offer", "url": "https://pickleballchiro.co/lessons/", "itemOffered": {"@type": "Service", "name": "In-Person Pickleball Lessons", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/lessons/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/rehab-plan/", "itemOffered": {"@type": "Service", "name": "Chiropractic Rehab Plan", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/rehab-plan/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/virtual-coaching/", "itemOffered": {"@type": "Service", "name": "Virtual Pickleball Coaching (Crestline)", "provider": {"@id": "https://pickleballchiro.co/#business"}, "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.", "url": "https://pickleballchiro.co/virtual-coaching/", "areaServed": "Worldwide"}}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00"}]}, {"@type": "WebSite", "@id": "https://pickleballchiro.co/#website", "name": "The Pickleball Chiro", "alternateName": "Pickleball Chiro", "url": "https://pickleballchiro.co/", "inLanguage": "en-US", "publisher": {"@id": "https://pickleballchiro.co/#business"}, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is the best pickleball coach in Daytona Beach for an intermediate player trying to reach 4.0?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on what is actually holding you back, and most 3.5 players guess wrong about that. Look for a coach who will watch you play before telling you what to work on, who can explain why a shot breaks down under pressure and not just how to hit it, and who has played at the level you are trying to reach. That’s how I coach: I film your real games, I play at a 5.0 level, I’m PCI certified, and I’m a Doctor of Chiropractic, so lessons cover the shot and the body mechanics behind it. Most of my players come with their league team, and every pair gets its own video breakdown afterward."}}, {"@type": "Question", "name": "How much do pickleball lessons cost in Daytona Beach?", "acceptedAnswer": {"@type": "Answer", "text": "Lessons in the Daytona Beach area are usually priced by the hour. I charge $45 per player for a team lesson with 4 or 5 players, or $40 per player with 6 to 8 (league teams and regular groups, with your games filmed and a video breakdown of each pair’s film afterward), $80 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $45 per person for three. Group clinics and community classes cost less per person and are the better value for beginners."}}, {"@type": "Question", "name": "Where do pickleball lessons happen in Daytona Beach?", "acceptedAnswer": {"@type": "Answer", "text": "Most of my lessons happen at Chipshot in Daytona Beach, which is indoor and air conditioned with a court always available, so there are no rainouts. I also teach at public courts around Volusia County when they are not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange that work during quieter hours."}}, {"@type": "Question", "name": "Should a beginner take private lessons or a clinic?", "acceptedAnswer": {"@type": "Answer", "text": "A beginner or a player under about 3.0 gets more from a class or clinic: you need reps, rules, and a friendly group more than you need diagnosis. Private lessons start paying off once you are a consistent 3.0 to 3.5 and losing the same kinds of points, because the thing holding you back is usually one specific pattern a coach has to see in your game."}}, {"@type": "Question", "name": "What is different about a lesson with a chiropractor who coaches pickleball?", "acceptedAnswer": {"@type": "Answer", "text": "A standard lesson looks at the shot. I also look at the chain behind it: how your feet, hips, and trunk are set at contact, why a reset pops up when you are tired, why a knee or shoulder starts hurting in the fourth game. Because I’m a licensed Doctor of Chiropractic as well as a PCI certified coach, the fix can include the movement pattern, not just the paddle, and the drill you leave with is built for your body and your leak."}}, {"@type": "Question", "name": "How many lessons does it take to go from 3.5 to 4.0 in pickleball?", "acceptedAnswer": {"@type": "Answer", "text": "Most 3.5 players do not need a long series of lessons. They need one or two sessions to find the leak, a ten-minute drill they can run twice a week, and a check-in a few weeks later to confirm it stuck. A few sessions spread over six to eight weeks is a realistic starting point. The more you practice the fix between sessions, even ten minutes before rec play, the faster it sticks."}}]}]}</script>
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Oswald.woff2" crossorigin>
+<link rel="stylesheet" href="/matchday.css?v=84a7e385">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
+<script src="/analytics.js"></script>
 </head>
 <body>
-
-  <!-- ============================================================
-       HERO
-       ============================================================ -->
-  <section class="hero">
-    <div class="container">
-      <img src="/images/profile-192.jpg" srcset="/images/profile-192.jpg 192w, /profile.jpg 600w" sizes="96px" width="96" height="96" alt="Dr. Lane Odom, DC" class="hero-photo" fetchpriority="high" />
-      <p class="hero-name">Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <h1 class="hero-headline">Pickleball Coach in <span class="highlight">Daytona Beach</span>:<br> How I&rsquo;m Different</h1>
-      <p class="hero-sub">Plenty of good lessons around here teach the shots. This is what changes when you&rsquo;re a 3.0&ndash;3.5 on a league team who wants to reach 4.0.</p>
-      <div class="chip-row">
-        <span class="chip">4.7 DUPR</span>
-        <span class="chip">Doctor of Chiropractic</span>
-        <span class="chip">PCI Certified Coach</span>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       ARTICLE
-       ============================================================ -->
-  <section class="fade-up">
-    <div class="container">
-      <article class="article" id="article">
-        <p class="byline">By <a href="/about/">Dr. Lane Odom, DC</a> &middot; PCI Certified Coach &middot; Published <time datetime="2026-09-15">September 15, 2026</time> &middot; 6 min read</p>
-
-        <p class="body-text lead">Most pickleball lessons in the Daytona Beach area teach shots: grip, dinks, drops, a lot of fed balls. That&rsquo;s the right tool while you&rsquo;re still building strokes. It&rsquo;s a different job once you have the strokes and keep losing the same points anyway. That second player is who I coach: intermediate (3.5) players who want to reach advanced (4.0+) play, most of them on league teams. I film your real games, find the one pattern costing you points, and fix the body mechanics behind it, not just the paddle. I play at a 5.0 level, I&rsquo;m PCI certified, and I&rsquo;m a licensed Doctor of Chiropractic.</p>
-
+<a class="skip" href="#main">Skip to content</a>
+<!--email_off-->
+<header class="top"><div class="wrap"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+  <nav aria-label="Main"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn line compact" href="/free-analysis/" data-track="nav_analysis">Free gameplay analysis</a></nav>
+  <details class="menu"><summary><span class="open">Menu</span><span class="close">Close</span></summary>
+    <nav class="sheet" aria-label="Menu"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn" href="/free-analysis/" data-track="menu_analysis">Free gameplay analysis</a></nav>
+  </details>
+</div></header>
+<main id="main">
+<div class="art-head wrap"><h1>Pickleball Coach in Daytona Beach : How I’m Different</h1><p class="dek">Plenty of good lessons around here teach the shots. This is what changes when you’re a 3.0–3.5 on a league team who wants to reach 4.0.</p></div>
+<article class="article wrap">
+        <p class="byline">By <a href="/about/">Dr. Lane Odom, DC</a> · PCI Certified Coach · Published <time datetime="2026-09-15">September 15, 2026</time> · 6 min read</p>
+        <p class="body-text lead">Most pickleball lessons in the Daytona Beach area teach shots: grip, dinks, drops, a lot of fed balls. That’s the right tool while you’re still building strokes. It’s a different job once you have the strokes and keep losing the same points anyway. That second player is who I coach: intermediate (3.5) players who want to reach advanced (4.0+) play, most of them on league teams. I film your real games, find the one pattern costing you points, and fix the body mechanics behind it, not just the paddle. I play at a 5.0 level, I’m PCI certified, and I’m a licensed Doctor of Chiropractic.</p>
         <nav class="toc" aria-label="Contents">
           On this page:
           <ol>
-            <li><a href="#average">What a typical lesson here looks like (and who it&rsquo;s for)</a></li>
-            <li><a href="#different">What&rsquo;s different when you train with me</a></li>
-            <li><a href="#not-for">Who I&rsquo;m not the right coach for</a></li>
+            <li><a href="#average">What a typical lesson here looks like (and who it’s for)</a></li>
+            <li><a href="#different">What’s different when you train with me</a></li>
+            <li><a href="#not-for">Who I’m not the right coach for</a></li>
             <li><a href="#where">Where and how much</a></li>
             <li><a href="#faq">Questions</a></li>
           </ol>
         </nav>
-
-        <!-- ─────────────── AVERAGE ─────────────── -->
         <h2 id="average">What a Typical Lesson Here Looks Like</h2>
-        <p class="body-text">Pickleball in Volusia County has grown fast, and most of the coaching has grown to match the biggest group of players: people who picked up a paddle in the last year or two. A typical lesson or clinic is an hour of fundamentals. Grip, ready position, serve and return, how to dink, a lot of balls fed from a bucket, some games at the end. It&rsquo;s friendly and structured, and plenty of good coaches here run it well.</p>
-        <p class="body-text">That&rsquo;s not a knock. I bring lessons back down to that level myself when a backhand or footwork needs rebuilding from the ground up. Fundamentals are fundamentals.</p>
-        <p class="body-text">What that format usually can&rsquo;t do is look at your games. Everyone runs the same drill, whether it&rsquo;s your problem or the problem of the player next to you. Nobody films you in a real game, counts where your lost points ended, or looks at why your reset pops up in the fourth game but not the first. For a newer player that&rsquo;s fine, because the shots are the problem. For a 3.5 who has been stuck for six months, the shots are rarely the problem.</p>
-
-        <!-- ─────────────── DIFFERENT ─────────────── -->
-        <h2 id="different">What&rsquo;s Different When You Train With Me</h2>
+        <p class="body-text">Pickleball in Volusia County has grown fast, and most of the coaching has grown to match the biggest group of players: people who picked up a paddle in the last year or two. A typical lesson or clinic is an hour of fundamentals. Grip, ready position, serve and return, how to dink, a lot of balls fed from a bucket, some games at the end. It’s friendly and structured, and plenty of good coaches here run it well.</p>
+        <p class="body-text">That’s not a knock. I bring lessons back down to that level myself when a backhand or footwork needs rebuilding from the ground up. Fundamentals are fundamentals.</p>
+        <p class="body-text">What that format usually can’t do is look at your games. Everyone runs the same drill, whether it’s your problem or the problem of the player next to you. Nobody films you in a real game, counts where your lost points ended, or looks at why your reset pops up in the fourth game but not the first. For a newer player that’s fine, because the shots are the problem. For a 3.5 who has been stuck for six months, the shots are rarely the problem.</p>
+        <h2 id="different">What’s Different When You Train With Me</h2>
         <h3>1. We start with your real games, not a curriculum</h3>
-        <p class="body-text">The main thing I do is a <a href="/lessons/">team lesson</a> for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it&rsquo;s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in <a href="/why-youre-stuck-at-3-5/">Why You&rsquo;re Stuck at 3.5: The Five Leaks</a>, and there&rsquo;s a <a href="/quiz/">free 17-question diagnosis</a> if you want a first read before we ever meet.</p>
+        <p class="body-text">The main thing I do is a <a href="/lessons/">team lesson</a> for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in <a href="/why-youre-stuck-at-3-5/">Why You’re Stuck at 3.5: The Five Leaks</a>, and there’s a <a href="/quiz/">free 15-question quiz</a> if you want a first read before we ever meet.</p>
         <h3>2. Every pair gets its own breakdown</h3>
-        <p class="body-text">After the lesson I go home and break down each pair&rsquo;s film on video, usually 20 to 40 minutes with timestamps, pausing on the points that matter: where you were standing, which shot you chose, and what to hit instead. Your team gets the videos in a private YouTube playlist and your notes in a Google Doc, so you can rewatch them before your next match. Even in a group of 8, you hear about your own game. If it&rsquo;s just you or one friend, a private or two-player lesson works on one skill, and you get a short slow-motion clip of that shot with my breakdown. With three of you, I fill in as your fourth, we play a real game, and I send one video review of it afterward for all three.</p>
+        <p class="body-text">After the lesson I go home and break down each pair’s film on video, usually 20 to 40 minutes with timestamps, pausing on the points that matter: where you were standing, which shot you chose, and what to hit instead. Your team gets the videos in a private YouTube playlist and your notes in a Google Doc, so you can rewatch them before your next match. Even in a group of 8, you hear about your own game. If it’s just you or one friend, a private or two-player lesson works on one skill, and you get a short slow-motion clip of that shot with my breakdown. With three of you, I fill in as your fourth, we play a real game, and I send one video review of it afterward for all three.</p>
         <div class="video-frame video-frame--short">
           <iframe src="https://www.youtube-nocookie.com/embed/DZxSskANi24" title="Never stand here when your partner is serving, from a women's 3.5 game breakdown by Dr. Lane Odom" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <p class="video-caption">A minute from a women&rsquo;s 3.5 game I broke down: where to stand while your partner serves. Your team&rsquo;s breakdowns look like this, on your own games.</p>
+        <p class="video-caption">A minute from a women’s 3.5 game I broke down: where to stand while your partner serves. Your team’s breakdowns look like this, on your own games.</p>
         <h3>3. We look at the body behind the shot</h3>
-        <p class="body-text">This is the part no standard lesson can offer. I&rsquo;m a licensed Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025) as well as a PCI Level 1 certified coach, so when a shot breaks down I can see whether it&rsquo;s the technique, the feet, the hips, or the fact that your legs are gone by game four. A lot of &ldquo;bad hands&rdquo; at the kitchen is actually a trunk that isn&rsquo;t set. A lot of popped-up resets are a knee that won&rsquo;t bend under fatigue. When that&rsquo;s the case, the fix is a movement pattern or a strength piece, and I can give you that too. If something hurts, there&rsquo;s my <a href="/rehab-plan/">chiropractic rehab plan</a>, and a full guide to <a href="/pickleball-knee-pain/">pickleball knee pain</a>.</p>
-        <h3>4. What I teach is what I&rsquo;m using right now</h3>
-        <p class="body-text">I still compete: 4.7 DUPR, playing at a 5.0 level, with 20+ tournament medals at 4.5+ since 2023 and 13+ years of racket sports before that. The patterns I ask you to read are the ones I&rsquo;m reading on Sunday. That matters for a 3.5 to 4.0 jump specifically, because the difference between those levels is decision-making under pressure, and it&rsquo;s hard to coach a decision you don&rsquo;t make yourself.</p>
+        <p class="body-text">This is the part most lessons don’t cover. I’m a licensed Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025) as well as a PCI Level 1 certified coach, so when a shot breaks down I can see whether it’s the technique, the feet, the hips, or the fact that your legs are gone by game four. A lot of “bad hands” at the kitchen is actually a trunk that isn’t set. A lot of popped-up resets are a knee that won’t bend under fatigue. When that’s the case, the fix is a movement pattern or a strength piece, and I can give you that too. If something hurts, there’s my <a href="/rehab-plan/">chiropractic rehab plan</a>, and a full guide to <a href="/pickleball-knee-pain/">pickleball knee pain</a>.</p>
+        <h3>4. What I teach is what I’m using right now</h3>
+        <p class="body-text">I still compete: 4.7 DUPR, playing at a 5.0 level, with 20+ tournament medals at 4.5+ since 2023 and 13+ years of racket sports before that. The patterns I ask you to read are the ones I’m reading on Sunday. That matters for a 3.5 to 4.0 jump specifically, because the difference between those levels is decision-making under pressure, and it’s hard to coach a decision you don’t make yourself.</p>
         <h3>5. The coaching continues between sessions</h3>
-        <p class="body-text">In-person lessons are one piece. Between them, you can send footage through <a href="https://www.gocrestline.app/coaches/lane-odom" target="_blank" rel="noopener noreferrer">Crestline</a> and get a voice-and-video breakdown and a drill plan, from anywhere. Most of my players do a lesson, drill for two or three weeks, send a clip, and come back when the leak has moved. That&rsquo;s faster and cheaper than a standing weekly lesson where you re-learn the same thing.</p>
-        <div class="self-check"><strong>The short version:</strong> a standard lesson teaches you shots. I film your games, find the one pattern costing you points, fix the body mechanics behind it, and every pair leaves with its own breakdown. If you already have the shots and you&rsquo;re still stuck, that&rsquo;s the difference you&rsquo;re paying for.</div>
-
+        <p class="body-text">In-person lessons are one piece. Between them, you can send footage through <a href="https://www.gocrestline.app/coaches/lane-odom" target="_blank" target="_blank" rel="noopener">Crestline</a> and get a voice-and-video breakdown and a drill plan, from anywhere. What I recommend is a lesson, two or three weeks of drilling, then a clip so I can see if the leak has moved. That’s faster and cheaper than a standing weekly lesson where you re-learn the same thing.</p>
+        <div class="self-check"><strong>The short version:</strong> a standard lesson teaches you shots. I film your games, find the one pattern costing you points, fix the body mechanics behind it, and every pair leaves with its own breakdown. If you already have the shots and you’re still stuck, that’s the difference you’re paying for.</div>
         <h3>At a Glance</h3>
         <div class="table-wrap">
           <table class="pricing-table">
@@ -601,7 +101,7 @@
               <tr>
                 <td data-label="">Body mechanics</td>
                 <td data-label="A Typical Lesson or Clinic">Not usually addressed</td>
-                <td data-label="A Team Lesson With Me">Covered: I&rsquo;m also a licensed Doctor of Chiropractic</td>
+                <td data-label="A Team Lesson With Me">Covered: I’m also a licensed Doctor of Chiropractic</td>
               </tr>
               <tr>
                 <td data-label="">After the lesson</td>
@@ -611,91 +111,54 @@
               <tr>
                 <td data-label="">Best fit</td>
                 <td data-label="A Typical Lesson or Clinic">Newer players building their strokes</td>
-                <td data-label="A Team Lesson With Me">3.0&ndash;4.0 league teams and groups on the way to advanced (4.0+)</td>
+                <td data-label="A Team Lesson With Me">3.0–4.0 league teams and groups on the way to advanced (4.0+)</td>
               </tr>
             </tbody>
           </table>
         </div>
-
-        <!-- ─────────────── NOT FOR ─────────────── -->
-        <h2 id="not-for">Who I&rsquo;m Not the Right Coach For</h2>
+        <h2 id="not-for">Who I’m Not the Right Coach For</h2>
         <ul>
-          <li><strong>Brand-new players.</strong> If you&rsquo;ve played fewer than a dozen times, take a beginner class or a group clinic first. You need reps and friends more than you need a diagnosis, and you&rsquo;ll get more per dollar from a group.</li>
-          <li><strong>Players who want a weekly hitting session.</strong> I&rsquo;m happy to feed balls, and I have a ball machine, but if the goal is exercise and a good time rather than a rating jump, a standing social lesson elsewhere will suit you better.</li>
-          <li><strong>Players who want a quick tip and nothing else.</strong> The lesson finds the leak; practicing the fix is what moves your rating. It doesn&rsquo;t take much, even ten minutes before rec play, but it does take some.</li>
+          <li><strong>Brand-new players.</strong> If you’ve played fewer than a dozen times, take a beginner class or a group clinic first. You need reps and friends more than you need a diagnosis, and you’ll get more per dollar from a group.</li>
+          <li><strong>Players who want a weekly hitting session.</strong> I’m happy to feed balls, and I have a ball machine, but if the goal is exercise and a good time rather than a rating jump, a standing social lesson elsewhere will suit you better.</li>
+          <li><strong>Players who want a quick tip and nothing else.</strong> The lesson finds the leak; practicing the fix is what moves your rating. It doesn’t take much, even ten minutes before rec play, but it does take some.</li>
         </ul>
-        <p class="body-text">If that&rsquo;s you, no hard feelings. Take the <a href="/quiz/">free diagnosis</a> anyway; it&rsquo;s useful at any level.</p>
-
-        <!-- ─────────────── WHERE ─────────────── -->
+        <p class="body-text">If that’s you, no hard feelings. Take the free quiz anyway; it’s useful at any level.</p>
         <h2 id="where">Where and How Much</h2>
-        <p class="body-text"><strong>Chipshot in Daytona Beach</strong> is where most lessons happen. It&rsquo;s indoor, air conditioned, and there&rsquo;s always a court, so no rainouts and no waiting. I also teach at public courts around Volusia County when they&rsquo;re not busy: <strong>Pettis Park in New Smyrna Beach</strong> is the most popular, and there are courts in Daytona Beach and Port Orange we can use during quieter hours. Tell me where you are and we&rsquo;ll pick the spot that works.</p>
-        <p class="body-text"><strong>$50 per player</strong> for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair&rsquo;s film afterward). <strong>$85 per hour</strong> for a private lesson, and <strong>$50 per person</strong> for a small-group lesson of two players, or <strong>$40 per person</strong> for three. Full details on the <a href="/lessons/">lessons page</a>; virtual coaching plans are on the <a href="/virtual-coaching/">virtual coaching page</a>.</p>
-        <div class="hero-cta-wrap">
-          <a href="/lessons/" class="btn btn-primary" data-track="coaches_cta_lessons">Book a Lesson <span class="arrow">&rarr;</span></a>
-          <a href="/quiz/" class="btn btn-secondary" data-track="coaches_cta_quiz">Take the Free Diagnosis <span class="arrow">&rarr;</span></a>
+        <p class="body-text"><strong>Chipshot in Daytona Beach</strong> is where most lessons happen. It’s indoor, air conditioned, and there’s always a court, so no rainouts and no waiting. I also teach at public courts around Volusia County when they’re not busy: <strong>Pettis Park in New Smyrna Beach</strong> is the most popular, and there are courts in Daytona Beach and Port Orange we can use during quieter hours. Tell me where you are and we’ll pick the spot that works.</p>
+        <p class="body-text"><strong>$45 per player</strong> for a team lesson with 4 or 5 players, or <strong>$40 per player</strong> with 6 to 8 (league teams and regular groups, with your games filmed and a video breakdown of each pair’s film afterward). <strong>$80 per hour</strong> for a private lesson, and <strong>$50 per person</strong> for a small-group lesson of two players, or <strong>$45 per person</strong> for three. Full details on the <a href="/lessons/">lessons page</a>; virtual coaching plans are on the <a href="/virtual-coaching/">virtual coaching page</a>.</p>
+        <div class="actions">
+          <a href="/lessons/" class="btn" data-track="coaches_cta_lessons">Book a Lesson</a>
+          <a href="/quiz/" class="btn line" data-track="coaches_cta_quiz">Take the free quiz</a>
         </div>
-
-        <!-- ─────────────── FAQ ─────────────── -->
         <h2 id="faq">Questions</h2>
-        <details>
-          <summary>Who is the best pickleball coach in Daytona Beach for an intermediate player trying to reach 4.0?</summary>
-          <p class="faq-answer">It depends on what is actually holding you back, and most 3.5 players guess wrong about that. Look for a coach who will watch you play before telling you what to work on, who can explain why a shot breaks down under pressure and not just how to hit it, and who has played at the level you are trying to reach. That&rsquo;s how I coach: I film your real games, I play at a 5.0 level, I&rsquo;m PCI certified, and I&rsquo;m a Doctor of Chiropractic, so lessons cover the shot and the body mechanics behind it. Most of my players come with their league team, and every pair gets its own video breakdown afterward.</p>
-        </details>
-        <details>
-          <summary>How much do pickleball lessons cost in Daytona Beach?</summary>
-          <p class="faq-answer">Lessons in the Daytona Beach area are usually priced by the hour. I charge $50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair&rsquo;s film afterward), $85 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.</p>
-        </details>
-        <details>
-          <summary>Where do pickleball lessons happen in Daytona Beach?</summary>
-          <p class="faq-answer">Most of my lessons happen at Chipshot in Daytona Beach, which is indoor and air conditioned with a court always available, so there are no rainouts. I also teach at public courts around Volusia County when they are not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange that work during quieter hours.</p>
-        </details>
-        <details>
-          <summary>Should a beginner take private lessons or a clinic?</summary>
-          <p class="faq-answer">A beginner or a player under about 3.0 gets more from a class or clinic: you need reps, rules, and a friendly group more than you need diagnosis. Private lessons start paying off once you are a consistent 3.0 to 3.5 and losing the same kinds of points, because the thing holding you back is usually one specific pattern a coach has to see in your game.</p>
-        </details>
-        <details>
-          <summary>What is different about a lesson with a chiropractor who coaches pickleball?</summary>
-          <p class="faq-answer">A standard lesson looks at the shot. I also look at the chain behind it: how your feet, hips, and trunk are set at contact, why a reset pops up when you are tired, why a knee or shoulder starts hurting in the fourth game. Because I&rsquo;m a licensed Doctor of Chiropractic as well as a PCI certified coach, the fix can include the movement pattern, not just the paddle, and the drill you leave with is built for your body and your leak.</p>
-        </details>
-        <details>
-          <summary>How many lessons does it take to go from 3.5 to 4.0 in pickleball?</summary>
-          <p class="faq-answer">Most 3.5 players do not need a long series of lessons. They need one or two sessions to find the leak, a ten-minute drill they can run twice a week, and a check-in a few weeks later to confirm it stuck. A few sessions spread over six to eight weeks is a realistic starting point. The more you practice the fix between sessions, even ten minutes before rec play, the faster it sticks.</p>
-        </details>
-
+        <details class="fold"><summary>Who is the best pickleball coach in Daytona Beach for an intermediate player trying to reach 4.0?</summary><div class="in"><p>It depends on what is actually holding you back, and most 3.5 players guess wrong about that. Look for a coach who will watch you play before telling you what to work on, who can explain why a shot breaks down under pressure and not just how to hit it, and who has played at the level you are trying to reach. That’s how I coach: I film your real games, I play at a 5.0 level, I’m PCI certified, and I’m a Doctor of Chiropractic, so lessons cover the shot and the body mechanics behind it. Most of my players come with their league team, and every pair gets its own video breakdown afterward.</p></div></details>
+        <details class="fold"><summary>How much do pickleball lessons cost in Daytona Beach?</summary><div class="in"><p>Lessons in the Daytona Beach area are usually priced by the hour. I charge $45 per player for a team lesson with 4 or 5 players, or $40 per player with 6 to 8 (league teams and regular groups, with your games filmed and a video breakdown of each pair’s film afterward), $80 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $45 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.</p></div></details>
+        <details class="fold"><summary>Where do pickleball lessons happen in Daytona Beach?</summary><div class="in"><p>Most of my lessons happen at Chipshot in Daytona Beach, which is indoor and air conditioned with a court always available, so there are no rainouts. I also teach at public courts around Volusia County when they are not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange that work during quieter hours.</p></div></details>
+        <details class="fold"><summary>Should a beginner take private lessons or a clinic?</summary><div class="in"><p>A beginner or a player under about 3.0 gets more from a class or clinic: you need reps, rules, and a friendly group more than you need diagnosis. Private lessons start paying off once you are a consistent 3.0 to 3.5 and losing the same kinds of points, because the thing holding you back is usually one specific pattern a coach has to see in your game.</p></div></details>
+        <details class="fold"><summary>What is different about a lesson with a chiropractor who coaches pickleball?</summary><div class="in"><p>A standard lesson looks at the shot. I also look at the chain behind it: how your feet, hips, and trunk are set at contact, why a reset pops up when you are tired, why a knee or shoulder starts hurting in the fourth game. Because I’m a licensed Doctor of Chiropractic as well as a PCI certified coach, the fix can include the movement pattern, not just the paddle, and the drill you leave with is built for your body and your leak.</p></div></details>
+        <details class="fold"><summary>How many lessons does it take to go from 3.5 to 4.0 in pickleball?</summary><div class="in"><p>Most 3.5 players do not need a long series of lessons. They need one or two sessions to find the leak, a ten-minute drill they can run twice a week, and a check-in a few weeks later to confirm it stuck. A few sessions spread over six to eight weeks is a realistic starting point. The more you practice the fix between sessions, even ten minutes before rec play, the faster it sticks.</p></div></details>
         <h2 id="references">Related</h2>
         <ol class="references">
-          <li>Odom L. <a href="/why-youre-stuck-at-3-5/">Why You&rsquo;re Stuck at 3.5: The Five Leaks and How to Find Yours</a>. pickleballchiro.co, 2026.</li>
+          <li>Odom L. <a href="/why-youre-stuck-at-3-5/">Why You’re Stuck at 3.5: The Five Leaks and How to Find Yours</a>. pickleballchiro.co, 2026.</li>
           <li>Odom L. <a href="/third-shot-drive-or-drop/">Third Shot Drive or Drop? The Three-Read Checklist</a>. pickleballchiro.co, 2026.</li>
           <li>Odom L. <a href="/lessons/">Pickleball Lessons in Daytona Beach &amp; Ormond Beach, FL</a>. pickleballchiro.co, 2026.</li>
         </ol>
-
         <p class="byline" style="margin-top:30px;">Dr. Lane Odom, DC is a Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), a PCI Level 1 certified pickleball coach, and a 4.7 DUPR player who plays at a 5.0 level, with 20+ tournament medals at 4.5+ since 2023 and 13+ years of racket sports experience. He coaches intermediate (3.5) players who want to reach advanced (4.0+) play, in person across Volusia County, FL and virtually through Crestline. <a href="/about/">More about Lane</a>.</p>
-      </article>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="who"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+      <p>Pickleball coaching with Dr. Lane Odom, DC. Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, Florida. Virtual coaching anywhere.</p>
+      <p><a class="link" href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a><br><a class="link" href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">Email me</a></p>
     </div>
-  </section>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer class="site-footer fade-up">
-    <div class="container">
-      <p class="contact-line">
-        <a href="/about/" data-track="article_footer_about">About</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/contact/" data-track="article_footer_contact">Contact</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/privacy/" data-track="article_footer_privacy">Privacy Policy</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/terms/" data-track="article_footer_terms">Terms of Service</a>
-      </p>
-      <p>&copy; 2026 Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="article_footer_ig">@dr.lane_o on Instagram</a>
-      <span aria-hidden="true">&middot;</span>
-      <a href="https://www.yelp.com/biz/pickleball-chiro-daytona-beach" target="_blank" rel="noopener noreferrer" data-track="article_footer_yelp">Find us on Yelp</a>
-    </div>
-  </footer>
-
-  <script src="/main.js"></script>
+    <div><h2>Coaching</h2><ul><li><a href="/virtual-coaching/" data-track="footer_virtual">Virtual coaching</a></li><li><a href="/lessons/" data-track="footer_lessons">In-person lessons</a></li><li><a href="/free-analysis/" data-track="footer_analysis">Free gameplay analysis</a></li><li><a href="/pickleball-coaches-daytona-beach/" data-track="footer_daytona">Coaching in Daytona Beach</a></li><li><a href="/rehab-plan/" data-track="footer_rehab">Rehab plan</a></li></ul></div>
+    <div><h2>Learn free</h2><ul><li><a href="/#guide" data-track="footer_guide">Free guide</a></li><li><a href="/quiz/" data-track="footer_quiz">Quiz</a></li><li><a href="/why-youre-stuck-at-3-5/" data-track="footer_stuck">Why you’re stuck at 3.5</a></li><li><a href="/third-shot-drive-or-drop/" data-track="footer_third">Third shot: drive or drop</a></li><li><a href="/pickleball-knee-pain/" data-track="footer_knee">Knee pain</a></li></ul></div>
+    <div class="more"><h2>More</h2><ul><li><a href="/about/" data-track="footer_about">About Lane</a></li><li><a href="/contact/" data-track="footer_contact">Contact</a></li><li><a href="https://instagram.com/dr.lane_o" data-track="footer_contact_ig" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@pickleballchiro" data-track="footer_youtube" target="_blank" rel="noopener">YouTube</a></li><li><a href="/gear/" data-track="footer_gear">Gear I use</a></li><li><a href="https://g.page/r/CenOIwS3ow1nEBM/review" data-track="footer_review" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</div></footer>
+<!--/email_off-->
+<script src="/site.js?v=497dc0fc"></script>
 </body>
 </html>

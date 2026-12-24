@@ -1,1027 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <!-- Enforced CSP (frame-ancestors lives in the X-Frame-Options header set at Cloudflare; meta CSP cannot carry it). Keep in sync with the Cloudflare report-only header. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; base-uri 'self'; object-src 'none'" />
-  <meta name="description" content="Dr. Lane Odom, pickleball coach and chiropractor in Daytona Beach, FL. Find what's keeping you stuck at 3.5 and fix it. 4.7 DUPR, PCI certified." />
-  <title>Pickleball Coach in Daytona Beach, FL | Dr. Lane Odom, DC</title>
-  <link rel="canonical" href="https://pickleballchiro.co/" />
-  <meta name="msvalidate.01" content="C929684E91A8D0252F0DA344F614C684" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <!-- Favicon: orange pickleball -->
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-  <!-- Social link previews (IG DMs, texts, etc.) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pickleballchiro.co/" />
-  <meta property="og:title" content="The Pickleball Chiro: Find What's Keeping You Stuck at 3.5" />
-  <meta property="og:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Pickleball performance coaching in Volusia County, FL." />
-  <meta property="og:image" content="https://pickleballchiro.co/images/profile.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Pickleball Chiro: Find What's Keeping You Stuck at 3.5" />
-  <meta name="twitter:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Pickleball performance coaching in Volusia County, FL." />
-  <meta name="twitter:image" content="https://pickleballchiro.co/images/profile.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="styles.css" />
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
-  <script src="/analytics.js"></script>
-
-  <!-- Structured data for Google search / Business Profile -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@id": "https://pickleballchiro.co/#lane-odom",
-  "@type": "Person",
-  "name": "Dr. Lane Odom",
-  "alternateName": "The Pickleball Chiro",
-  "honorificSuffix": "DC",
-  "url": "https://pickleballchiro.co/",
-  "image": "https://pickleballchiro.co/images/profile.jpg",
-  "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic",
-  "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.",
-  "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.",
-  "worksFor": {
-    "@id": "https://pickleballchiro.co/#business"
-  },
-  "sameAs": [
-    "https://www.wikidata.org/wiki/Q141693778",
-    "https://www.instagram.com/dr.lane_o/",
-    "https://www.youtube.com/@pickleballchiro",
-    "https://www.gocrestline.app/coaches/lane-odom",
-    "https://pickleballchiro.gumroad.com",
-    "https://www.linkedin.com/in/drlaneodom/",
-    "https://www.facebook.com/profile.php?id=61578074523794",
-    "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-    "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-    "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Daytona Beach",
-    "addressRegion": "FL",
-    "postalCode": "32117",
-    "addressCountry": "US"
-  },
-  "knowsAbout": [
-    "Pickleball coaching",
-    "Chiropractic",
-    "Sports performance",
-    "Injury rehabilitation"
-  ],
-  "hasCredential": [
-    {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "license",
-      "name": "Doctor of Chiropractic, licensed in Florida",
-      "educationalLevel": "Professional degree",
-      "recognizedBy": {
-        "@type": "CollegeOrUniversity",
-        "name": "Palmer College of Chiropractic"
-      },
-      "dateCreated": "2025-03"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "certification",
-      "name": "PCI Certified Coach",
-      "recognizedBy": {
-        "@type": "Organization",
-        "name": "Pickleball Coaching International"
-      },
-      "dateCreated": "2026"
-    }
-  ]
-}
-</script>
-
-  <!-- Structured data: page-level freshness + speakable FAQ answers for voice/AI citation -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Dr. Lane Odom · The Pickleball Chiro",
-    "url": "https://pickleballchiro.co/",
-    "isPartOf": { "@id": "https://pickleballchiro.co/#website" },
-    "about": { "@id": "https://pickleballchiro.co/#business" },
-    "dateModified": "2026-10-23",
-    "speakable": {
-      "@type": "SpeakableSpecification",
-      "cssSelector": [".faq-answer"]
-    }
-  }
-  </script>
-
-  <!-- Structured data: the business itself — local (in-person lessons + chiro rehab plan
-       across East Volusia County) and virtual (Crestline coaching, available anywhere) -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "LocalBusiness",
-    "ProfessionalService"
-  ],
-  "@id": "https://pickleballchiro.co/#business",
-  "name": "Pickleball Chiro",
-  "legalName": "Pickleball Chiro LLC",
-  "foundingDate": "2026",
-  "url": "https://pickleballchiro.co/",
-  "image": "https://pickleballchiro.co/images/profile.jpg",
-  "logo": "https://pickleballchiro.co/images/profile.jpg",
-  "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.",
-  "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.",
-  "priceRange": "$40-$1,995",
-  "telephone": "+14079956966",
-  "email": "drlanepickleballchiro@gmail.com",
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "contactType": "customer service",
-      "telephone": "+14079956966",
-      "email": "drlanepickleballchiro@gmail.com",
-      "url": "https://pickleballchiro.co/contact/",
-      "areaServed": "US",
-      "availableLanguage": "English"
-    }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Daytona Beach",
-    "addressRegion": "FL",
-    "postalCode": "32117",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "29.21",
-    "longitude": "-81.06"
-  },
-  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc",
-  "founder": {
-    "@id": "https://pickleballchiro.co/#lane-odom"
-  },
-  "employee": {
-    "@id": "https://pickleballchiro.co/#lane-odom"
-  },
-  "areaServed": [
-    {
-      "@type": "AdministrativeArea",
-      "name": "Volusia County, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Daytona Beach, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Ormond Beach, FL"
-    },
-    {
-      "@type": "City",
-      "name": "New Smyrna Beach, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Port Orange, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Edgewater, FL"
-    }
-  ],
-  "sameAs": [
-    "https://www.wikidata.org/wiki/Q141693780",
-    "https://www.instagram.com/dr.lane_o/",
-    "https://www.youtube.com/@pickleballchiro",
-    "https://www.gocrestline.app/coaches/lane-odom",
-    "https://pickleballchiro.gumroad.com",
-    "https://www.linkedin.com/in/drlaneodom/",
-    "https://www.facebook.com/profile.php?id=61578074523794",
-    "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom",
-    "https://www.yelp.com/biz/pickleball-chiro-daytona-beach",
-    "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"
-  ],
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Michael Caviness"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Laura Cadigan"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "The results have been incredible. My knee and shoulder feel stronger and more stable, I'm moving better on the court, and I have more confidence in my game than I've had in a long time. Working with him has been one of the best investments I've made in my health, mobility, and athletic performance."
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Amanda Maxim"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I can't recommend working with Lane enough! In just two weeks, he's helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine. His video analysis has been a game changer too. Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own. If you're looking to level up, Lane is the coach to call!"
-    },
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Katy Savage"
-      },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-      },
-      "reviewBody": "I've had the pleasure of coaching alongside Lane Odom and also being coached by him as my mixed doubles partner, and the improvement in my game has been huge. Lane has a keen eye for body mechanics \u2014 he sees things in your movement that other coaches miss, and he's incredibly generous with his advice. He's helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective. My movement on the court has genuinely improved because of him. If you're looking for a coach who combines technical skill with real insight into how the body works, I can't recommend Lane enough."
-    }
-  ],
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "url": "https://pickleballchiro.co/lessons/",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "In-Person Pickleball Lessons",
-        "provider": {
-          "@id": "https://pickleballchiro.co/#business"
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Daytona Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Ormond Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "New Smyrna Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Port Orange, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Edgewater, FL"
-          }
-        ],
-        "url": "https://pickleballchiro.co/lessons/"
-      }
-    },
-    {
-      "@type": "Offer",
-      "url": "https://pickleballchiro.co/rehab-plan/",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Chiropractic Rehab Plan",
-        "provider": {
-          "@id": "https://pickleballchiro.co/#business"
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Daytona Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Ormond Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "New Smyrna Beach, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Port Orange, FL"
-          },
-          {
-            "@type": "City",
-            "name": "Edgewater, FL"
-          }
-        ],
-        "url": "https://pickleballchiro.co/rehab-plan/"
-      }
-    },
-    {
-      "@type": "Offer",
-      "url": "https://pickleballchiro.co/virtual-coaching/",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Virtual Pickleball Coaching (Crestline)",
-        "provider": {
-          "@id": "https://pickleballchiro.co/#business"
-        },
-        "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.",
-        "url": "https://pickleballchiro.co/virtual-coaching/",
-        "areaServed": "Worldwide"
-      }
-    }
-  ],
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "19:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "08:00",
-      "closes": "18:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Sunday",
-      "opens": "12:00",
-      "closes": "18:00"
-    }
-  ]
-}
-</script>
-
-  <!-- Structured data: the $97 course + two free guides as Products -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Product",
-      "@id": "https://pickleballchiro.co/#knee-fix-course",
-      "name": "The Pickleball Knee Fix",
-      "description": "A complete pickleball-specific knee rehab course from Dr. Lane Odom, DC: three stages, movement by movement, built for players who want to actually fix knee pain instead of managing it. Digital course, delivered via Gumroad.",
-      "image": "https://pickleballchiro.co/images/profile.jpg",
-      "category": "Online course",
-      "brand": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "97",
-        "priceCurrency": "USD",
-        "url": "https://pickleballchiro.gumroad.com/l/thepickleballkneefix",
-        "availability": "https://schema.org/InStock",
-        "seller": {
-          "@id": "https://pickleballchiro.co/#business"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://pickleballchiro.co/#stuck-at-35-guide",
-      "name": "Why You're Stuck at 3.5 (Free Guide)",
-      "description": "Free PDF guide from Dr. Lane Odom: the patterns capping most 3.0-4.0 pickleball players' ratings, and how to break them.",
-      "image": "https://pickleballchiro.co/images/guide-35.jpg",
-      "category": "Free guide",
-      "brand": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://pickleballchiro.gumroad.com/l/whyyourestuckat35",
-        "availability": "https://schema.org/InStock",
-        "seller": {
-          "@id": "https://pickleballchiro.co/#business"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://pickleballchiro.co/#knee-pain-guide",
-      "name": "The Knee Pain Guide (Free)",
-      "description": "Free PDF guide from Dr. Lane Odom, DC: why your knee hurts on the pickleball court, and what to do about it.",
-      "image": "https://pickleballchiro.co/images/guide-knee.jpg",
-      "category": "Free guide",
-      "brand": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://pickleballchiro.gumroad.com/l/kneepainguide",
-        "availability": "https://schema.org/InStock",
-        "seller": {
-          "@id": "https://pickleballchiro.co/#business"
-        }
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://pickleballchiro.co/#website",
-      "name": "The Pickleball Chiro",
-      "alternateName": "Pickleball Chiro",
-      "url": "https://pickleballchiro.co/",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://pickleballchiro.co/#business"
-      },
-      "author": {
-        "@id": "https://pickleballchiro.co/#lane-odom"
-      }
-    }
-  ]
-}
-</script>
-
-  <!-- Structured data: game film breakdowns on YouTube (@pickleballchiro) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Pickleball Chiro: Game Film Breakdowns on YouTube",
-    "description": "Match analysis videos by Dr. Lane Odom on the Pickleball Chiro YouTube channel. The videos are embedded on /virtual-coaching/.",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "3.0 Rec Game Match Analysis",
-        "url": "https://www.youtube.com/watch?v=xMtTSqcm0SU"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "4.5 Men's Doubles Match Analysis",
-        "url": "https://www.youtube.com/watch?v=9weUOg7VKoE"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "4.5 Rec Play Game Analysis",
-        "url": "https://www.youtube.com/watch?v=9_0esVmdwbs"
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "name": "2024 Pictona Open Men's 4.5 Doubles QF Match",
-        "url": "https://www.youtube.com/watch?v=woC93Q8gtxc"
-      }
-    ]
-  }
-  </script>
-
-  <!-- Structured data: homepage FAQ, for AI Overview / ChatGPT / Perplexity citation -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What makes a chiropractor-coach different from a regular pickleball coach?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Most coaches only see your technique. I look at the whole chain that produces the shot, your legs, hips, core, and arm, and how well they're working together. Most breakdowns come from that chain firing out of order. A physical limitation shows up sometimes too, and I'll catch that along the way. Either way you get the real cause instead of a guess." }
-      },
-      {
-        "@type": "Question",
-        "name": "How does virtual pickleball coaching work?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Through Crestline, you send me footage of your games or drills: 2 video reviews a month on Pro, 4 on Premium. I review it and send back voice-and-video feedback with live commentary (the free trial is a written diagnosis), plus a custom drill plan built around exactly what I see. No travel, no scheduling around a court." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to live near Florida to work with you?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. My in-person lessons are limited to Volusia County, FL (my chiropractic rehab plan has a fully online option), but virtual coaching through Crestline works with players anywhere in the world. All I need is footage of your games or drills. The coaching works the same no matter where you play." }
-      },
-      {
-        "@type": "Question",
-        "name": "What's included in a Crestline coaching program?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Crestline starts with a free gameplay diagnosis. Monthly plans are $99 for 2 video reviews or $199 for 4, both with voice-and-video feedback and a custom drill plan; the $199 plan adds strength, rehab, and nutrition support." }
-      },
-      {
-        "@type": "Question",
-        "name": "What level of player do you work with?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mostly serious recreational players in the 3.0 to 4.0 range who are ready to break through a plateau, plus higher-level players wanting a second set of eyes on their game. Put simply: 3.5 is the intermediate rating and 4.0+ is advanced, and I coach the intermediate player who wants to get there. Not sure where you fall or if it's a fit? Just reach out and ask." }
-      },
-      {
-        "@type": "Question",
-        "name": "How much do lessons cost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Team lessons for league teams and regular groups of 4 to 8 players are $50 per player: an hour on court with your games filmed and coached, then a video breakdown of each pair's film afterward, shared with your notes in a private YouTube playlist and a Google Doc you keep. Private lessons ($85 an hour) and small-group lessons ($50 per person for 2 players, $40 per person for 3) are also available. Virtual coaching through Crestline starts with a free gameplay diagnosis, with monthly plans after that." }
-      },
-      {
-        "@type": "Question",
-        "name": "What's your cancellation policy?",
-        "acceptedAnswer": { "@type": "Answer", "text": "For in-person lessons, I ask for at least 12 hours' notice to cancel or reschedule. Last-minute no-shows affect other players' time too. Crestline virtual coaching is a monthly subscription you can pause or cancel anytime before your next billing date." }
-      }
-    ]
-  }
-  </script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://assets.mailerlite.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://pickleballchiro.gumroad.com; base-uri 'self'; object-src 'none'">
+<title>Pickleball Coach in Daytona Beach, FL | Dr. Lane Odom, DC</title>
+<meta name="theme-color" content="#121316">
+<meta name="description" content="Dr. Lane Odom, pickleball coach and chiropractor in Daytona Beach, FL. Find what&#x27;s keeping you stuck at 3.5 and fix it. 4.7 DUPR, PCI certified.">
+<link rel="canonical" href="https://pickleballchiro.co/" />
+<meta property="og:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Pickleball performance coaching in Volusia County, FL.">
+<meta property="og:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:site_name" content="Pickleball Chiro">
+<meta property="og:title" content="The Pickleball Chiro: Find What&#x27;s Keeping You Stuck at 3.5">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pickleballchiro.co/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Dr. Lane Odom · 4.7 DUPR · Doctor of Chiropractic · Pickleball performance coaching in Volusia County, FL.">
+<meta name="twitter:image" content="https://pickleballchiro.co/img/share-1200.jpg">
+<meta name="twitter:title" content="The Pickleball Chiro: Find What&#x27;s Keeping You Stuck at 3.5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://pickleballchiro.co/#lane-odom", "@type": "Person", "name": "Dr. Lane Odom", "alternateName": "The Pickleball Chiro", "honorificSuffix": "DC", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "jobTitle": "Pickleball Performance Coach, Doctor of Chiropractic", "description": "Dr. Lane Odom, DC, is the founder of Pickleball Chiro, a pickleball performance coaching and chiropractic rehab practice based in Daytona Beach, FL. Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025), PCI Level 1 certified pickleball coach, 4.7 DUPR who plays at a 5.0 level, 20+ tournament medals at 4.5+ since 2023, 13+ years of racket sports experience. He coaches intermediate (3.5) pickleball players who want to reach advanced (4.0+) play.", "disambiguatingDescription": "Dr. Lane Odom, DC, the chiropractor and PCI-certified pickleball coach based in Daytona Beach, Florida (Volusia County), founder of Pickleball Chiro LLC and the site pickleballchiro.co. Not the same person as other chiropractors who coach pickleball online, and not the basketball coach of the same name.", "worksFor": {"@id": "https://pickleballchiro.co/#business"}, "sameAs": ["https://www.wikidata.org/wiki/Q141693778", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "knowsAbout": ["Pickleball coaching", "Chiropractic", "Sports performance", "Injury rehabilitation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Doctor of Chiropractic, licensed in Florida", "educationalLevel": "Professional degree", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Palmer College of Chiropractic"}, "dateCreated": "2025-03"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "PCI Certified Coach", "recognizedBy": {"@type": "Organization", "name": "Pickleball Coaching International"}, "dateCreated": "2026"}]}, {"@type": "WebPage", "name": "Dr. Lane Odom · The Pickleball Chiro", "url": "https://pickleballchiro.co/", "isPartOf": {"@id": "https://pickleballchiro.co/#website"}, "about": {"@id": "https://pickleballchiro.co/#business"}, "dateModified": "2026-10-23"}, {"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://pickleballchiro.co/#business", "name": "Pickleball Chiro", "legalName": "Pickleball Chiro LLC", "foundingDate": "2026", "url": "https://pickleballchiro.co/", "image": "https://pickleballchiro.co/images/profile.jpg", "logo": "https://pickleballchiro.co/images/profile.jpg", "description": "Pickleball performance coaching and chiropractic rehab plans from Dr. Lane Odom, based in Daytona Beach, FL and serving Volusia County: Ormond Beach, New Smyrna Beach, Port Orange, and Edgewater. Coaching for intermediate (3.5) pickleball players who want to reach advanced (4.0+) play. Virtual pickleball coaching available anywhere via Crestline.", "disambiguatingDescription": "Pickleball Chiro LLC, the Daytona Beach, Florida practice of Dr. Lane Odom, DC (website pickleballchiro.co, Instagram @dr.lane_o). Not affiliated with other businesses or personalities using a similar 'pickleball chiropractor' name.", "priceRange": "$40-$1,995", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+14079956966", "email": "drlanepickleballchiro@gmail.com", "url": "https://pickleballchiro.co/contact/", "areaServed": "US", "availableLanguage": "English"}], "address": {"@type": "PostalAddress", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "29.21", "longitude": "-81.06"}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc", "founder": {"@id": "https://pickleballchiro.co/#lane-odom"}, "employee": {"@id": "https://pickleballchiro.co/#lane-odom"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Volusia County, FL"}, {"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "sameAs": ["https://www.wikidata.org/wiki/Q141693780", "https://www.instagram.com/dr.lane_o/", "https://www.youtube.com/@pickleballchiro", "https://www.gocrestline.app/coaches/lane-odom", "https://pickleballchiro.gumroad.com", "https://www.linkedin.com/in/drlaneodom/", "https://www.facebook.com/profile.php?id=61578074523794", "https://app.getopencourt.com/club/chipshotdaytona/coaches/lane-odom", "https://www.yelp.com/biz/pickleball-chiro-daytona-beach", "https://www.google.com/maps/place/?q=place_id:ChIJBWVTQvzqRCIR6c4jBLejDWc"], "makesOffer": [{"@type": "Offer", "url": "https://pickleballchiro.co/lessons/", "itemOffered": {"@type": "Service", "name": "In-Person Pickleball Lessons", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/lessons/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/rehab-plan/", "itemOffered": {"@type": "Service", "name": "Chiropractic Rehab Plan", "provider": {"@id": "https://pickleballchiro.co/#business"}, "areaServed": [{"@type": "City", "name": "Daytona Beach, FL"}, {"@type": "City", "name": "Ormond Beach, FL"}, {"@type": "City", "name": "New Smyrna Beach, FL"}, {"@type": "City", "name": "Port Orange, FL"}, {"@type": "City", "name": "Edgewater, FL"}], "url": "https://pickleballchiro.co/rehab-plan/"}}, {"@type": "Offer", "url": "https://pickleballchiro.co/virtual-coaching/", "itemOffered": {"@type": "Service", "name": "Virtual Pickleball Coaching (Crestline)", "provider": {"@id": "https://pickleballchiro.co/#business"}, "description": "Online pickleball coaching for players anywhere: game film review, custom drill programming, and weekly accountability from a 4.7 DUPR performance coach and Doctor of Chiropractic.", "url": "https://pickleballchiro.co/virtual-coaching/", "areaServed": "Worldwide"}}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00"}]}, {"@type": "Product", "@id": "https://pickleballchiro.co/#stuck-at-35-guide", "name": "Why You're Stuck at 3.5 (Free Guide)", "description": "Free PDF guide from Dr. Lane Odom: the patterns capping most 3.0-4.0 pickleball players' ratings, and how to break them.", "image": "https://pickleballchiro.co/images/guide-35.jpg", "category": "Free guide", "brand": {"@id": "https://pickleballchiro.co/#business"}, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://pickleballchiro.gumroad.com/l/whyyourestuckat35", "availability": "https://schema.org/InStock", "seller": {"@id": "https://pickleballchiro.co/#business"}}}, {"@type": "WebSite", "@id": "https://pickleballchiro.co/#website", "name": "The Pickleball Chiro", "alternateName": "Pickleball Chiro", "url": "https://pickleballchiro.co/", "inLanguage": "en-US", "publisher": {"@id": "https://pickleballchiro.co/#business"}, "author": {"@id": "https://pickleballchiro.co/#lane-odom"}}, {"@type": "VideoObject", "name": "3.0 Rec Game Match Analysis", "description": "A full 3.0 rec game broken down point by point by Dr. Lane Odom: where the points are lost, why, and what to do instead.", "thumbnailUrl": "https://i.ytimg.com/vi/xMtTSqcm0SU/hqdefault.jpg", "uploadDate": "2026-08-27", "duration": "PT25M11S", "contentUrl": "https://www.youtube.com/watch?v=xMtTSqcm0SU", "embedUrl": "https://www.youtube-nocookie.com/embed/xMtTSqcm0SU", "creator": {"@id": "https://pickleballchiro.co/#lane-odom"}, "publisher": {"@id": "https://pickleballchiro.co/#business"}}]}</script>
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Oswald.woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesizes="(min-width:1080px) 60vw, 100vw" imagesrcset="/img/hero-home-900.webp 900w, /img/hero-home-1600.webp 1600w">
+<link rel="stylesheet" href="/matchday.css?v=84a7e385">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV3RTC7XXK"></script>
+<script src="/analytics.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <!--email_off-->
-
-  <!-- ============================================================
-       HERO — quiz-first (always visible on load, no fade-up)
-       ============================================================ -->
-  <section class="hero">
-    <div class="container">
-      <img src="images/profile-192.jpg" srcset="images/profile-192.jpg 192w, profile.jpg 600w" sizes="96px" width="96" height="96" alt="Dr. Lane Odom, DC, pickleball performance coach and chiropractor in Daytona Beach, FL" class="hero-photo" fetchpriority="high" />
-      <p class="hero-name">Dr. Lane Odom &middot; The Pickleball Chiro</p>
-      <h1 class="hero-headline">What&rsquo;s Keeping You<br> <span class="highlight">Stuck at 3.5</span></h1>
-      <p class="hero-sub">Most 3.0&ndash;4.0 players have one leak: the shot or movement pattern that loses them the most points. I find yours and fix it.</p>
-      <div class="hero-cta-wrap">
-        <a href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="hero_guide">Get the Free &ldquo;Stuck at 3.5&rdquo; Guide <span class="arrow">&rarr;</span></a>
-        <p class="hero-links"><a href="/quiz/" class="hero-secondary-link" data-track="hero_quiz">Take the free 3-minute quiz</a> <span class="hero-links-dot" aria-hidden="true">&middot;</span> <a href="/lessons/" class="hero-secondary-link" data-track="hero_team_lessons">Team lessons&nbsp;&rarr;</a></p>
-      </div>
+<header class="top"><div class="wrap"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+  <nav aria-label="Main"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn line compact" href="/free-analysis/" data-track="nav_analysis">Free gameplay analysis</a></nav>
+  <details class="menu"><summary><span class="open">Menu</span><span class="close">Close</span></summary>
+    <nav class="sheet" aria-label="Menu"><a href="/virtual-coaching/">Virtual coaching</a><a href="/lessons/">In-person lessons</a><a href="/about/">About Lane</a><a href="/#guide">Free guide</a><a class="btn" href="/free-analysis/" data-track="menu_analysis">Free gameplay analysis</a></nav>
+  </details>
+</div></header>
+<main id="main">
+<section class="hero" style="--shot:39/31;--at:50% 0%;--at-wide:50% 0%;--measure:720px;--wide:60%">
+  <div class="shot"><img src="/img/hero-home-900.webp" srcset="/img/hero-home-900.webp 900w, /img/hero-home-1600.webp 1600w" sizes="(min-width:900px) 66vw, 100vw" width="1600" height="1579" alt="Lane Odom low at the net, watching the ball come in" fetchpriority="high"></div>
+  <div class="wrap copy">
+    <h1>Stop <em>guessing</em><br>what to<br>practice</h1>
+    <p class="lead">I coach 3.0 and 3.5 players who want to get to 4.0. I’ll watch you play, find what’s costing you points, and tell you what to work on first.</p>
+    <div class="actions">
+      <a class="btn" href="/free-analysis/" data-track="hero_analysis">Get a free gameplay analysis</a>
+      <a class="btn line" href="#coaching" data-track="hero_coaching">See coaching options</a>
     </div>
-  </section>
-
-
-  <!-- ============================================================
-       AUTHORITY STAT STRIP
-       ============================================================ -->
-  <section class="stat-strip band fade-up">
-    <div class="container">
-      <div class="stat-grid stagger">
-        <div class="stat-col">
-          <p class="stat-number"><span class="highlight">4.7</span></p>
-          <p class="stat-label">DUPR, Still Competing</p>
-        </div>
-        <div class="stat-col">
-          <p class="stat-number"><span class="highlight">13+</span></p>
-          <p class="stat-label">Years of Racket Sports</p>
-        </div>
-        <div class="stat-col">
-          <p class="stat-number"><span class="highlight">DC</span></p>
-          <p class="stat-label">Doctor of Chiropractic</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       PERFORMANCE SYSTEM
-       ============================================================ -->
-  <section class="performance-system fade-up">
-    <div class="container">
-      <span class="eyebrow">The Performance System</span>
-      <h2 class="section-title">How I Help Players Break Through</h2>
-      <p class="section-subtext">Coaching built around your real games, whether you bring your team or come on your own. Three stages that actually move your rating.</p>
-      <div class="stage-grid stagger">
-        <div class="stage-card card">
-          <p class="stage-label">Stage 1</p>
-          <h3 class="stage-title">Identify the Leak</h3>
-          <p class="stage-body">Find the specific shot, pattern, or movement flaw keeping you stuck. Not a general assessment. The exact thing your game needs most right now.</p>
-        </div>
-        <div class="stage-card card">
-          <p class="stage-label">Stage 2</p>
-          <h3 class="stage-title">Build the Fix</h3>
-          <p class="stage-body">Fix it on court with targeted drilling. Reset mechanics, third shot consistency, kitchen game, footwork, whatever your game needs most.</p>
-        </div>
-        <div class="stage-card card">
-          <p class="stage-label">Stage 3</p>
-          <h3 class="stage-title">Make It Stick</h3>
-          <p class="stage-body">Take it into real play. Build the habits that hold under pressure, show up in your DUPR, and last more than one good practice session.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       WORK WITH ME — 4 offers, always visible
-       ============================================================ -->
-  <section class="work-section band fade-up" id="work">
-    <div class="container">
-      <span class="eyebrow">Work With Me</span>
-      <h2 class="section-title">Ways to Train Together</h2>
-      <p class="location-note">&#x1F4CD; Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, FL &middot; Virtual coaching available anywhere</p>
-      <div class="offer-grid stagger">
-
-        <div class="offer-card card priority">
-          <div class="offer-header">
-            <span class="offer-icon">&#x1F3D3;</span>
-            <h3>Team Lessons</h3>
-            <span class="offer-badge">Most Popular</span>
-          </div>
-          <p class="offer-desc">Your league team&rsquo;s real games, filmed and fixed. I coach the weak spots on court, then go home and break down each pair&rsquo;s film on video. You keep the videos and notes. $50 per player for teams of 4 to 8, with a 4.7 DUPR player and Doctor of Chiropractic.</p>
-          <a href="/lessons/" class="btn btn-primary" data-track="offer_lesson_info">See What&rsquo;s Included <span class="arrow">&rarr;</span></a>
-          <a href="https://forms.gle/6MXZ4vofGd27bbDP6" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-track="offer_lesson">Book a Team Lesson <span class="arrow">&rarr;</span></a>
-        </div>
-
-        <div class="offer-card card">
-          <div class="offer-header">
-            <span class="offer-icon">&#x1F4C8;</span>
-            <h3>Virtual Coaching: Book on Crestline</h3>
-            <span class="offer-badge">Anywhere</span>
-          </div>
-          <p class="offer-desc">Game film review, custom drill programming, and weekly accountability, built to move your rating no matter where you live.</p>
-          <a href="https://www.gocrestline.app/coaches/lane-odom" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="offer_crestline">See the Program <span class="arrow">&rarr;</span></a>
-          <a href="/virtual-coaching/" class="btn btn-secondary" data-track="offer_virtualcoaching_info">Pricing &amp; FAQ <span class="arrow">&rarr;</span></a>
-        </div>
-
-        <div class="offer-card card">
-          <div class="offer-header">
-            <span class="offer-icon">&#x1F697;</span>
-            <h3>Chiropractic Rehab Plan</h3>
-          </div>
-          <p class="offer-desc">For pickleball players dealing with an injury: one evaluation, a rehab plan built around where you want to get back to, and weekly check-ins with me online.</p>
-          <p class="offer-detail">Local in Volusia County or fully remote</p>
-          <a href="/rehab-plan/" class="btn btn-secondary" data-track="offer_mobile_chiro">See How It Works <span class="arrow">&rarr;</span></a>
-        </div>
-
-      </div>
-
-      <a class="yt-banner card" href="https://www.youtube.com/@pickleballchiro" target="_blank" rel="noopener noreferrer" data-track="yt_banner">
-        <span class="yt-glyph" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="2" y="5" width="20" height="14" rx="4" stroke="#fff" stroke-width="1.8"/>
-            <path d="M10 8.5L15.5 12L10 15.5V8.5Z" fill="#fff"/>
-          </svg>
-        </span>
-        <span class="yt-info">
-          <span class="yt-handle">@pickleballchiro</span>
-          <span class="yt-line">Full game film breakdowns on YouTube</span>
-        </span>
-        <span class="yt-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       FREE GUIDES — email capture via Gumroad
-       ============================================================ -->
-  <section class="guides-section fade-up" id="guides">
-    <div class="container">
-      <span class="eyebrow">Free Downloads</span>
-      <h2 class="section-title">Start Fixing Your Game Today</h2>
-      <p class="section-subtext">Two free guides. Real fixes, not fluff.</p>
-      <div class="guide-grid stagger">
-
-        <a class="guide-card card" href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" target="_blank" rel="noopener noreferrer" data-track="guide_35">
-          <img class="guide-thumb" src="images/guide-35-148.jpg" srcset="images/guide-35-148.jpg 148w, images/guide-35.jpg 800w" sizes="74px" width="74" height="74" alt="Why You're Stuck at 3.5 guide cover" loading="lazy" />
-          <span class="guide-info">
-            <span class="guide-tag">Free Guide</span>
-            <span class="guide-title">Why You&rsquo;re Stuck at 3.5</span>
-            <span class="guide-sub">The patterns capping your rating, and how to break them</span>
-          </span>
-          <span class="guide-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-
-        <a class="guide-card card" href="https://pickleballchiro.gumroad.com/l/kneepainguide" target="_blank" rel="noopener noreferrer" data-track="guide_knee">
-          <img class="guide-thumb" src="images/guide-knee-148.jpg" srcset="images/guide-knee-148.jpg 148w, images/guide-knee.jpg 900w" sizes="74px" width="74" height="74" alt="Free Knee Pain Guide cover" loading="lazy" />
-          <span class="guide-info">
-            <span class="guide-tag">Free Guide</span>
-            <span class="guide-title">The Knee Pain Guide</span>
-            <span class="guide-sub">Why your knee hurts on the court, and what to do about it</span>
-          </span>
-          <span class="guide-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-
-      </div>
-      <p class="cta-note">Want the full breakdown on knee pain first? Read <a href="/pickleball-knee-pain/" data-track="guides_knee_article">Pickleball Knee Pain: The 3-Stage Fix</a>.</p>
-      <p class="fine-print">Educational content, not medical advice. See the full disclaimer in our <a href="/terms/">Terms</a>.</p>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       QUIZ FEATURE CARD — secondary path to /quiz
-       ============================================================ -->
-  <section class="quiz-feature fade-up">
-    <div class="container">
-      <div class="quiz-card card">
-        <p class="quiz-card-kicker">Free Self-Diagnosis</p>
-        <h2 class="quiz-card-title">Why You&rsquo;re Stuck at 3.5</h2>
-        <p class="quiz-card-desc">17 quick questions. Instant breakdown of the #1 leak in your game: first four shots, shot selection, transition zone, kitchen game, or the physical side.</p>
-        <a href="/quiz/" class="btn btn-primary" data-track="quiz_card">Start the Quiz <span class="arrow">&rarr;</span></a>
-        <p class="cta-note">Want the full breakdown first? Read <a href="/why-youre-stuck-at-3-5/" data-track="quiz_card_article">Why You&rsquo;re Stuck at 3.5: The Five Leaks</a> or <a href="/third-shot-drive-or-drop/" data-track="quiz_card_article_third_shot">Third Shot Drive or Drop? The Three-Read Checklist</a>. Looking for a coach nearby? See <a href="/pickleball-coaches-daytona-beach/" data-track="quiz_card_coaches_guide">how I&rsquo;m different from the average pickleball coach in Daytona Beach</a>.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       GOOGLE REVIEWS
-       ============================================================ -->
-  <section class="reviews-section band fade-up">
-    <div class="container">
-      <span class="eyebrow">What Players Say</span>
-      <h2 class="section-title">Real Results, Real Reviews</h2>
-      <!-- #reviews-widget wrapper: to switch to a live Google-reviews widget later,
-           replace the inner markup with the widget embed and keep this div. -->
-      <div id="reviews-widget">
-        <div class="review-grid stagger">
-
-          <div class="review-card card">
-            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            <p class="review-text">&ldquo;If you are serious about your pickleball game get a serious coach. Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve. I highly recommend you try a few sessions.&rdquo;</p>
-            <div class="review-meta">
-              <span class="review-avatar" aria-hidden="true">M</span>
-              <div>
-                <p class="review-name">Michael Caviness</p>
-                <p class="review-source">Google review</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-card card">
-            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            <p class="review-text">&ldquo;The results have been incredible. My knee and shoulder feel stronger and more stable, I&rsquo;m moving better on the court, and I have more confidence in my game than I&rsquo;ve had in a long time&hellip; Working with him has been one of the best investments I&rsquo;ve made in my health, mobility, and athletic performance.&rdquo;</p>
-            <div class="review-meta">
-              <span class="review-avatar" aria-hidden="true">L</span>
-              <div>
-                <p class="review-name">Laura Cadigan</p>
-                <p class="review-source">Google review</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-card card">
-            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            <p class="review-text">&ldquo;I can&rsquo;t recommend working with Lane enough! In just two weeks, he&rsquo;s helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court. Every session feels focused and purposeful&hellip; His video analysis has been a game changer too.&rdquo;</p>
-            <div class="review-meta">
-              <span class="review-avatar" aria-hidden="true">A</span>
-              <div>
-                <p class="review-name">Amanda Maxim</p>
-                <p class="review-source">Google review</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-card card">
-            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            <p class="review-text">&ldquo;Lane has a keen eye for body mechanics &mdash; he sees things in your movement that other coaches miss, and he&rsquo;s incredibly generous with his advice. He&rsquo;s helped me gain more power in my torso and on my serve, refined my backhand dink, and worked through a calf issue with me from a chiropractic and strengthening perspective.&rdquo;</p>
-            <div class="review-meta">
-              <span class="review-avatar" aria-hidden="true">K</span>
-              <div>
-                <p class="review-name">Katy Savage</p>
-                <p class="review-source">Google review</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- To add more reviews: copy a .review-card block above and paste the new text. -->
-
-        </div>
-        <a href="https://g.page/r/CenOIwS3ow1nEBM/review" class="review-google-link" target="_blank" rel="noopener noreferrer" data-track="reviews_google">Leave me a review on Google &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       KNEE FIX COURSE — $97
-       ============================================================ -->
-  <section class="course-section fade-up">
-    <div class="container">
-      <div class="cta-card card">
-        <p class="cta-card-label">&#x1F9B5; The Pickleball Knee Fix <span class="cta-card-price">$97</span></p>
-        <p class="cta-card-desc">The complete pickleball-specific rehab course. Three stages, movement by movement. Built for players who want to actually fix it instead of managing it.</p>
-        <a href="https://pickleballchiro.gumroad.com/l/thepickleballkneefix" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="course_kneefix">Get the Course <span class="arrow">&rarr;</span></a>
-        <p class="fine-print">Educational content, not medical advice. See the full disclaimer in our <a href="/terms/">Terms</a>.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       HIGHLIGHTS CAROUSEL
-       ============================================================ -->
-  <section class="highlights-section fade-up">
-    <div class="container">
-      <span class="eyebrow">On the Court</span>
-      <h2 class="section-title">Highlights</h2>
-      <div class="carousel-wrap">
-        <div class="carousel" id="hl-carousel">
-          <div class="carousel-track" id="hl-track">
-            <div class="slide"><img src="images/highlight-1-480.jpg" srcset="images/highlight-1-480.jpg 480w, images/highlight-1.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Two medalists holding paddles in front of the purple DTP Down To Pickleball tournament banner" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-2-480.jpg" srcset="images/highlight-2-480.jpg 480w, images/highlight-2.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Dr. Lane Odom holding his paddle on an outdoor grass field between matches" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-3-480.jpg" srcset="images/highlight-3-480.jpg 480w, images/highlight-3.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Group of medalists on the podium at Pictona in Holly Hill, FL" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-4-480.jpg" srcset="images/highlight-4-480.jpg 480w, images/highlight-4.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Mixed doubles medalists flexing at the Earl Brown Pickleball Tournament in front of the Young Life round robin banner" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-5-480.jpg" srcset="images/highlight-5-480.jpg 480w, images/highlight-5.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Mixed doubles medalists celebrating at the Earl Brown Pickleball Tournament" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-6-480.jpg" srcset="images/highlight-6-480.jpg 480w, images/highlight-6.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Players lined up with medals at the OakLeaf Pickleball Valentine's mixed doubles event" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-7-480.jpg" srcset="images/highlight-7-480.jpg 480w, images/highlight-7.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Mixed doubles pair with medals and trophies at the Earl Brown Pickleball Tournament" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-8-480.jpg" srcset="images/highlight-8-480.jpg 480w, images/highlight-8.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Three medalists with paddles in front of the OakLeaf Pickleball banner" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-9-480.jpg" srcset="images/highlight-9-480.jpg 480w, images/highlight-9.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Podium ceremony at Orlando Advanced Pickleball with medalists holding paddles" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-10-480.jpg" srcset="images/highlight-10-480.jpg 480w, images/highlight-10.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Three players in front of the DTP banner, the winner holding a championship belt overhead" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-11-480.jpg" srcset="images/highlight-11-480.jpg 480w, images/highlight-11.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Dr. Lane Odom wearing a tournament medal and holding his paddle in front of a black backdrop" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-12-480.jpg" srcset="images/highlight-12-480.jpg 480w, images/highlight-12.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Six medalists lined up with paddles at a DTP Down To Pickleball tournament" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-13-480.jpg" srcset="images/highlight-13-480.jpg 480w, images/highlight-13.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Two players on the podium at the indoor Orlando Advanced Pickleball facility" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-14-480.jpg" srcset="images/highlight-14-480.jpg 480w, images/highlight-14.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Three medalists on the podium at Pictona in Holly Hill, FL" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-15-480.jpg" srcset="images/highlight-15-480.jpg 480w, images/highlight-15.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Four players with medals in front of the MLP DeLand Series banner" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-16-480.jpg" srcset="images/highlight-16-480.jpg 480w, images/highlight-16.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Podium ceremony at Orlando Advanced Pickleball, winners on the top step with medals" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-17-480.jpg" srcset="images/highlight-17-480.jpg 480w, images/highlight-17.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Mixed doubles medalists in front of the Earl Brown Pickleball Tournament banner" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-18-480.jpg" srcset="images/highlight-18-480.jpg 480w, images/highlight-18.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Group of medalists on the podium at Orlando Advanced Pickleball" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-19-480.jpg" srcset="images/highlight-19-480.jpg 480w, images/highlight-19.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Two players on the first-place podium step at Orlando Advanced Pickleball" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-20-480.jpg" srcset="images/highlight-20-480.jpg 480w, images/highlight-20.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Medalists across the podium at an indoor Orlando Advanced Pickleball event" loading="lazy" /></div>
-            <div class="slide"><img src="images/highlight-21-480.jpg" srcset="images/highlight-21-480.jpg 480w, images/highlight-21.jpg 1100w" sizes="(max-width: 520px) calc(100vw - 40px), 440px" alt="Dr. Lane Odom with a first-place medal in front of the OakLeaf Pickleball and HEAD banner" loading="lazy" /></div>
-          </div>
-          <button class="car-arrow prev" type="button" aria-label="Previous highlight">&lsaquo;</button>
-          <button class="car-arrow next" type="button" aria-label="Next highlight">&rsaquo;</button>
-        </div>
-        <div class="car-dots" id="hl-dots"></div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       INSTAGRAM BANNER
-       ============================================================ -->
-  <section class="ig-section fade-up">
-    <div class="container">
-      <a class="ig-banner card" href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="ig_banner">
-        <span class="ig-glyph" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="#fff" stroke-width="1.8"/>
-            <circle cx="12" cy="12" r="4.4" stroke="#fff" stroke-width="1.8"/>
-            <circle cx="17.4" cy="6.6" r="1.3" fill="#fff"/>
-          </svg>
-        </span>
-        <span class="ig-info">
-          <span class="ig-handle">@dr.lane_o</span>
-          <span class="ig-line">Daily drills, breakdowns, and behind-the-scenes on Instagram</span>
-        </span>
-        <span class="ig-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       GEAR — 4-brand tiles (same treatment as /links)
-       ============================================================ -->
-  <section class="gear-section band fade-up">
-    <div class="container">
-      <span class="eyebrow">Gear I Use</span>
-      <h2 class="section-title">My Setup, With Discounts</h2>
-      <p class="fine-print">Some of these are affiliate links; I may earn a commission at no extra cost to you.</p>
-      <div class="gear-grid-main stagger">
-
-        <a class="gear-tile-main" href="https://11six24.com/pickleballchiro" target="_blank" rel="noopener noreferrer sponsored" data-track="gear_11six24">
-          <img src="images/gear-11six24-440.jpg" width="440" height="440" alt="11six24 paddle" loading="lazy" />
-          <span class="gear-caption-main">
-            <span class="gear-brand-main">11six24</span>
-            <span class="gear-code-main">Code PBCHIRO</span>
-          </span>
-        </a>
-
-        <a class="gear-tile-main" href="https://www.udrippin.com/pbchiro" target="_blank" rel="noopener noreferrer sponsored" data-track="gear_udrippin">
-          <img src="images/gear-udrippin-440.jpg" width="440" height="440" alt="UDRIPPIN" loading="lazy" />
-          <span class="gear-caption-main">
-            <span class="gear-brand-main">UDRIPPIN</span>
-            <span class="gear-code-main">Code PBCHIRO15</span>
-          </span>
-        </a>
-
-        <a class="gear-tile-main" href="https://shop.hesacore.com/discount/PBCHIRO?ref=pbchiro" target="_blank" rel="noopener noreferrer sponsored" data-track="gear_hesacore">
-          <img src="images/gear-hesacore-440.jpg" width="440" height="440" alt="Hesacore grip" loading="lazy" />
-          <span class="gear-caption-main">
-            <span class="gear-brand-main">Hesacore</span>
-            <span class="gear-code-main">Code PBCHIRO</span>
-          </span>
-        </a>
-
-        <a class="gear-tile-main" href="https://www.lcubedlifestyle.com?sca_ref=8365911.T1OAMWMDCg" target="_blank" rel="noopener noreferrer sponsored" data-track="gear_lcubed">
-          <img src="images/gear-lcubed-440.jpg" width="440" height="440" alt="L Cubed Lifestyle" loading="lazy" />
-          <span class="gear-caption-main">
-            <span class="gear-brand-main">L Cubed Lifestyle</span>
-            <span class="gear-code-main">Code PBCHIRO</span>
-          </span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       FAQ — native <details>, no JS needed
-       ============================================================ -->
-  <section class="fade-up">
-    <div class="container">
-      <span class="eyebrow">Common Questions</span>
-      <h2 class="section-title">Questions</h2>
-      <div class="faq-list">
-
-        <details class="faq-item">
-          <summary>What makes a chiropractor-coach different from a regular pickleball coach?</summary>
-          <p class="faq-answer">Most coaches only see your technique. I look at the whole chain that produces the shot, your legs, hips, core, and arm, and how well they're working together. Most breakdowns come from that chain firing out of order. A physical limitation shows up sometimes too, and I'll catch that along the way. Either way you get the real cause instead of a guess.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>How does virtual pickleball coaching work?</summary>
-          <p class="faq-answer">Through Crestline, you send me footage of your games or drills: 2 video reviews a month on Pro, 4 on Premium. I review it and send back voice-and-video feedback with live commentary (the free trial is a written diagnosis), plus a custom drill plan built around exactly what I see. No travel, no scheduling around a court.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Do I need to live near Florida to work with you?</summary>
-          <p class="faq-answer">No. My in-person lessons are limited to Volusia County, FL (my chiropractic rehab plan has a fully online option), but virtual coaching through Crestline works with players anywhere in the world. All I need is footage of your games or drills. The coaching works the same no matter where you play.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>What's included in a Crestline coaching program?</summary>
-          <p class="faq-answer">Crestline starts with a free gameplay diagnosis. Monthly plans are $99 for 2 video reviews or $199 for 4, both with voice-and-video feedback and a custom drill plan; the $199 plan adds strength, rehab, and nutrition support.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>What level of player do you work with?</summary>
-          <p class="faq-answer">Mostly serious recreational players in the 3.0 to 4.0 range who are ready to break through a plateau, plus higher-level players wanting a second set of eyes on their game. Put simply: 3.5 is the intermediate rating and 4.0+ is advanced, and I coach the intermediate player who wants to get there. Not sure where you fall or if it's a fit? Just reach out and ask.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>How much do lessons cost?</summary>
-          <p class="faq-answer">Team lessons for league teams and regular groups of 4 to 8 players are $50 per player: an hour on court with your games filmed and coached, then a video breakdown of each pair's film afterward, shared with your notes in a private YouTube playlist and a Google Doc you keep. Private lessons ($85 an hour) and small-group lessons ($50 per person for 2 players, $40 per person for 3) are also available. Virtual coaching through Crestline starts with a free gameplay diagnosis, with monthly plans after that.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>What's your cancellation policy?</summary>
-          <p class="faq-answer">For in-person lessons, I ask for at least 12 hours' notice to cancel or reschedule. Last-minute no-shows affect other players' time too. Crestline virtual coaching is a monthly subscription you can pause or cancel anytime before your next billing date.</p>
-        </details>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer class="site-footer fade-up">
-    <div class="container">
-      <p class="contact-line">
-        <a href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">drlanepickleballchiro@gmail.com</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://instagram.com/dr.lane_o" target="_blank" rel="noopener noreferrer" data-track="footer_contact_ig">@dr.lane_o on Instagram</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://www.yelp.com/biz/pickleball-chiro-daytona-beach" target="_blank" rel="noopener noreferrer" data-track="footer_contact_yelp">Find us on Yelp</a>
-      </p>
-      <p class="contact-line">
-        <a href="/about/" data-track="footer_about">About</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/contact/" data-track="footer_contact">Contact</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/privacy/" data-track="footer_privacy">Privacy Policy</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="/terms/" data-track="footer_terms">Terms of Service</a>
-      </p>
-      <p>&copy; 2026 Dr. Lane Odom &middot; The Pickleball Chiro</p>
-    </div>
-  </footer>
-
-
-  <!-- ============================================================
-       STICKY MOBILE CTA BAR
-       ============================================================ -->
-  <div class="sticky-cta-bar" id="sticky-cta-bar">
-    <a href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" class="sticky-cta-link" target="_blank" rel="noopener noreferrer" data-track="sticky_guide">Free &ldquo;Stuck at 3.5&rdquo; Guide &rarr;</a>
-    <button class="sticky-cta-dismiss" id="sticky-cta-dismiss" aria-label="Dismiss">&times;</button>
+    <p class="creds"><strong>Dr. Lane Odom, pickleball coach</strong><br>4.7 DUPR, 20+ medals at 4.5 and up, Doctor of Chiropractic</p>
   </div>
+</section>
 
-  <script src="main.js"></script>
+<section class="name-it">
+  <div class="wrap">
+    <h2>You know something’s off. I’ll show you what.</h2>
+    <div>
+      <p class="lead">You play up and everything feels a little too fast. Everybody at the courts gives you a different tip. So you keep practicing, and your games look about the same.</p>
+      <p class="lead"><b>Most of the time it isn’t ten small things. It’s one pattern that costs you more points than anything else.</b> I call it your leak, and finding it is the first thing I do.</p>
+    </div>
+  </div>
+</section>
+
+<section class="method" aria-labelledby="how">
+  <div class="wrap">
+    <h2 class="sr" id="how">How the coaching works</h2>
+    <ol>
+      <li><h3>Identify the leak</h3><p>I watch your real games: the shot you picked, where you were standing, how your body got there. A lot of the time the miss started a shot or two earlier.</p></li>
+      <li><h3>Build the fix</h3><p>You get one thing to work on first, why it’s happening and how to practice it.</p></li>
+      <li><h3>Make it stick</h3><p>Take it into real games and send me another one. If it’s holding up, we move on.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="coaching" class="surface"><span id="work"></span>
+  <div class="wrap">
+    <div class="head"><h2>Two ways to work with me</h2></div>
+    <div class="offers">
+      <article class="offer">
+        <figure>
+          <div class="player" data-video="xMtTSqcm0SU" data-title="3.0 rec game match analysis by Dr. Lane Odom">
+            <img src="/img/review-720.webp" srcset="/img/review-720.webp 720w, /img/review-1108.webp 1108w" sizes="(min-width:900px) 46vw, 100vw" width="1108" height="660" loading="lazy" alt="A doubles game on screen with Lane talking through it from the corner">
+            <button type="button"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg>Watch a real review</span></button>
+          </div>
+          <figcaption>A 3.0 game I broke down on YouTube. Yours works the same way.</figcaption>
+        </figure>
+        <h3>Virtual coaching</h3>
+        <p class="price">From $99 a month <small>Wherever you play</small></p>
+        <p>Film a game on your phone and send it in. You get a video back with me talking you through it, and a drill plan for what I’d fix first.</p>
+        <ul class="ticks"><li>2 or 4 video reviews a month</li><li>Back within 3 days, usually sooner</li></ul>
+        <a class="btn line" href="/virtual-coaching/" data-track="home_virtual">See virtual coaching</a>
+      </article>
+      <article class="offer">
+        <figure>
+          <div class="still"><img src="/img/team-760.webp" srcset="/img/team-760.webp 760w, /img/team-1400.webp 1400w" sizes="(min-width:900px) 46vw, 100vw" width="1400" height="787" loading="lazy" alt="Lane on an indoor court talking with a team of four players"></div>
+          <figcaption>Talking a team through their games.</figcaption>
+        </figure>
+        <h3>Team lessons</h3>
+        <p class="price">$40 to $45 a player <small>In Volusia County, Florida</small></p>
+        <p>Bring your league team or your regular group. I film your games, coach what I see on the court, then break down the film at home.</p>
+        <ul class="ticks"><li>4 to 8 players, one hour on the court</li><li>A video for each pair, usually 20 to 40 minutes</li></ul>
+        <a class="btn line" href="/lessons/" data-track="home_lessons">See team lessons</a>
+      </article>
+    </div>
+    <div class="start">
+      <div><h3>Not sure yet? Start free.</h3><p>Send me up to 4 minutes of a game, even one you lost. I’ll tell you what you’re doing well and the one thing I’d work on first.</p></div>
+      <a class="btn" href="/free-analysis/" data-track="home_analysis">Send me your game</a>
+    </div>
+    <div class="others">
+      <a class="link" href="/lessons/#private">Private and small-group lessons</a>
+    </div>
+  </div>
+</section>
+
+<section id="lane" class="lane">
+  <div class="wrap">
+    <div class="intro">
+      <div class="pic"><img src="/img/portrait-700.webp" srcset="/img/portrait-700.webp 700w, /img/portrait-1100.webp 1100w" sizes="(min-width:900px) 44vw, 100vw" width="1100" height="1459" loading="lazy" alt="Dr. Lane Odom on court with his paddle"></div>
+      <div class="words">
+        <h2>I’m Dr. Lane Odom</h2>
+        <p class="lead">I coach pickleball and I still compete, so what I coach is what I use. When I watch you play, I’m looking at the shot you picked, where you were standing and how you moved to get there.</p>
+        <p class="lead">I’m also a chiropractor, and that helps with the movement part.</p>
+        <dl class="facts">
+          <div><dt>4.7</dt><dd>DUPR rating, playing at a 5.0 level</dd></div>
+          <div><dt>20+</dt><dd>tournament medals at 4.5 and up since 2023</dd></div>
+          <div><dt>13+</dt><dd>years in racket sports, tennis first</dd></div>
+          <div><dt>PCI</dt><dd>Level 1 certified pickleball coach, and a Doctor of Chiropractic</dd></div>
+        </dl>
+        <a class="link" href="/about/" style="margin-top:20px">More about me</a>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote><p>“Breaking down my footage with him has helped me understand strategy on a whole new level and spot habits I never would have caught on my own.”</p><footer><b>Amanda Maxim</b>Google review</footer></blockquote>
+      <blockquote><p>“Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve.”</p><footer><b>Michael Caviness</b>Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="guide"><span id="guides"></span>
+  <div class="wrap halves middle">
+    <div>
+      <h2>Why you’re stuck at 3.5</h2>
+      <p class="lead">My free guide covers what keeps costing 3.5 players points and how to start fixing yours.</p>
+    </div>
+    <div class="signup"><a class="btn ink" href="https://pickleballchiro.gumroad.com/l/whyyourestuckat35" target="_blank" rel="noopener" data-track="guide_35">Get the free guide</a><p class="small">Free on Gumroad. It asks for your email so it can send you the guide.</p></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div class="who"><a class="mark" href="/" aria-label="Pickleball Chiro, home">Pickleball <b>Chiro</b></a>
+      <p>Pickleball coaching with Dr. Lane Odom, DC. Based in Daytona Beach on the Ormond Beach line, serving all of Volusia County, Florida. Virtual coaching anywhere.</p>
+      <p><a class="link" href="tel:+14079956966" data-track="footer_contact_phone">(407) 995-6966</a><br><a class="link" href="mailto:drlanepickleballchiro@gmail.com" data-track="footer_contact_email">Email me</a></p>
+    </div>
+    <div><h2>Coaching</h2><ul><li><a href="/virtual-coaching/" data-track="footer_virtual">Virtual coaching</a></li><li><a href="/lessons/" data-track="footer_lessons">In-person lessons</a></li><li><a href="/free-analysis/" data-track="footer_analysis">Free gameplay analysis</a></li><li><a href="/pickleball-coaches-daytona-beach/" data-track="footer_daytona">Coaching in Daytona Beach</a></li><li><a href="/rehab-plan/" data-track="footer_rehab">Rehab plan</a></li></ul></div>
+    <div><h2>Learn free</h2><ul><li><a href="/#guide" data-track="footer_guide">Free guide</a></li><li><a href="/quiz/" data-track="footer_quiz">Quiz</a></li><li><a href="/why-youre-stuck-at-3-5/" data-track="footer_stuck">Why you’re stuck at 3.5</a></li><li><a href="/third-shot-drive-or-drop/" data-track="footer_third">Third shot: drive or drop</a></li><li><a href="/pickleball-knee-pain/" data-track="footer_knee">Knee pain</a></li></ul></div>
+    <div class="more"><h2>More</h2><ul><li><a href="/about/" data-track="footer_about">About Lane</a></li><li><a href="/contact/" data-track="footer_contact">Contact</a></li><li><a href="https://instagram.com/dr.lane_o" data-track="footer_contact_ig" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@pickleballchiro" data-track="footer_youtube" target="_blank" rel="noopener">YouTube</a></li><li><a href="/gear/" data-track="footer_gear">Gear I use</a></li><li><a href="https://g.page/r/CenOIwS3ow1nEBM/review" data-track="footer_review" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Pickleball Chiro LLC</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</div></footer>
 <!--/email_off-->
+<script src="/site.js?v=497dc0fc"></script>
 </body>
 </html>

@@ -2,287 +2,113 @@
 
 Canonical: https://pickleballchiro.co/lessons/
 
-Team Pickleball Lessons · Daytona Beach, FL
+Skip to content
 
-## You Know Something’s Off. I’ll Show You What.
+[Pickleball Chiro](https://pickleballchiro.co/)
 
-I film your team’s real games, coach the fix on court, then take the film home and break it down for every pair. For 3.0–4.0 players on league teams and regular groups, from a coach who plays at a 5.0 level and is also a Doctor of Chiropractic.
+MenuClose
 
-4.7 DUPR Doctor of Chiropractic PCI Coaching Certified
+## Team pickleball lessons
 
-[Book Your Team Lesson →](https://forms.gle/Dz98yAxHX2rUjHQx7)
+Bring your league team or your regular group. I film your games, coach what I see on the court, then go home and break down the film for each pair.
 
-[Text Me](sms:+14079956966) [Instagram](https://instagram.com/dr.lane_o) [Email](mailto:drlanepickleballchiro@gmail.com)
+[Book a team lesson](https://forms.gle/Dz98yAxHX2rUjHQx7) See prices
 
-5.0 on Google “If you are serious about your pickleball game, get a serious coach.” — Michael C.
+Daytona Beach and all of Volusia County, Florida
 
-Sound Familiar?
+### How it goes
 
-### Is This You?
+#### You play
 
-- You’re on a league team or play with a regular group, and there’s one team you just can’t seem to beat.
+Real games with 4 to 8 players, while I film from the side.
 
-- You’ve been the same level for months, maybe years. You’ve tried clinics or other coaches, and nobody has told you exactly what to fix next.
+#### We fix it
 
-- You hold your own at your level, but when you play up, everything feels a little too fast.
+I coach the weak spots I just saw, while it’s still fresh.
 
-- Not the right fit if you’re brand new to pickleball or just want a casual intro to the game.
+#### I break it down
 
-Two Ways to Work With Me
+At home I record a video for each pair, usually 20 to 40 minutes, with timestamps.
 
-### Your Games, Filmed and Fixed
+#### You keep it
 
-Bring your team to the court, or send me your footage from anywhere. Full pricing is further down.
+Your videos go in a private YouTube playlist and your notes in a Google Doc.
 
-🔥 Most Popular
+### Prices
 
-Team Lesson $50 / player
+One hour on the court, a video for each pair, and notes you keep. That’s about two hours of my time for your group.
 
-4–8 players · league teams & regular groups
+#### 4 or 5 players
 
-One hour on court. I film your real games and coach the weak spots I see. Then I go home and record a breakdown of each pair’s film. You keep the videos and notes.
+$45 a player
 
-Virtual Free trial, then plans
+#### 6 to 8 players
 
-Anywhere · you send the footage
+$40 a player
 
-Film your own match and send it in. I break it down on video the same way and tell you what to fix first. Start with a free gameplay diagnosis.
+[Book a team lesson](https://forms.gle/Dz98yAxHX2rUjHQx7)
 
-[See plans & pricing →](https://pickleballchiro.co/virtual-coaching/)
+Fill out a short form and I’ll text you to set it up. One person can pay for everyone, or each player can pay me by Zelle, Venmo or cash.
 
-#### How a Team Lesson Works
+#### Where we play
 
-Right after the games: what I saw, while it’s still fresh.
+Chipshot in Daytona Beach is indoors and air conditioned, so there are no rainouts. I also teach at public courts in New Smyrna Beach, Port Orange, Daytona Beach and Ormond Beach.
 
-- We play. Bring your team (4 to 8 players). We play real games while I film from the side.
+Coming alone, or with one or two friends? See private and small-group prices
 
-- We fix it. For the rest of the hour I coach the weak spots I saw, on court, while it’s fresh.
+I still teach these. With one or two players, we pick one skill, go over the technique and drill it. With three, I fill in as your fourth and we play.
 
-- I break it down at home. I watch each pair’s film and talk through it on video, with timestamps. It goes up unedited, so you hear everything I see.
+- Private $80 an hour, with a short slow-motion breakdown of one shot
 
-- You keep it. Your videos go into a private YouTube playlist and your notes into a Google Doc, so you can rewatch them before the next match.
+- 2 players $50 each, with a short slow-motion breakdown of one shot
 
-#### See What a Breakdown Looks LikeA real game I broke down on my YouTube channel. Your team’s videos look like this, on your own games.
+- 3 players $45 each, with one video review of the game we play
 
-A minute from a women’s 3.5 game I broke down: where to stand while your partner serves.
+[Book a private or small-group lesson](https://forms.gle/Dz98yAxHX2rUjHQx7)
 
-[Book Your Team Lesson →](https://forms.gle/Dz98yAxHX2rUjHQx7)
-
-Most teams book through their captain. One person can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash.
-
-Captain?
-
-Why It’s Different
-
-### What You Actually Get
-
-Most lessons teach a skill. I’d rather show you what’s happening in your real games, then fix that.
-
-The Film
-
-#### It Starts With Your Games
-
-A drill can be the right skill for someone else’s game. I film how you actually play: where you stand, what you choose, and what happens when the score is close. Then we fix that.
-
-Every Pair
-
-#### Personal, Even in a Group of 8
-
-The film is yours. Each pair gets its own breakdown of its own games, so even in a group of 8, you hear about your own game.
-
-To Keep
-
-#### Notes and Videos You Keep
-
-Your videos go into a private YouTube playlist and your notes into a Google Doc. You won’t forget the lesson by the time you drive home, and you can rewatch it the night before your next match.
-
-The Body
-
-#### A Doctor Who Plays at a 5.0 Level
-
-I’m a Doctor of Chiropractic, so I see the chain behind the shot: legs, hips, core, and arm. And I still compete at a 5.0 level, so what I coach is what I use.
-
-The time behind one team lesson. An hour on court with you, then about an hour per pair once I’m home, putting together a video that usually runs 20 to 40 minutes. You’re getting about two hours of me, with notes and videos you keep.
-
-I’m not aware of another coach in the area who films your team’s games and sends every pair its own breakdown.
-
-What Players Say
-
-### Real Results, Real Reviews
-
-What a lesson looks like: diagnosing Katy’s backhand slice dink live, the shot and the body behind it.
-
-★★★★★
-
-“The improvement in my game has been huge. Lane has a keen eye for body mechanics — he sees things in your movement that other coaches miss.”
-
-Katy Savage
-
-Google review
-
-★★★★★
-
-“In just two weeks, he's helped me build a fitness and drilling plan that has already made a real difference in my game and my confidence on the court.”
-
-Amanda Maxim
-
-Google review
-
-★★★★★
-
-“My knee and shoulder feel stronger and more stable, I'm moving better on the court, and I have more confidence in my game than I've had in a long time.”
-
-Laura Cadigan
-
-Google review
-
-★★★★★
-
-“Lane was able to correct the bad habits I developed since beginning play. He also showed me adjustments to my paddle grip that provided better ball contact and improved my serve.”
-
-Michael Caviness
-
-Google review
-
-Investment
-
-### Pricing
-
-All prices up front. Every in-person session is 60 minutes, on court.
-
-Format
-
-Price
-
-Includes
-
-Team Lesson, 4–8 Players Most Popular
-
-$50/player (4 players = $200)
-
-An hour on court with your games filmed and the weak spots coached, then a timestamped video breakdown of each pair’s film and written notes, yours to keep
-
-Virtual (Crestline)
-
-Free trial, then plans
-
-You send your match footage and get a video breakdown from anywhere. [Plans and pricing](https://pickleballchiro.co/virtual-coaching/)
-
-Looking for a private or small-group lesson?
-
-I still teach these. With one or two players we pick one skill, go over the technique and drill it. With three, I fill in as your fourth and we play.
-
-Format
-
-Price
-
-Includes
-
-Private, 1-on-1
-
-$85/hour
-
-On-court coaching, a short slow-motion video (usually 2 to 3 minutes) of a few reps of one shot with my biomechanical breakdown, and your focuses in your portal
-
-Small Group, 2 Players
-
-$50/player ($100)
-
-The same coaching split between you two, plus a slow-motion clip with a biomechanical analysis of one shot
-
-Small Group, 3 Players
-
-$40/player ($120)
-
-I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you
-
-The private and 2-player clip is a close look at one shot and the body mechanics behind it. If you want every pair’s games broken down, that’s the team lesson.
-
-[Book a private or small-group lesson →](https://forms.gle/Dz98yAxHX2rUjHQx7)
-
-Playing a full league season? [Message me](sms:+14079956966) about being your team’s coach for the season.
-
-Location
-
-### Where We Play
-
-#### Chipshot · Daytona Beach
-
-Most Popular · Indoor
-
-Air conditioned, and a court is always open. No waiting, no rainouts.
-
-#### Public Courts · Volusia County
-
-Prefer somewhere closer to home? I also teach at public courts in New Smyrna Beach (Pettis Park is the most popular), Port Orange, Daytona Beach, and Ormond Beach. Some courts are packed in the mornings and some aren't, so tell me where and when your team plays and I'll match you with a court that's open.
-
-Before You Book
+“Every session feels focused and purposeful, and he tailors everything to what I actually need to work on instead of running a one-size-fits-all routine.”
 
 ### Questions
 
-Which option should I pick?
+Which lesson should I pick?
 
-If you play on a league team or with a regular group of 4 or more, pick the team lesson. It's the main thing I do. Not on a team? Get three to seven people you already play with and that's a team for this. If it's just you, or you and one or two friends, open the private and small-group section under Pricing. If you're not local, or want match film reviewed between lessons, try [virtual coaching](https://pickleballchiro.co/virtual-coaching/). Still not sure? Text me.
+If you play on a league team or with a regular group of 4 or more, pick the team lesson. It’s the main thing I do. Not on a team? Get three to seven people you already play with and that’s a team for this. If it’s just you, or you and one or two friends, open the private and small-group prices above.
 
-Isn't $50 a lot for a one-hour group lesson?
+Isn’t $40 to $45 a lot for a group lesson?
 
-For a private lesson, $50 wouldn't raise an eyebrow. For a group of 4 to 8, I get why it might. Most big group lessons work on one skill for everyone, which might be your bottleneck or somebody else's. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. It's the most personal group lesson you'll ever take. And it's more than an hour: after we're done on court, I spend about an hour on each pair's video. You're getting about two hours of me, with notes and videos you keep.
+Most big group lessons work on one skill for everyone, which might be your problem or somebody else’s. Here I film your own games and every pair gets its own breakdown, so the feedback is about you, even in a group of 8. After we’re done on court, I spend about an hour on each pair’s video.
 
-How is this different from a clinic or a club lesson?
+How is this different from a clinic?
 
-A clinic or club lesson usually runs everyone through the same drills, and you hope it shows up in your next match. I start from your actual games: I film you playing, coach what I saw, and every pair leaves with a breakdown of its own film. More on that in [how I coach differently from the average pickleball coach in Daytona Beach](https://pickleballchiro.co/pickleball-coaches-daytona-beach/).
+A clinic usually runs everyone through the same drills, and you hope it shows up in your next match. I start from your actual games. More on that in [how I coach differently](https://pickleballchiro.co/pickleball-coaches-daytona-beach/).
 
-What do I get after the lesson?
+I don’t love being filmed. Who sees the videos?
 
-Your team gets a private YouTube playlist with each pair's video and a Google Doc with your notes. In each video I watch your game and talk through it as it plays, pausing on the points that matter: where you're standing, which shot you chose, and what to do instead. They usually run 20 to 40 minutes, with timestamps so you can jump to your points. Everything opens on your phone with one tap, nothing to sign up for. There's a full example above.
+Most people feel that way at first. After a few points nobody notices the camera. It all stays private: only your team gets the playlist, and I never post anyone on social media unless they tell me I can.
 
-I don't love being filmed. Who sees the videos?
+Our team has mixed levels. Is that OK?
 
-Most people feel that way at first. I film from the side while you play your normal game, and after a few points nobody notices the camera. The film is how I give each of you personal feedback, so everyone plays on camera. It all stays private: only your team gets the playlist, and I never post anyone on social media unless they tell me I can.
+Yes. Most league teams do. I coach what I actually saw from each pair, so the strongest player and the newest player each leave with their own fix. I mostly coach 3.0 to 4.0 players. Not sure where you fall? Just ask.
 
-My team has mixed levels. Is that OK?
+We don’t have a full team. Can we still come?
 
-Yes. Most league teams do. The film is per pair and I coach what I actually saw, so the strongest player and the newest player each leave with their own fix.
+Yes. With three of you, I fill in as the fourth and we play, then I send one video review of that game for all three of you.
 
-Who books and pays, and what if our roster changes?
+What if someone can’t make it, or we have to cancel?
 
-One person, usually your captain, books the session. They can pay for everyone, or each player can pay me directly by Zelle, Venmo, or cash. Subs are welcome (whoever plays gets filmed), and one person missing doesn't sink it. If you'll have fewer than 4, tell me as early as you can and we'll sort it out. I ask for at least 12 hours' notice to cancel or reschedule.
+Subs are welcome, and one person missing doesn’t sink it. If you’ll have fewer than 4, tell me as early as you can and we’ll sort it out. I ask for at least 12 hours’ notice to cancel or reschedule.
 
-Can you coach our team for the whole league season?
+Can you coach our team for the whole season?
 
-Yes. Message me with your league and schedule. We can do team lessons as often as you like, you can send me match footage for a game film review, or I can come film a match.
+Yes. Message me with your league and schedule. We can do team lessons as often as you like, you can send me match footage, or I can come film a match.
 
-What do I get in a private or small-group lesson?
+Can I play if I’m dealing with pain or an injury?
 
-In a private lesson we pick one skill, go over the technique and drill it. You also get a short slow-motion video of a few reps of one shot, usually 2 to 3 minutes, with my biomechanical breakdown, and your 2 to 3 focuses for the week go in your portal. A small group of 2 works the same way, split between you. With 3 players, I fill in as your fourth and we play a real game, then I send one video review of that game afterward for all three of you. Private is $85 an hour; a small group is $50 each for 2 players or $40 each for 3.
+Usually, yes. I’ll work around what hurts. If something needs real treatment first, I’ll tell you.
 
-Can I take lessons if I'm dealing with pain or an injury?
+What should I bring?
 
-Usually, yes. That's where my chiropractic background helps most. I'll work around what hurts, and a lot of the time a mechanical issue in your stroke is feeding the pain. If something needs real treatment first, I'll tell you.
-
-What level of player do you work with?
-
-Mostly 3.0 to 4.0: intermediate (3.5) players who want to reach advanced (4.0+) play, many of them on league teams. Not sure where you fall? Just ask.
-
-Where do you teach, and what should I bring?
-
-Most lessons happen at Chipshot in Daytona Beach: indoor, air conditioned, and a court is always open. I also teach at public courts in New Smyrna Beach (Pettis Park is the most popular), Port Orange, Daytona Beach, and Ormond Beach. Some are packed in the mornings and some aren't, so tell me where and when your team plays and I'll match you with a court that's open. Just bring your paddle; I bring the balls, cameras, and a ball machine when we need it.
-
-Ready?
-
-### Book Your Lesson
-
-- Fill out the 60-second booking form (or just text me).
-
-- I'll text you back within 12–24 hours to lock in a time.
-
-- We pick the court. Bring your team and your paddles, and I bring the cameras and balls.
-
-[Book Your Lesson →](https://forms.gle/Dz98yAxHX2rUjHQx7)
-
-[Text Me](sms:+14079956966) [Instagram](https://instagram.com/dr.lane_o) [Email](mailto:drlanepickleballchiro@gmail.com)
-
-[Book a Lesson →](https://forms.gle/Dz98yAxHX2rUjHQx7)
+Just your paddle. I bring the balls and the cameras.
 
 ---
 

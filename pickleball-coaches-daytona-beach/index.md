@@ -2,13 +2,15 @@
 
 Canonical: https://pickleballchiro.co/pickleball-coaches-daytona-beach/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
+
+[Pickleball Chiro](https://pickleballchiro.co/)
+
+MenuClose
 
 ## Pickleball Coach in Daytona Beach: How I’m Different
 
 Plenty of good lessons around here teach the shots. This is what changes when you’re a 3.0–3.5 on a league team who wants to reach 4.0.
-
-4.7 DUPR Doctor of Chiropractic PCI Certified Coach
 
 By [Dr. Lane Odom, DC](https://pickleballchiro.co/about/) · PCI Certified Coach · Published September 15, 2026 · 6 min read
 
@@ -26,7 +28,7 @@ What that format usually can’t do is look at your games. Everyone runs the sam
 
 #### 1. We start with your real games, not a curriculum
 
-The main thing I do is a [team lesson](https://pickleballchiro.co/lessons/) for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in [Why You’re Stuck at 3.5: The Five Leaks](https://pickleballchiro.co/why-youre-stuck-at-3-5/), and there’s a [free 17-question diagnosis](https://pickleballchiro.co/quiz/) if you want a first read before we ever meet.
+The main thing I do is a [team lesson](https://pickleballchiro.co/lessons/) for league teams and regular groups of 4 to 8. You play real games while I film from the side, then I spend the rest of the hour coaching the weak spots I saw. A 3.5 player almost always has one or two leaks, not ten, and most guess wrong about which ones. The player who thinks it’s their dinks usually has a transition-zone problem. The camera settles it in about two rallies. I wrote the whole framework up in [Why You’re Stuck at 3.5: The Five Leaks](https://pickleballchiro.co/why-youre-stuck-at-3-5/), and there’s a [free 15-question quiz](https://pickleballchiro.co/quiz/) if you want a first read before we ever meet.
 
 #### 2. Every pair gets its own breakdown
 
@@ -36,7 +38,7 @@ A minute from a women’s 3.5 game I broke down: where to stand while your partn
 
 #### 3. We look at the body behind the shot
 
-This is the part no standard lesson can offer. I’m a licensed Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025) as well as a PCI Level 1 certified coach, so when a shot breaks down I can see whether it’s the technique, the feet, the hips, or the fact that your legs are gone by game four. A lot of “bad hands” at the kitchen is actually a trunk that isn’t set. A lot of popped-up resets are a knee that won’t bend under fatigue. When that’s the case, the fix is a movement pattern or a strength piece, and I can give you that too. If something hurts, there’s my [chiropractic rehab plan](https://pickleballchiro.co/rehab-plan/), and a full guide to [pickleball knee pain](https://pickleballchiro.co/pickleball-knee-pain/).
+This is the part most lessons don’t cover. I’m a licensed Doctor of Chiropractic (Palmer College of Chiropractic Florida, 2025) as well as a PCI Level 1 certified coach, so when a shot breaks down I can see whether it’s the technique, the feet, the hips, or the fact that your legs are gone by game four. A lot of “bad hands” at the kitchen is actually a trunk that isn’t set. A lot of popped-up resets are a knee that won’t bend under fatigue. When that’s the case, the fix is a movement pattern or a strength piece, and I can give you that too. If something hurts, there’s my [chiropractic rehab plan](https://pickleballchiro.co/rehab-plan/), and a full guide to [pickleball knee pain](https://pickleballchiro.co/pickleball-knee-pain/).
 
 #### 4. What I teach is what I’m using right now
 
@@ -44,7 +46,7 @@ I still compete: 4.7 DUPR, playing at a 5.0 level, with 20+ tournament medals at
 
 #### 5. The coaching continues between sessions
 
-In-person lessons are one piece. Between them, you can send footage through [Crestline](https://www.gocrestline.app/coaches/lane-odom) and get a voice-and-video breakdown and a drill plan, from anywhere. Most of my players do a lesson, drill for two or three weeks, send a clip, and come back when the leak has moved. That’s faster and cheaper than a standing weekly lesson where you re-learn the same thing.
+In-person lessons are one piece. Between them, you can send footage through [Crestline](https://www.gocrestline.app/coaches/lane-odom) and get a voice-and-video breakdown and a drill plan, from anywhere. What I recommend is a lesson, two or three weeks of drilling, then a clip so I can see if the leak has moved. That’s faster and cheaper than a standing weekly lesson where you re-learn the same thing.
 
 The short version: a standard lesson teaches you shots. I film your games, find the one pattern costing you points, fix the body mechanics behind it, and every pair leaves with its own breakdown. If you already have the shots and you’re still stuck, that’s the difference you’re paying for.
 
@@ -92,15 +94,15 @@ Newer players building their strokes
 
 - Players who want a quick tip and nothing else. The lesson finds the leak; practicing the fix is what moves your rating. It doesn’t take much, even ten minutes before rec play, but it does take some.
 
-If that’s you, no hard feelings. Take the [free diagnosis](https://pickleballchiro.co/quiz/) anyway; it’s useful at any level.
+If that’s you, no hard feelings. Take the free quiz anyway; it’s useful at any level.
 
 ### Where and How Much
 
 Chipshot in Daytona Beach is where most lessons happen. It’s indoor, air conditioned, and there’s always a court, so no rainouts and no waiting. I also teach at public courts around Volusia County when they’re not busy: Pettis Park in New Smyrna Beach is the most popular, and there are courts in Daytona Beach and Port Orange we can use during quieter hours. Tell me where you are and we’ll pick the spot that works.
 
-$50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward). $85 per hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Full details on the [lessons page](https://pickleballchiro.co/lessons/); virtual coaching plans are on the [virtual coaching page](https://pickleballchiro.co/virtual-coaching/).
+$45 per player for a team lesson with 4 or 5 players, or $40 per player with 6 to 8 (league teams and regular groups, with your games filmed and a video breakdown of each pair’s film afterward). $80 per hour for a private lesson, and $50 per person for a small-group lesson of two players, or $45 per person for three. Full details on the [lessons page](https://pickleballchiro.co/lessons/); virtual coaching plans are on the [virtual coaching page](https://pickleballchiro.co/virtual-coaching/).
 
-[Book a Lesson →](https://pickleballchiro.co/lessons/) [Take the Free Diagnosis →](https://pickleballchiro.co/quiz/)
+[Book a Lesson](https://pickleballchiro.co/lessons/) [Take the free quiz](https://pickleballchiro.co/quiz/)
 
 ### Questions
 
@@ -110,7 +112,7 @@ It depends on what is actually holding you back, and most 3.5 players guess wron
 
 How much do pickleball lessons cost in Daytona Beach?
 
-Lessons in the Daytona Beach area are usually priced by the hour. I charge $50 per player for a team lesson (league teams and regular groups of 4 to 8 players, with your games filmed and a video breakdown of each pair’s film afterward), $85 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $40 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.
+Lessons in the Daytona Beach area are usually priced by the hour. I charge $45 per player for a team lesson with 4 or 5 players, or $40 per player with 6 to 8 (league teams and regular groups, with your games filmed and a video breakdown of each pair’s film afterward), $80 an hour for a private lesson, and $50 per person for a small-group lesson of two players, or $45 per person for three. Group clinics and community classes cost less per person and are the better value for beginners.
 
 Where do pickleball lessons happen in Daytona Beach?
 

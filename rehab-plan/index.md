@@ -2,75 +2,65 @@
 
 Canonical: https://pickleballchiro.co/rehab-plan/
 
-Dr. Lane Odom · The Pickleball Chiro
+Skip to content
 
-## Get Back on the Court With a Real Plan
+[Pickleball Chiro](https://pickleballchiro.co/)
 
-A rehab plan for pickleball players. I don’t sell sessions: you get one evaluation, a rehab plan built around the level you want to get back to, and me managing it with you every week. Local in Volusia County, or fully online.
+MenuClose
 
-Doctor of Chiropractic 4.7 DUPR Player FL Licensed & Insured
+## Get back on the court with a real plan
 
-[Book Your Evaluation →](mailto:drlanepickleballchiro@gmail.com?subject=Evaluation%20request) [DM on Instagram →](https://instagram.com/dr.lane_o)
+A rehab plan for pickleball players. You get one evaluation, a plan built around the level you want to get back to, and me managing it with you every week. Local in Volusia County, or fully online.
 
-Prefer to call or text? [(407) 995-6966](tel:+14079956966) works too.
+[Book your evaluation](mailto:drlanepickleballchiro@gmail.com?subject=Evaluation%20request) See plans
 
-The Outcome
+Prefer to call or text? [(407) 995-6966](tel:+14079956966)
 
-### Where Do You Want to Get Back To?
+### Where do you want to get back to?
 
-Everyone starts somewhere different. The plan is built toward your goal, not a set number of visits.
-
-Goal
-
-#### Back on the Court
+#### Back on the court
 
 You’ve stopped playing, or you’re close to it. My goal is to get you playing again without bracing for the next flare-up.
 
-Goal
-
-#### Play Without Modifying
+#### Play without modifying
 
 You’re still out there, but you’re skipping overheads, avoiding lunges, or taping everything. We build toward playing your full game again.
 
-Goal
-
-#### Compete Again
+#### Compete again
 
 You want to train and play hard. We build the strength and capacity to handle a tournament weekend, not just one rec game.
 
-Read This First
+### One evaluation. Then I manage it with you.
 
-### Why Most of This Happens Online
+#### Evaluation
+
+In person if you’re local, by live video call if you’re remote. I test how you move, how strong you are, and how your body responds.
+
+#### Your plan
+
+Built from the evaluation and delivered online, so it’s on your phone when you need it.
+
+#### Every week
+
+Weekly check-ins, video form review (you film a set, I tell you what to fix), and progressions every 2 to 3 weeks.
+
+#### In person when it helps
+
+Local clients can add an in-person session for $75, at most one a month. Most months, a quick call covers it.
+
+### Why most of this happens online
 
 Fair question: I’m a chiropractor, so why isn’t this a stack of table visits?
 
-- Table work is the smallest part of getting better. An adjustment can make you feel better for a few days. The plan is what changes how your body handles the court.
+Table work is the smallest part of getting better. An adjustment can make you feel better for a few days. The plan is what changes how your body handles the court.
 
-- The right exercises, progressed at the right time, done consistently. That’s what does the work. It takes programming and accountability, and neither one needs a table.
+The right exercises, progressed at the right time, done consistently. That’s what does the work. It takes programming and accountability, and neither one needs a table.
 
-- Online, I’m with you every week. Not one visit and a printed sheet you lose by Thursday. Check-ins, form review, and a plan that changes as you do.
+Online, I’m with you every week. Not one visit and a printed sheet you lose by Thursday. Check-ins, form review, and a plan that changes as you do.
 
-- It fits your life and your budget. Seeing someone in person two or three times a week for months adds up fast, in money and in drive time. This gives you the planning and oversight on your schedule, for a lot less.
+It fits your life and your budget. Seeing someone in person two or three times a week for months adds up fast, in money and in drive time.
 
-Want regular hands-on work on top of the plan? That’s fine. I’ll point you to someone good and local, and your plan keeps running.
-
-How It Works
-
-### One Evaluation. Then I Manage It With You.
-
-- 1Evaluation. In person if you’re local, by live video call if you’re remote. I test how you move, how strong you are, and how your body responds, and figure out what you’ll respond to best.
-
-- 2Your rehab plan. Built from the evaluation and delivered online, so it’s on your phone when you need it.
-
-- 3Ongoing management. Weekly check-ins, video form review (you film a set, I tell you what to fix), and program progressions every 2 to 3 weeks.
-
-- 4In person when it helps. Local clients can add an in-person session for $75, at most one a month. Most months, a quick call covers it. Remote clients do everything online.
-
-Who This Is For
-
-### Built for Pickleball Players
-
-This is for you if:
+### This is for you if
 
 - You play pickleball, and an injury is hurting your game. Months or years, doesn’t matter.
 
@@ -80,89 +70,61 @@ This is for you if:
 
 - You want to know what’s driving it, and you’ll put in the work.
 
-Not the right fit if:
+### Not the right fit if
 
 - You don’t play pickleball.
 
 - You just want an adjustment, or you’re not ready to invest in a full plan.
 
-Investment
+### Plans and prices
 
-### Plans & Pricing
+Commit to 3 months, or 6 for bigger problems. We decide that together at your evaluation, which is included.
 
-Your evaluation is included in the first month: by live video call, or in person if you’re local (add $75).
-
-#### 3-Month Plan
+#### 3-month plan
 
 $999
 
 $333 a month, or $899.10 paid in full
 
-The standard plan
+- Evaluation by live video call
 
-EvaluationLive video call
+- Rehab plan delivered online
 
-Rehab planDelivered online
+- Weekly check-ins and form review
 
-Check-insWeekly + form review
+- Progressions every 2 to 3 weeks
 
-ProgressionsEvery 2–3 weeks
-
-#### 6-Month Plan
+#### 6-month plan
 
 $1,995
 
 $332.50 a month, or $1,795.50 paid in full
 
-For bigger problems
+- Everything in the 3-month plan
 
-EvaluationLive video call
+- For bigger or longer-standing problems
 
-Rehab planDelivered online
+#### Local? Add in-person for $75
 
-Check-insWeekly + form review
+Your evaluation at your home is $75, and if a hands-on visit helps later, each one-hour session is $75, at most one a month. In-person visits are for clients on a plan. I don’t sell single visits.
 
-ProgressionsEvery 2–3 weeks
+#### Two ways to pay
 
-Outside Florida, this is movement coaching: a movement assessment and a training plan, not chiropractic care. How that works →
+Monthly at the full price, charged automatically to your card through Stripe for the length of your plan, or pay in full up front and take 10% off. Either way, you’re committing to the full plan. No insurance billing. Some HSA and FSA plans cover chiropractic care, so it’s worth checking with yours.
 
-Commit to 3 months, or 6 for bigger problems. We decide that together at your evaluation.
+#### Outside Florida
 
-Two ways to pay. Monthly at the full price, charged automatically to your card through Stripe every month for the length of your plan, or pay in full up front and take 10% off:
+This is movement coaching: a movement assessment and a training plan, not chiropractic care. How that works
 
-3 months, paid in full$899.10
+THE PATIENT AND ANY OTHER PERSON RESPONSIBLE FOR PAYMENT HAS A RIGHT TO REFUSE TO PAY, CANCEL PAYMENT, OR BE REIMBURSED FOR PAYMENT FOR ANY OTHER SERVICE, EXAMINATION, OR TREATMENT THAT IS PERFORMED AS A RESULT OF AND WITHIN 72 HOURS OF RESPONDING TO THE ADVERTISEMENT FOR THE FREE, DISCOUNTED FEE, OR REDUCED FEE SERVICE, EXAMINATION, OR TREATMENT.
 
-6 months, paid in full$1,795.50
+[Book your evaluation](mailto:drlanepickleballchiro@gmail.com?subject=Evaluation%20request) [DM me on Instagram](https://instagram.com/dr.lane_o)
 
-Local in Volusia County? Add in-person for $75. Your evaluation at your home is $75, and if a hands-on visit helps later, each one-hour session is $75, at most one a month. In-person visits are for clients on a plan. I don’t sell single visits.
+### Is it your knee?
 
-Either way, you’re committing to the full plan. No insurance billing. Some HSA and FSA plans cover chiropractic care, so it’s worth checking with yours.
+Read my 3-stage approach to pickleball knee pain. It’s the same thinking this plan is built on.
 
-From a Client
-
-### In a Client’s Words
-
-★★★★★
-
-“The results have been incredible. My knee and shoulder feel stronger and more stable, I’m moving better on the court, and I have more confidence in my game than I’ve had in a long time. Working with him has been one of the best investments I’ve made in my health, mobility, and athletic performance.”
-
-Laura Cadigan
-
-Google review
-
-Where I Work
-
-### Local or Remote
-
-Local clients are in Volusia County, FL. For $75 I come to you for an in-person evaluation: inside, driveway, garage, or backyard. Remote clients do everything online. Outside Florida, the remote plan is movement coaching rather than chiropractic care.
-
-Daytona Beach Ormond Beach New Smyrna Beach Port Orange Edgewater
-
-Not sure which plan fits? Just ask.
-
-Dealing with a nagging knee specifically? Read [the 3-stage pickleball knee pain fix](https://pickleballchiro.co/pickleball-knee-pain/). It’s the same thinking this plan is built on.
-
-Before You Book
+[Read about knee pain](https://pickleballchiro.co/pickleball-knee-pain/)
 
 ### Questions
 
@@ -212,7 +174,7 @@ Yes. The plan is only for pickleball players dealing with an injury that’s aff
 
 Do you take insurance, and do I need a referral?
 
-There’s no insurance billing. This is cash-pay, though some HSA and FSA plans cover chiropractic care, so it’s worth checking with yours. No referral needed: chiropractors are primary care providers in Florida, so you can book directly.
+There’s no insurance billing. This is cash-pay, though some HSA and FSA plans cover chiropractic care, so it’s worth checking with yours. No referral needed. In Florida you can book with a chiropractor directly.
 
 What’s the cancellation policy for in-person visits?
 
@@ -223,18 +185,6 @@ How do I get started?
 Tap Book Your Evaluation and tell me a little about what’s going on and where you want to get back to. I’ll reach out personally to answer your questions and set up your evaluation. Prefer to talk first? Email, DM me on Instagram, or call or text (407) 995-6966.
 
 This page describes the services offered and is not a diagnosis of your condition. Care plans are individualized after an evaluation, and results vary from person to person. See the full disclaimer in our [Terms](https://pickleballchiro.co/terms/).
-
-Next Step
-
-### Book Your Evaluation
-
-Tell me what’s going on and where you want to get back to. I’ll reach out personally to answer your questions and set up your evaluation.
-
-[Book Your Evaluation →](mailto:drlanepickleballchiro@gmail.com?subject=Evaluation%20request) [DM on Instagram →](https://instagram.com/dr.lane_o)
-
-[drlanepickleballchiro@gmail.com](mailto:drlanepickleballchiro@gmail.com) [@dr.lane_o on Instagram](https://instagram.com/dr.lane_o) [(407) 995-6966](tel:+14079956966)
-
-[Book an Evaluation →](mailto:drlanepickleballchiro@gmail.com?subject=Evaluation%20request)
 
 ---
 

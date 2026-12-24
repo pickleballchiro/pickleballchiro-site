@@ -2,59 +2,47 @@
 
 Canonical: https://pickleballchiro.co/links/
 
-## Dr. Lane Odom
+Skip to content
 
-Helping 3.0s & 3.5s reach 4.0
+[Pickleball Chiro](https://pickleballchiro.co/)
 
-### 🎥 Free Game Analysis
+## Stop guessing what to practice
 
-Film a few minutes of a real game. I’ll watch it and tell you the biggest thing holding you back.
+Playing at 3.0 or 3.5? Let’s get you to 4.0.
 
-- Film up to 4 minutes of one of your games. Rec play is perfect.
+Start with my free guide, Why You’re Stuck at 3.5. It covers what keeps costing you points and how to start fixing it.
 
-- Upload it on Crestline. Your first review is free, no card.
+[Get the free guide](https://pickleballchiro.gumroad.com/l/whyyourestuckat35)
 
-- I watch it and send back feedback with one focus to work on.
+Free on Gumroad. It asks for your email so it can send you the guide.
 
-[Send Me Your Game (Free)](https://www.gocrestline.app/coaches/lane-odom)
+Dr. Lane Odom, pickleball coach 4.7 DUPR, 20+ medals at 4.5 and up, Doctor of Chiropractic
 
-No footage yet? How to film your game ↓
+### Want me to watch you play?
 
-- Set your phone up behind the baseline, as high as you can (fence, tripod, or a bag).
+Send me up to 4 minutes of a game, even one you lost. Those usually show me more. I’ll tell you what you’re doing well and the one thing I’d work on first. Your first one is free.
 
-- Get the whole court in the shot, both kitchen lines included.
+[Send me your game](https://www.gocrestline.app/coaches/lane-odom)
 
-- Film a normal game. Don’t play differently because the camera is on.
+No card. You’ll make a free account on Crestline, the app I coach through. [How to film your game](https://pickleballchiro.co/free-analysis/#which)
 
-- Note what you’re wearing so I know which player is you.
+“His feedback was specific and actionable. He provided feedback about what was working and areas that need improvement. I would absolutely recommend him.”
 
-### 🤝 More Ways to Work With Me
+### Ready to work with me?
 
-[Monthly Virtual Coaching (Crestline)](https://www.gocrestline.app/coaches/lane-odom)
+#### Virtual coaching
 
-Pro and Premium plans · video reviews every month
+Send me your games every month, from anywhere.
 
-[Team Lessons: Your Games Filmed](https://pickleballchiro.co/lessons/)
+From $99 a month
 
-League teams & groups of 4–8 · Volusia County only
+#### In-person lessons
 
-[Book a Lesson](https://forms.gle/Dz98yAxHX2rUjHQx7)
+Bring your league team or your regular group. Volusia County, Florida.
 
-Team, private, or small group · I text back within 12–24 hrs
+Teams from $40 a player
 
-[Chiropractic Rehab Plan](https://pickleballchiro.co/rehab-plan/)
-
-Local or fully online
-
-### 📘 Learn Free
-
-[The Five Leaks: Full Article](https://pickleballchiro.co/why-youre-stuck-at-3-5/) [Why You’re Stuck at 3.5: Free Guide ($0, no card)](https://pickleballchiro.gumroad.com/l/whyyourestuckat35?price=0&wanted=true) [Free Knee Pain Guide](https://pickleballchiro.gumroad.com/l/kneepainguide) [Game Film Breakdowns on YouTube](https://www.youtube.com/@pickleballchiro)
-
-### 🏓 Gear I Use
-
-Affiliate links: I may earn a commission at no extra cost to you.
-
-[11six24 Code PBCHIRO](https://11six24.com/pickleballchiro) [UDRIPPIN Code PBCHIRO15](https://www.udrippin.com/pbchiro) [Hesacore Code PBCHIRO](https://shop.hesacore.com/discount/PBCHIRO?ref=pbchiro) [L Cubed Lifestyle Code PBCHIRO](https://www.lcubedlifestyle.com?sca_ref=8365911.T1OAMWMDCg)
+[See the full website](https://pickleballchiro.co/)
 
 ---
 
